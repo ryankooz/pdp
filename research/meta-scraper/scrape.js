@@ -6,7 +6,7 @@ const STATUS = process.env.STATUS || 'active', TYPE = process.env.TYPE || 'keywo
 const SCROLLS = +(process.env.SCROLLS || 12);
 (async () => {
   const [out, ...phrases] = process.argv.slice(2);
-  const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1194/chrome-linux/chrome', args: ['--no-sandbox'] });
+  const b = await chromium.launch({ executablePath: process.env.CHROME || '/opt/pw-browsers/chromium', args: ['--no-sandbox'] });
   const ctx = await b.newContext({ userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36', locale: 'en-US', viewport: { width: 1400, height: 1800 } });
   const all = {};
   for (const ph of phrases) {

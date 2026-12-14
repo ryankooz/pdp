@@ -1,0 +1,67 @@
+{
+ "run": 8,
+ "rows": [
+  {
+   "seed": "memorial gifts",
+   "count": 329,
+   "new": []
+  },
+  {
+   "seed": "pet loss gift",
+   "count": 129,
+   "new": []
+  },
+  {
+   "seed": "gifts for gardeners",
+   "count": 228,
+   "new": []
+  },
+  {
+   "seed": "seed starting",
+   "count": 316,
+   "new": [
+    "seed starting kit lowes"
+   ]
+  },
+  {
+   "seed": "indoor garden",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "self watering",
+   "count": 319,
+   "new": []
+  },
+  {
+   "seed": "plants for people who kill plants",
+   "count": 4,
+   "new": []
+  },
+  {
+   "seed": "dog mom must haves",
+   "count": 3,
+   "new": []
+  },
+  {
+   "seed": "dog enrichment",
+   "count": 297,
+   "new": []
+  },
+  {
+   "seed": "cat must haves",
+   "count": 75,
+   "new": []
+  },
+  {
+   "seed": "puppy must haves",
+   "count": 109,
+   "new": []
+  },
+  {
+   "seed": "new mom must haves",
+   "count": 46,
+   "new": []
+  }
+ ]
+}

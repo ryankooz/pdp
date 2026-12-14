@@ -8,8 +8,9 @@ seeds = [l.strip() for l in open(P("seeds.txt")) if l.strip()]
 st = json.load(open(P("state.json"))) if os.path.exists(P("state.json")) else {"run": 0, "i": 0}
 seen = json.load(open(P("seen.json"))) if os.path.exists(P("seen.json")) else {}
 st["run"] += 1; N = st["run"]
-batch = [seeds[(st["i"] + k) % len(seeds)] for k in range(12)]
-st["i"] = (st["i"] + 12) % len(seeds)
+fresh = [x for x in seeds if x not in seen][:12]
+batch = fresh + [seeds[(st["i"] + k) % len(seeds)] for k in range(12 - len(fresh))]
+st["i"] = (st["i"] + 12 - len(fresh)) % len(seeds)
 def get(u):
     return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=20))
 def amz(q):

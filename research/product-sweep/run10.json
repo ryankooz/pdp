@@ -1,0 +1,65 @@
+{
+ "run": 10,
+ "rows": [
+  {
+   "seed": "jewelry that gets compliments",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "mens grooming gadgets",
+   "count": 23,
+   "new": []
+  },
+  {
+   "seed": "bedroom aesthetic",
+   "count": 219,
+   "new": []
+  },
+  {
+   "seed": "cozy room",
+   "count": 290,
+   "new": []
+  },
+  {
+   "seed": "looks expensive",
+   "count": 207,
+   "new": []
+  },
+  {
+   "seed": "hosting must haves",
+   "count": 37,
+   "new": []
+  },
+  {
+   "seed": "home bar accessories",
+   "count": 119,
+   "new": []
+  },
+  {
+   "seed": "desk setup",
+   "count": 252,
+   "new": []
+  },
+  {
+   "seed": "display case",
+   "count": 327,
+   "new": []
+  },
+  {
+   "seed": "kitchen gadgets that",
+   "count": 202,
+   "new": []
+  },
+  {
+   "seed": "cleaning hacks",
+   "count": 206,
+   "new": []
+  },
+  {
+   "seed": "pet hair removal",
+   "count": 327,
+   "new": []
+  }
+ ]
+}

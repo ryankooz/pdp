@@ -1,0 +1,65 @@
+{
+ "run": 12,
+ "rows": [
+  {
+   "seed": "remove laundry",
+   "count": 103,
+   "new": []
+  },
+  {
+   "seed": "look rich",
+   "count": 194,
+   "new": []
+  },
+  {
+   "seed": "utensils holder",
+   "count": 282,
+   "new": []
+  },
+  {
+   "seed": "remover laundry",
+   "count": 92,
+   "new": []
+  },
+  {
+   "seed": "washing machine",
+   "count": 351,
+   "new": []
+  },
+  {
+   "seed": "laundry detergent",
+   "count": 355,
+   "new": []
+  },
+  {
+   "seed": "rich look",
+   "count": 229,
+   "new": []
+  },
+  {
+   "seed": "living room",
+   "count": 352,
+   "new": []
+  },
+  {
+   "seed": "looking kitchen",
+   "count": 223,
+   "new": []
+  },
+  {
+   "seed": "removal laser",
+   "count": 203,
+   "new": []
+  },
+  {
+   "seed": "carry on essentials",
+   "count": 191,
+   "new": []
+  },
+  {
+   "seed": "gifts for knitters",
+   "count": 119,
+   "new": []
+  }
+ ]
+}

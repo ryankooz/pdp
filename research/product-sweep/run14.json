@@ -1,0 +1,65 @@
+{
+ "run": 14,
+ "rows": [
+  {
+   "seed": "kitchen rack",
+   "count": 309,
+   "new": []
+  },
+  {
+   "seed": "lock kitchen",
+   "count": 164,
+   "new": []
+  },
+  {
+   "seed": "stand kitchen",
+   "count": 213,
+   "new": []
+  },
+  {
+   "seed": "rack kitchen",
+   "count": 227,
+   "new": []
+  },
+  {
+   "seed": "kitchen sink",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "kitchen cabinet",
+   "count": 350,
+   "new": []
+  },
+  {
+   "seed": "kitchen holder",
+   "count": 232,
+   "new": []
+  },
+  {
+   "seed": "kitchen knife",
+   "count": 345,
+   "new": []
+  },
+  {
+   "seed": "removal hair",
+   "count": 231,
+   "new": []
+  },
+  {
+   "seed": "tattoo removal",
+   "count": 280,
+   "new": []
+  },
+  {
+   "seed": "teacher must haves",
+   "count": 215,
+   "new": []
+  },
+  {
+   "seed": "christian gifts",
+   "count": 344,
+   "new": []
+  }
+ ]
+}

@@ -168,3 +168,71 @@
 | kitchen gadgets that | 202 | first pass |
 | cleaning hacks | 206 | first pass |
 | pet hair removal | 327 | first pass |
+
+## Sweep 11 (2026-12-14 23:17 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| expensive looking | 324 | first pass |
+| hair remover | 353 | first pass |
+| aesthetic bedroom | 244 | first pass |
+| cleaning tips | 194 | first pass |
+| look expensive | 206 | first pass |
+| room decor | 346 | first pass |
+| kitchen appliances | 373 | first pass |
+| removal laundry | 105 | first pass |
+| kitchen utensils | 357 | first pass |
+| dog hair | 328 | first pass |
+| lazy gadgets | 40 | first pass |
+| travel must haves | 213 | first pass |
+
+## Sweep 12 (2026-12-14 23:20 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| remove laundry | 103 | first pass |
+| look rich | 194 | first pass |
+| utensils holder | 282 | first pass |
+| remover laundry | 92 | first pass |
+| washing machine | 351 | first pass |
+| laundry detergent | 355 | first pass |
+| rich look | 229 | first pass |
+| living room | 352 | first pass |
+| looking kitchen | 223 | first pass |
+| removal laser | 203 | first pass |
+| carry on essentials | 191 | first pass |
+| gifts for knitters | 119 | first pass |
+
+## Sweep 13 (2026-12-14 23:23 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| laser removal | 246 | first pass |
+| travel essentials | 347 | first pass |
+| utensil holder | 332 | first pass |
+| style kitchen | 218 | first pass |
+| locking kitchen | 149 | first pass |
+| carry essentials | 106 | first pass |
+| kitchen style | 210 | first pass |
+| remove clothes | 74 | first pass |
+| rich looking | 277 | first pass |
+| holder kitchen | 219 | first pass |
+| crochet must haves | 29 | first pass |
+| nurse must haves | 69 | first pass |
+
+## Sweep 14 (2026-12-14 23:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| kitchen rack | 309 | first pass |
+| lock kitchen | 164 | first pass |
+| stand kitchen | 213 | first pass |
+| rack kitchen | 227 | first pass |
+| kitchen sink | 336 | first pass |
+| kitchen cabinet | 350 | first pass |
+| kitchen holder | 232 | first pass |
+| kitchen knife | 345 | first pass |
+| removal hair | 231 | first pass |
+| tattoo removal | 280 | first pass |
+| teacher must haves | 215 | first pass |
+| christian gifts | 344 | first pass |

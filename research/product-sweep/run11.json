@@ -1,0 +1,65 @@
+{
+ "run": 11,
+ "rows": [
+  {
+   "seed": "expensive looking",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "hair remover",
+   "count": 353,
+   "new": []
+  },
+  {
+   "seed": "aesthetic bedroom",
+   "count": 244,
+   "new": []
+  },
+  {
+   "seed": "cleaning tips",
+   "count": 194,
+   "new": []
+  },
+  {
+   "seed": "look expensive",
+   "count": 206,
+   "new": []
+  },
+  {
+   "seed": "room decor",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "kitchen appliances",
+   "count": 373,
+   "new": []
+  },
+  {
+   "seed": "removal laundry",
+   "count": 105,
+   "new": []
+  },
+  {
+   "seed": "kitchen utensils",
+   "count": 357,
+   "new": []
+  },
+  {
+   "seed": "dog hair",
+   "count": 328,
+   "new": []
+  },
+  {
+   "seed": "lazy gadgets",
+   "count": 40,
+   "new": []
+  },
+  {
+   "seed": "travel must haves",
+   "count": 213,
+   "new": []
+  }
+ ]
+}

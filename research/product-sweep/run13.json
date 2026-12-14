@@ -1,0 +1,65 @@
+{
+ "run": 13,
+ "rows": [
+  {
+   "seed": "laser removal",
+   "count": 246,
+   "new": []
+  },
+  {
+   "seed": "travel essentials",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "utensil holder",
+   "count": 332,
+   "new": []
+  },
+  {
+   "seed": "style kitchen",
+   "count": 218,
+   "new": []
+  },
+  {
+   "seed": "locking kitchen",
+   "count": 149,
+   "new": []
+  },
+  {
+   "seed": "carry essentials",
+   "count": 106,
+   "new": []
+  },
+  {
+   "seed": "kitchen style",
+   "count": 210,
+   "new": []
+  },
+  {
+   "seed": "remove clothes",
+   "count": 74,
+   "new": []
+  },
+  {
+   "seed": "rich looking",
+   "count": 277,
+   "new": []
+  },
+  {
+   "seed": "holder kitchen",
+   "count": 219,
+   "new": []
+  },
+  {
+   "seed": "crochet must haves",
+   "count": 29,
+   "new": []
+  },
+  {
+   "seed": "nurse must haves",
+   "count": 69,
+   "new": []
+  }
+ ]
+}

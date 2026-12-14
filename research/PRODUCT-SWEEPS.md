@@ -15,3 +15,20 @@
 | self watering | 319 | first pass |
 | plants for people who kill plants | 4 | first pass |
 | dog mom must haves | 3 | first pass |
+
+## Sweep 2 (2026-12-14 22:35 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dog enrichment | 297 | first pass |
+| cat must haves | 75 | first pass |
+| puppy must haves | 109 | first pass |
+| new mom must haves | 46 | first pass |
+| baby proofing | 331 | first pass |
+| toddler must haves | 164 | first pass |
+| gifts for elderly parents | 114 | first pass |
+| arthritis friendly | 215 | first pass |
+| car must haves | 152 | first pass |
+| car emergency kit | 288 | first pass |
+| blackout essentials | 44 | first pass |
+| prepper gear | 211 | first pass |

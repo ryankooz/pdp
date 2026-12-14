@@ -1,0 +1,65 @@
+{
+ "run": 5,
+ "rows": [
+  {
+   "seed": "gamer gifts",
+   "count": 279,
+   "new": []
+  },
+  {
+   "seed": "gym must haves",
+   "count": 79,
+   "new": []
+  },
+  {
+   "seed": "running must haves",
+   "count": 60,
+   "new": []
+  },
+  {
+   "seed": "book lovers gift",
+   "count": 162,
+   "new": []
+  },
+  {
+   "seed": "kindle accessories",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "fishing gifts",
+   "count": 290,
+   "new": []
+  },
+  {
+   "seed": "camping gadgets",
+   "count": 233,
+   "new": []
+  },
+  {
+   "seed": "baking must haves",
+   "count": 48,
+   "new": []
+  },
+  {
+   "seed": "coffee bar",
+   "count": 340,
+   "new": []
+  },
+  {
+   "seed": "tea lover gifts",
+   "count": 73,
+   "new": []
+  },
+  {
+   "seed": "moon lamp",
+   "count": 317,
+   "new": []
+  },
+  {
+   "seed": "satisfying gadgets",
+   "count": 33,
+   "new": []
+  }
+ ]
+}

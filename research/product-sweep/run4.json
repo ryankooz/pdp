@@ -1,0 +1,65 @@
+{
+ "run": 4,
+ "rows": [
+  {
+   "seed": "display case",
+   "count": 327,
+   "new": []
+  },
+  {
+   "seed": "kitchen gadgets that",
+   "count": 202,
+   "new": []
+  },
+  {
+   "seed": "cleaning hacks",
+   "count": 206,
+   "new": []
+  },
+  {
+   "seed": "pet hair removal",
+   "count": 327,
+   "new": []
+  },
+  {
+   "seed": "lazy gadgets",
+   "count": 40,
+   "new": []
+  },
+  {
+   "seed": "travel must haves",
+   "count": 213,
+   "new": []
+  },
+  {
+   "seed": "carry on essentials",
+   "count": 191,
+   "new": []
+  },
+  {
+   "seed": "gifts for knitters",
+   "count": 119,
+   "new": []
+  },
+  {
+   "seed": "crochet must haves",
+   "count": 29,
+   "new": []
+  },
+  {
+   "seed": "nurse must haves",
+   "count": 69,
+   "new": []
+  },
+  {
+   "seed": "teacher must haves",
+   "count": 215,
+   "new": []
+  },
+  {
+   "seed": "christian gifts",
+   "count": 344,
+   "new": []
+  }
+ ]
+}

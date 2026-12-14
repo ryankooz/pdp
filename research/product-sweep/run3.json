@@ -1,0 +1,65 @@
+{
+ "run": 3,
+ "rows": [
+  {
+   "seed": "travel door lock",
+   "count": 206,
+   "new": []
+  },
+  {
+   "seed": "safety gadgets for women",
+   "count": 69,
+   "new": []
+  },
+  {
+   "seed": "heatless curls",
+   "count": 344,
+   "new": []
+  },
+  {
+   "seed": "date night outfit",
+   "count": 283,
+   "new": []
+  },
+  {
+   "seed": "jewelry that gets compliments",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "mens grooming gadgets",
+   "count": 23,
+   "new": []
+  },
+  {
+   "seed": "bedroom aesthetic",
+   "count": 219,
+   "new": []
+  },
+  {
+   "seed": "cozy room",
+   "count": 290,
+   "new": []
+  },
+  {
+   "seed": "looks expensive",
+   "count": 207,
+   "new": []
+  },
+  {
+   "seed": "hosting must haves",
+   "count": 37,
+   "new": []
+  },
+  {
+   "seed": "home bar accessories",
+   "count": 119,
+   "new": []
+  },
+  {
+   "seed": "desk setup",
+   "count": 252,
+   "new": []
+  }
+ ]
+}

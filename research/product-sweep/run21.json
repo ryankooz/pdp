@@ -1,0 +1,65 @@
+{
+ "run": 21,
+ "rows": [
+  {
+   "seed": "gifts for daughter",
+   "count": 304,
+   "new": []
+  },
+  {
+   "seed": "gifts for son",
+   "count": 306,
+   "new": []
+  },
+  {
+   "seed": "gifts for wife",
+   "count": 351,
+   "new": []
+  },
+  {
+   "seed": "gifts for husband",
+   "count": 337,
+   "new": []
+  },
+  {
+   "seed": "gifts for boyfriend",
+   "count": 340,
+   "new": []
+  },
+  {
+   "seed": "gifts for girlfriend",
+   "count": 359,
+   "new": []
+  },
+  {
+   "seed": "anniversary gifts",
+   "count": 295,
+   "new": []
+  },
+  {
+   "seed": "galentines gifts",
+   "count": 205,
+   "new": []
+  },
+  {
+   "seed": "mothers day gifts",
+   "count": 243,
+   "new": []
+  },
+  {
+   "seed": "fathers day gifts",
+   "count": 239,
+   "new": []
+  },
+  {
+   "seed": "graduation gifts",
+   "count": 285,
+   "new": []
+  },
+  {
+   "seed": "retirement gifts",
+   "count": 293,
+   "new": []
+  }
+ ]
+}

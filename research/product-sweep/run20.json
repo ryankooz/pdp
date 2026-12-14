@@ -1,0 +1,65 @@
+{
+ "run": 20,
+ "rows": [
+  {
+   "seed": "gifts for camping lovers",
+   "count": 18,
+   "new": []
+  },
+  {
+   "seed": "gifts for beach lovers",
+   "count": 50,
+   "new": []
+  },
+  {
+   "seed": "gifts for cruise lovers",
+   "count": 21,
+   "new": []
+  },
+  {
+   "seed": "gifts for travelers",
+   "count": 263,
+   "new": []
+  },
+  {
+   "seed": "gifts for introverts",
+   "count": 56,
+   "new": []
+  },
+  {
+   "seed": "gifts for overthinkers",
+   "count": 14,
+   "new": []
+  },
+  {
+   "seed": "gifts for people who are always cold",
+   "count": 51,
+   "new": []
+  },
+  {
+   "seed": "gifts for people who have everything",
+   "count": 159,
+   "new": []
+  },
+  {
+   "seed": "gifts for long distance friends",
+   "count": 81,
+   "new": []
+  },
+  {
+   "seed": "gifts for best friend",
+   "count": 291,
+   "new": []
+  },
+  {
+   "seed": "gifts for sister",
+   "count": 326,
+   "new": []
+  },
+  {
+   "seed": "gifts for brother",
+   "count": 330,
+   "new": []
+  }
+ ]
+}

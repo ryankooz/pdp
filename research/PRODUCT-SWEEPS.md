@@ -304,3 +304,71 @@
 | gifts for teen boys | 333 | first pass |
 | gifts for college students | 210 | first pass |
 | gifts for coworkers | 339 | first pass |
+
+## Sweep 19 (2026-12-14 23:44 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for boss | 310 | first pass |
+| gifts for hairstylists | 143 | first pass |
+| gifts for dental hygienists | 30 | first pass |
+| gifts for pharmacists | 47 | first pass |
+| gifts for social workers | 64 | first pass |
+| gifts for flight attendants | 86 | first pass |
+| gifts for pilots | 186 | first pass |
+| gifts for real estate agents | 60 | first pass |
+| gifts for gamers who have everything | 16 | first pass |
+| gifts for anime lovers | 105 | first pass |
+| gifts for harry potter fans alternative | 0 | — |
+| gifts for taylor swift fans alternative | 0 | — |
+
+## Sweep 20 (2026-12-14 23:47 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for camping lovers | 18 | first pass |
+| gifts for beach lovers | 50 | first pass |
+| gifts for cruise lovers | 21 | first pass |
+| gifts for travelers | 263 | first pass |
+| gifts for introverts | 56 | first pass |
+| gifts for overthinkers | 14 | first pass |
+| gifts for people who are always cold | 51 | first pass |
+| gifts for people who have everything | 159 | first pass |
+| gifts for long distance friends | 81 | first pass |
+| gifts for best friend | 291 | first pass |
+| gifts for sister | 326 | first pass |
+| gifts for brother | 330 | first pass |
+
+## Sweep 21 (2026-12-14 23:50 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for daughter | 304 | first pass |
+| gifts for son | 306 | first pass |
+| gifts for wife | 351 | first pass |
+| gifts for husband | 337 | first pass |
+| gifts for boyfriend | 340 | first pass |
+| gifts for girlfriend | 359 | first pass |
+| anniversary gifts | 295 | first pass |
+| galentines gifts | 205 | first pass |
+| mothers day gifts | 243 | first pass |
+| fathers day gifts | 239 | first pass |
+| graduation gifts | 285 | first pass |
+| retirement gifts | 293 | first pass |
+
+## Sweep 22 (2026-12-14 23:53 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| housewarming gifts | 317 | first pass |
+| sympathy gifts | 259 | first pass |
+| get well gifts | 246 | first pass |
+| new baby gifts | 214 | first pass |
+| baby shower gifts | 352 | first pass |
+| wedding gifts | 347 | first pass |
+| stocking stuffers | 332 | first pass |
+| white elephant gifts | 374 | first pass |
+| secret santa gifts | 338 | first pass |
+| easter basket stuffers | 205 | first pass |
+| spring cleaning | 213 | first pass |
+| new year resolution | 239 | first pass |

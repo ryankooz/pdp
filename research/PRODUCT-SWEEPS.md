@@ -236,3 +236,71 @@
 | tattoo removal | 280 | first pass |
 | teacher must haves | 215 | first pass |
 | christian gifts | 344 | first pass |
+
+## Sweep 15 (2026-12-14 23:30 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for hunters | 231 | first pass |
+| gifts for golfers | 228 | first pass |
+| gifts for pickleball players | 59 | first pass |
+| gifts for truckers | 85 | first pass |
+| gifts for firefighters | 149 | first pass |
+| gifts for police officers | 125 | first pass |
+| gifts for veterans | 197 | first pass |
+| gifts for electricians | 95 | first pass |
+| gifts for mechanics | 196 | first pass |
+| gifts for welders | 73 | first pass |
+| gifts for farmers | 184 | first pass |
+| gifts for horse lovers | 136 | first pass |
+
+## Sweep 16 (2026-12-14 23:33 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for chicken owners | 37 | first pass |
+| gifts for beekeepers | 32 | first pass |
+| gifts for bird watchers | 88 | first pass |
+| gifts for hikers | 190 | first pass |
+| gifts for kayakers | 34 | first pass |
+| gifts for skiers | 155 | first pass |
+| gifts for cyclists | 187 | first pass |
+| gifts for swimmers | 152 | first pass |
+| gifts for yoga lovers | 35 | first pass |
+| gifts for dancers | 210 | first pass |
+| gifts for musicians | 237 | first pass |
+| gifts for guitar players | 129 | first pass |
+
+## Sweep 17 (2026-12-14 23:37 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for artists | 239 | first pass |
+| gifts for photographers | 173 | first pass |
+| gifts for writers | 199 | first pass |
+| gifts for puzzle lovers | 58 | first pass |
+| gifts for lego lovers | 53 | first pass |
+| gifts for disc golfers | 32 | first pass |
+| gifts for boaters | 114 | first pass |
+| gifts for rv owners | 43 | first pass |
+| gifts for grill masters | 14 | first pass |
+| gifts for bbq lovers | 29 | first pass |
+| gifts for wine lovers | 149 | first pass |
+| gifts for whiskey lovers | 65 | first pass |
+
+## Sweep 18 (2026-12-14 23:40 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for beer lovers | 72 | first pass |
+| gifts for plant moms | 16 | first pass |
+| gifts for cat dads | 25 | first pass |
+| gifts for dog dads | 43 | first pass |
+| gifts for new dads | 202 | first pass |
+| gifts for new homeowners | 129 | first pass |
+| gifts for retirees | 70 | first pass |
+| gifts for grandpa | 337 | first pass |
+| gifts for teen girls | 370 | first pass |
+| gifts for teen boys | 333 | first pass |
+| gifts for college students | 210 | first pass |
+| gifts for coworkers | 339 | first pass |

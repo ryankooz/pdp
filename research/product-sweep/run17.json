@@ -1,0 +1,65 @@
+{
+ "run": 17,
+ "rows": [
+  {
+   "seed": "gifts for artists",
+   "count": 239,
+   "new": []
+  },
+  {
+   "seed": "gifts for photographers",
+   "count": 173,
+   "new": []
+  },
+  {
+   "seed": "gifts for writers",
+   "count": 199,
+   "new": []
+  },
+  {
+   "seed": "gifts for puzzle lovers",
+   "count": 58,
+   "new": []
+  },
+  {
+   "seed": "gifts for lego lovers",
+   "count": 53,
+   "new": []
+  },
+  {
+   "seed": "gifts for disc golfers",
+   "count": 32,
+   "new": []
+  },
+  {
+   "seed": "gifts for boaters",
+   "count": 114,
+   "new": []
+  },
+  {
+   "seed": "gifts for rv owners",
+   "count": 43,
+   "new": []
+  },
+  {
+   "seed": "gifts for grill masters",
+   "count": 14,
+   "new": []
+  },
+  {
+   "seed": "gifts for bbq lovers",
+   "count": 29,
+   "new": []
+  },
+  {
+   "seed": "gifts for wine lovers",
+   "count": 149,
+   "new": []
+  },
+  {
+   "seed": "gifts for whiskey lovers",
+   "count": 65,
+   "new": []
+  }
+ ]
+}

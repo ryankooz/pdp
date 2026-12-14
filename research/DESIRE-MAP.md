@@ -52,3 +52,27 @@ The framework the user pasted on Dec 14, kept as a reference. Pick a desire firs
 | Etsy | 403 |
 | Google Trends API | 404 |
 | Shopify `/products.json` on competitor stores | Works |
+
+## What makes a good product (checklist)
+1. **Mass desire, not a "cool item".** It fills one of the 15 desires above, and a big group already wants it.
+2. **A clear way to stand out:** a new mechanism, or an underserved buyer.
+3. **Demonstrable:** the result shows in 3 seconds of video ("what IS that?", or a visible before and after).
+4. **Problem-aware searches already exist:** autocomplete fills in long variations ("for large dogs", "with thermostat").
+5. **Order value over $60 after bundles. 3x+ markup. Selling price $40–80.**
+6. **Light, not fragile, few sizes.** Apparel with sizing means returns.
+7. **Not in stores at the same price**, and not something everyone already owns.
+8. **No claim risk:** no health, weight or anti-aging claims, no weapons, no licensed characters, no adult products.
+9. **Proof it sells:** ads running 30+ days, Amazon Movers & Shakers, competitors adding new ads.
+10. **Timing:** a rising or seasonal Trends line, launched 4–6 weeks before the peak.
+11. **You believe in it, and you have the most ad ideas for it.**
+
+## Product shortlist, Dec 14 (Amazon and Google autocomplete)
+| Product | Desire | Window | Autocomplete signal | Notes |
+|---|---|---|---|---|
+| Long-distance touch bracelets or lamps | Love (6) | Valentine's: launch now | "…touch bracelets for couples", "…cheap", "friendship lamps set of 3" | Shows the wow on video, light, sells as a pair ($50–80). **Top pick for Feb.** |
+| Indoor seed-starting kit (heat mat + trays + dome) | Gardener identity (7) | Spring: launch late Jan | "…heat mat with thermostat", "indoor seed starting station" | Garden's Pulse proves $65–90 kits. Light. |
+| Dog enrichment bundle (lick mat + snuffle mat + puzzle) | Pet guilt (12), dog mom (7) | Evergreen | "snuffle mat for large dogs", "lick mat for anxiety" (no anxiety claim) | Each piece is cheap, so bundle to $60+. Fun on video. |
+| Winter car or blackout kit (window breaker, ice scraper, crank radio, light) | Fear (1) | Winter: now | "car must haves emergency kit / for winter", "blackout essentials apartment" | Bundle value. The crank radio is the heaviest piece. |
+| Book nook kits / reader gifts | Book lover identity (7) | Valentine's and evergreen | "book nook kits for adults", "kindle accessories for reading in bed" | Avoid licensed themes (HP, Lego). Price $35–60. |
+| Cozy sticker book (3D room scenes) | Calm (10), cozy | Trending now | Many variants, sold at Target and Walmart | Cheap, and brand (Cocowyo) and retail competition. **Watch only.** |
+| "Do not let a [gym / dinosaur / soccer] mom see this" products | Identity (7) | Evergreen | Amazon autocomplete shows these hooks are searched | Use the hook format on any identity product. |

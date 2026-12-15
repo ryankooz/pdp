@@ -1,0 +1,74 @@
+{
+ "run": 363,
+ "rows": [
+  {
+   "seed": "my hands are always",
+   "count": 173,
+   "new": []
+  },
+  {
+   "seed": "my kids wont",
+   "count": 180,
+   "new": []
+  },
+  {
+   "seed": "my dog wont",
+   "count": 191,
+   "new": [
+    "my dog wont go up the stairs"
+   ]
+  },
+  {
+   "seed": "my cat wont",
+   "count": 192,
+   "new": [
+    "my car wont turn over"
+   ]
+  },
+  {
+   "seed": "why does my dog",
+   "count": 206,
+   "new": [
+    "why does my dog keep farting",
+    "why does my dog sit on me"
+   ]
+  },
+  {
+   "seed": "why does my cat",
+   "count": 203,
+   "new": []
+  },
+  {
+   "seed": "why is my house so",
+   "count": 155,
+   "new": [
+    "why is my house so low on zillow"
+   ]
+  },
+  {
+   "seed": "why is my room so",
+   "count": 158,
+   "new": []
+  },
+  {
+   "seed": "why are my plants",
+   "count": 199,
+   "new": []
+  },
+  {
+   "seed": "why does my car",
+   "count": 206,
+   "new": []
+  },
+  {
+   "seed": "my bed is",
+   "count": 205,
+   "new": []
+  },
+  {
+   "seed": "my apartment is",
+   "count": 182,
+   "new": []
+  }
+ ]
+}

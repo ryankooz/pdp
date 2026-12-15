@@ -6135,3 +6135,37 @@
 | my house keeps | 115 | first pass |
 | my hair keeps | 163 | — |
 | my feet are always | 171 | first pass |
+
+## Sweep 362 (2026-12-15 19:21 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| personal alarm for women | 132 | first pass |
+| portable door lock | 235 | first pass |
+| safety keychain for women | 39 | first pass |
+| college safety kit | 74 | first pass |
+| solo travel safety | 73 | first pass |
+| dorm safety | 135 | first pass |
+| walking alone at night | 141 | first pass |
+| hotel safety devices | 21 | first pass |
+| kids gps tracker | 220 | first pass |
+| safety gifts for daughter | 4 | first pass |
+| apartment security for renters | 11 | first pass |
+| night running safety light | 8 | first pass |
+
+## Sweep 363 (2026-12-15 19:24 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| my hands are always | 173 | first pass |
+| my kids wont | 180 | first pass |
+| my dog wont | 191 | my dog wont go up the stairs |
+| my cat wont | 192 | my car wont turn over |
+| why does my dog | 206 | why does my dog keep farting, why does my dog sit on me |
+| why does my cat | 203 | first pass |
+| why is my house so | 155 | why is my house so low on zillow |
+| why is my room so | 158 | first pass |
+| why are my plants | 199 | first pass |
+| why does my car | 206 | first pass |
+| my bed is | 205 | first pass |
+| my apartment is | 182 | first pass |

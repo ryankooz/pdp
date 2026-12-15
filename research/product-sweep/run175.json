@@ -1,0 +1,65 @@
+{
+ "run": 175,
+ "rows": [
+  {
+   "seed": "how to clean car interior",
+   "count": 186,
+   "new": []
+  },
+  {
+   "seed": "how to clean couch",
+   "count": 197,
+   "new": []
+  },
+  {
+   "seed": "how to clean carpet stains",
+   "count": 138,
+   "new": []
+  },
+  {
+   "seed": "how to clean windows streak free",
+   "count": 48,
+   "new": []
+  },
+  {
+   "seed": "how to clean blinds",
+   "count": 189,
+   "new": []
+  },
+  {
+   "seed": "how to clean baseboards",
+   "count": 185,
+   "new": []
+  },
+  {
+   "seed": "how to clean ceiling fan",
+   "count": 160,
+   "new": []
+  },
+  {
+   "seed": "how to clean shower glass",
+   "count": 187,
+   "new": []
+  },
+  {
+   "seed": "how to clean makeup brushes",
+   "count": 173,
+   "new": []
+  },
+  {
+   "seed": "how to clean dog bed",
+   "count": 146,
+   "new": []
+  },
+  {
+   "seed": "how to clean air vents",
+   "count": 174,
+   "new": []
+  },
+  {
+   "seed": "how to clean dryer vent",
+   "count": 173,
+   "new": []
+  }
+ ]
+}

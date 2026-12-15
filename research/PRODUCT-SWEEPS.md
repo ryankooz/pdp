@@ -2956,3 +2956,37 @@
 | waffle maker | 341 | first pass |
 | mini waffle maker | 332 | first pass |
 | popcorn maker | 336 | first pass |
+
+## Sweep 175 (2026-12-15 08:38 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to clean car interior | 186 | first pass |
+| how to clean couch | 197 | first pass |
+| how to clean carpet stains | 138 | first pass |
+| how to clean windows streak free | 48 | first pass |
+| how to clean blinds | 189 | first pass |
+| how to clean baseboards | 185 | first pass |
+| how to clean ceiling fan | 160 | first pass |
+| how to clean shower glass | 187 | first pass |
+| how to clean makeup brushes | 173 | first pass |
+| how to clean dog bed | 146 | first pass |
+| how to clean air vents | 174 | first pass |
+| how to clean dryer vent | 173 | first pass |
+
+## Sweep 176 (2026-12-15 08:41 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to clean mattress | 200 | first pass |
+| how to clean pillows | 186 | first pass |
+| how to clean keyboard | 190 | first pass |
+| how to clean earbuds | 197 | first pass |
+| how to clean glasses | 193 | first pass |
+| how to clean gutters | 182 | first pass |
+| how to clean stove top | 187 | first pass |
+| how to clean microwave | 198 | first pass |
+| cotton candy machine | 327 | first pass |
+| snow cone machine | 274 | first pass |
+| chocolate fountain | 309 | first pass |
+| fondue set | 309 | first pass |

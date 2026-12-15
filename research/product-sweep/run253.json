@@ -1,0 +1,74 @@
+{
+ "run": 253,
+ "rows": [
+  {
+   "seed": "matching family shirts",
+   "count": 216,
+   "new": []
+  },
+  {
+   "seed": "matching christmas pajamas",
+   "count": 316,
+   "new": []
+  },
+  {
+   "seed": "matching couple",
+   "count": 322,
+   "new": []
+  },
+  {
+   "seed": "his and hers gifts",
+   "count": 133,
+   "new": []
+  },
+  {
+   "seed": "mr and mrs gifts",
+   "count": 154,
+   "new": []
+  },
+  {
+   "seed": "newlywed christmas gifts",
+   "count": 28,
+   "new": []
+  },
+  {
+   "seed": "honeymoon gifts",
+   "count": 180,
+   "new": []
+  },
+  {
+   "seed": "scrapbook kit",
+   "count": 322,
+   "new": []
+  },
+  {
+   "seed": "journal for women",
+   "count": 355,
+   "new": []
+  },
+  {
+   "seed": "guided journal",
+   "count": 273,
+   "new": []
+  },
+  {
+   "seed": "prayer journal",
+   "count": 344,
+   "new": [
+    "prayer journal priscilla shirer",
+    "prayer journal removable pages",
+    "prayer journal stickers for women",
+    "prayer journal supplies for women",
+    "prayer journal with name"
+   ]
+  },
+  {
+   "seed": "gratitude journal",
+   "count": 346,
+   "new": [
+    "gratitude journal for women with prompts",
+    "gratitude journal without prompts"
+   ]
+  }
+ ]
+}

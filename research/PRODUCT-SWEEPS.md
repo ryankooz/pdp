@@ -4265,3 +4265,37 @@
 | handprint kit | 214 | first pass |
 | paw print kit | 225 | first pass |
 | photo album | 348 | photo albums amazon, polaroid photo album kids |
+
+## Sweep 252 (2026-12-15 12:59 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cruise must haves | 140 | first pass |
+| cruise essentials list | 154 | first pass |
+| cruise lanyard | 260 | first pass |
+| magnetic hooks for cruise | 115 | first pass |
+| cruise outfit | 297 | first pass |
+| girls trip | 377 | first pass |
+| girls trip gifts | 143 | first pass |
+| girls trip shirts | 90 | first pass |
+| bachelorette gift bags | 118 | first pass |
+| family reunion | 338 | first pass |
+| family reunion shirts | 168 | first pass |
+| family vacation shirts | 175 | first pass |
+
+## Sweep 253 (2026-12-15 13:02 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| matching family shirts | 216 | first pass |
+| matching christmas pajamas | 316 | first pass |
+| matching couple | 322 | first pass |
+| his and hers gifts | 133 | first pass |
+| mr and mrs gifts | 154 | first pass |
+| newlywed christmas gifts | 28 | first pass |
+| honeymoon gifts | 180 | first pass |
+| scrapbook kit | 322 | first pass |
+| journal for women | 355 | first pass |
+| guided journal | 273 | first pass |
+| prayer journal | 344 | prayer journal priscilla shirer, prayer journal removable pages, prayer journal stickers for women, prayer journal supplies for women, prayer journal with name |
+| gratitude journal | 346 | gratitude journal for women with prompts, gratitude journal without prompts |

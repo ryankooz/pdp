@@ -1,0 +1,65 @@
+{
+ "run": 107,
+ "rows": [
+  {
+   "seed": "peel and stick",
+   "count": 309,
+   "new": []
+  },
+  {
+   "seed": "magnetic organizer",
+   "count": 284,
+   "new": []
+  },
+  {
+   "seed": "rechargeable lamp",
+   "count": 332,
+   "new": []
+  },
+  {
+   "seed": "cordless",
+   "count": 303,
+   "new": []
+  },
+  {
+   "seed": "self cleaning",
+   "count": 328,
+   "new": []
+  },
+  {
+   "seed": "collapsible",
+   "count": 302,
+   "new": []
+  },
+  {
+   "seed": "weighted",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "portable",
+   "count": 285,
+   "new": []
+  },
+  {
+   "seed": "mini",
+   "count": 340,
+   "new": []
+  },
+  {
+   "seed": "smart",
+   "count": 359,
+   "new": []
+  },
+  {
+   "seed": "ai powered",
+   "count": 352,
+   "new": []
+  },
+  {
+   "seed": "light up",
+   "count": 320,
+   "new": []
+  }
+ ]
+}

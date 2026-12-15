@@ -1800,3 +1800,54 @@
 | mothers day gifts | 243 | first pass |
 | fathers day gifts | 239 | first pass |
 | graduation gifts | 284 | — |
+
+## Sweep 107 (2026-12-15 04:53 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| peel and stick | 309 | first pass |
+| magnetic organizer | 284 | first pass |
+| rechargeable lamp | 332 | first pass |
+| cordless | 303 | first pass |
+| self cleaning | 328 | first pass |
+| collapsible | 302 | first pass |
+| weighted | 324 | first pass |
+| portable | 285 | first pass |
+| mini | 340 | first pass |
+| smart | 359 | first pass |
+| ai powered | 352 | first pass |
+| light up | 320 | first pass |
+
+## Sweep 108 (2026-12-15 04:56 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| glow in the dark | 312 | first pass |
+| silicone | 326 | first pass |
+| bamboo | 345 | first pass |
+| personalized | 313 | first pass |
+| custom photo | 318 | first pass |
+| 3d printed | 351 | first pass |
+| waterproof | 309 | first pass |
+| anti slip | 314 | first pass |
+| no drill | 289 | first pass |
+| over the door | 287 | first pass |
+| wall mounted | 293 | first pass |
+| clip on | 303 | first pass |
+
+## Sweep 109 (2026-12-15 04:59 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| stackable | 327 | first pass |
+| foldable | 307 | first pass |
+| retirement gifts | 292 | — |
+| housewarming gifts | 317 | first pass |
+| sympathy gifts | 259 | first pass |
+| get well gifts | 246 | first pass |
+| new baby gifts | 214 | first pass |
+| baby shower gifts | 352 | first pass |
+| wedding gifts | 348 | wedding gift ideas |
+| stocking stuffers | 332 | stocking stuffers for men 2026, stocking stuffers women reddit |
+| white elephant gifts | 373 | white elephant gifts at 5 below, white elephant gifts from walmart, white elephant gifts that start with e, white elephant gifts that start with the letter r |
+| secret santa gifts | 338 | secret santa gift ideas reddit, secret santa gifts under 25 |

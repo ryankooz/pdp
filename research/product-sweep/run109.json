@@ -1,0 +1,78 @@
+{
+ "run": 109,
+ "rows": [
+  {
+   "seed": "stackable",
+   "count": 327,
+   "new": []
+  },
+  {
+   "seed": "foldable",
+   "count": 307,
+   "new": []
+  },
+  {
+   "seed": "retirement gifts",
+   "count": 292,
+   "new": []
+  },
+  {
+   "seed": "housewarming gifts",
+   "count": 317,
+   "new": []
+  },
+  {
+   "seed": "sympathy gifts",
+   "count": 259,
+   "new": []
+  },
+  {
+   "seed": "get well gifts",
+   "count": 246,
+   "new": []
+  },
+  {
+   "seed": "new baby gifts",
+   "count": 214,
+   "new": []
+  },
+  {
+   "seed": "baby shower gifts",
+   "count": 352,
+   "new": []
+  },
+  {
+   "seed": "wedding gifts",
+   "count": 348,
+   "new": [
+    "wedding gift ideas"
+   ]
+  },
+  {
+   "seed": "stocking stuffers",
+   "count": 332,
+   "new": [
+    "stocking stuffers for men 2026",
+    "stocking stuffers women reddit"
+   ]
+  },
+  {
+   "seed": "white elephant gifts",
+   "count": 373,
+   "new": [
+    "white elephant gifts at 5 below",
+    "white elephant gifts from walmart",
+    "white elephant gifts that start with e",
+    "white elephant gifts that start with the letter r"
+   ]
+  },
+  {
+   "seed": "secret santa gifts",
+   "count": 338,
+   "new": [
+    "secret santa gift ideas reddit",
+    "secret santa gifts under 25"
+   ]
+  }
+ ]
+}

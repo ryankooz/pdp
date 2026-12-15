@@ -1,0 +1,65 @@
+{
+ "run": 56,
+ "rows": [
+  {
+   "seed": "pickleball set",
+   "count": 296,
+   "new": []
+  },
+  {
+   "seed": "golf training aid",
+   "count": 284,
+   "new": []
+  },
+  {
+   "seed": "golf gadgets",
+   "count": 233,
+   "new": []
+  },
+  {
+   "seed": "fishing lures",
+   "count": 354,
+   "new": []
+  },
+  {
+   "seed": "tackle box",
+   "count": 355,
+   "new": []
+  },
+  {
+   "seed": "hunting gear",
+   "count": 344,
+   "new": []
+  },
+  {
+   "seed": "trail camera",
+   "count": 332,
+   "new": []
+  },
+  {
+   "seed": "binoculars",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "telescope",
+   "count": 360,
+   "new": []
+  },
+  {
+   "seed": "metal detector",
+   "count": 374,
+   "new": []
+  },
+  {
+   "seed": "rock tumbler",
+   "count": 327,
+   "new": []
+  },
+  {
+   "seed": "gemstone dig kit",
+   "count": 132,
+   "new": []
+  }
+ ]
+}

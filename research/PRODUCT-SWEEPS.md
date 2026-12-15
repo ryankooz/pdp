@@ -2514,3 +2514,37 @@
 | valentines gifts for kids | 186 | first pass |
 | valentines gifts for teachers | 102 | first pass |
 | valentines basket | 201 | first pass |
+
+## Sweep 149 (2026-12-15 07:11 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| bar cart decor | 134 | first pass |
+| man cave ideas | 191 | first pass |
+| garage gym must haves | 7 | first pass |
+| golf simulator | 357 | first pass |
+| fire pit accessories | 178 | first pass |
+| griddle accessories | 270 | first pass |
+| outdoor kitchen ideas | 192 | first pass |
+| tailgate gadgets | 26 | first pass |
+| fishing gadgets | 226 | first pass |
+| hunting gadgets | 222 | first pass |
+| woodworking gadgets | 209 | first pass |
+| mechanic gadgets | 82 | first pass |
+
+## Sweep 150 (2026-12-15 07:14 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| handyman gadgets | 15 | first pass |
+| lawn care gadgets | 99 | first pass |
+| pool gadgets | 206 | first pass |
+| beer gadgets | 197 | first pass |
+| valentines box | 221 | first pass |
+| couples matching | 332 | first pass |
+| matching bracelets | 312 | first pass |
+| couples necklace | 280 | first pass |
+| promise ring | 336 | first pass |
+| name necklace | 331 | first pass |
+| photo gift | 255 | first pass |
+| custom portrait | 265 | first pass |

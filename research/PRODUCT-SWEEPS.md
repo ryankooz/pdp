@@ -5863,3 +5863,37 @@
 | gifts for vets | 136 | first pass |
 | gifts for hairdressers | 113 | gifts for hairdressers female bling, gifts for hairdressers female candle |
 | gifts for estheticians | 39 | unique gifts for an esthetician |
+
+## Sweep 346 (2026-12-15 18:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| godparent proposal | 170 | first pass |
+| godmother proposal box | 22 | first pass |
+| baptism gifts for boy | 208 | first pass |
+| baptism gifts for girl | 250 | first pass |
+| christening gift | 224 | first pass |
+| baby dedication gifts | 83 | first pass |
+| bar mitzvah gifts | 132 | first pass |
+| bat mitzvah gifts | 163 | first pass |
+| quinceanera gifts | 162 | first pass |
+| baptism keepsake | 161 | first pass |
+| cross for baby | 193 | first pass |
+| baby's first bible | 149 | first pass |
+
+## Sweep 347 (2026-12-15 18:29 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for nail techs | 63 | gifts for nail techs bulk, gifts for nail techs from client, gifts for nail techs goth |
+| gifts for lawyers | 160 | — |
+| gifts for accountants | 97 | first pass |
+| gifts for therapists | 156 | gifts for therapists mug |
+| gifts for counselors | 139 | gifts for counselors and therapists |
+| gifts for volunteers | 125 | first pass |
+| gifts for church ladies | 25 | first pass |
+| viral kitchen gadgets | 18 | first pass |
+| viral amazon finds | 25 | first pass |
+| amazon finds home | 145 | first pass |
+| amazon must haves 2026 | 30 | amazon must haves 2026 home |
+| target finds | 192 | first pass |

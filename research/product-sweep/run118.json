@@ -1,0 +1,71 @@
+{
+ "run": 118,
+ "rows": [
+  {
+   "seed": "cozy gifts",
+   "count": 292,
+   "new": []
+  },
+  {
+   "seed": "hygge",
+   "count": 361,
+   "new": []
+  },
+  {
+   "seed": "cold weather must haves",
+   "count": 35,
+   "new": []
+  },
+  {
+   "seed": "winter must haves",
+   "count": 146,
+   "new": []
+  },
+  {
+   "seed": "heated",
+   "count": 314,
+   "new": [
+    "heated grinch robe",
+    "heated hair brush",
+    "heated lunch box for adults",
+    "heated mat pilates",
+    "heated vest men"
+   ]
+  },
+  {
+   "seed": "hand warmers",
+   "count": 361,
+   "new": []
+  },
+  {
+   "seed": "stained shoes",
+   "count": 117,
+   "new": []
+  },
+  {
+   "seed": "smelly shoes",
+   "count": 186,
+   "new": []
+  },
+  {
+   "seed": "pilling clothes",
+   "count": 137,
+   "new": []
+  },
+  {
+   "seed": "sweaty hands",
+   "count": 218,
+   "new": []
+  },
+  {
+   "seed": "hair tie dent",
+   "count": 17,
+   "new": []
+  },
+  {
+   "seed": "static hair",
+   "count": 214,
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "run": 117,
+ "rows": [
+  {
+   "seed": "gifts for vets",
+   "count": 136,
+   "new": []
+  },
+  {
+   "seed": "gifts for hairdressers",
+   "count": 113,
+   "new": []
+  },
+  {
+   "seed": "gifts for estheticians",
+   "count": 39,
+   "new": []
+  },
+  {
+   "seed": "gifts for nail techs",
+   "count": 60,
+   "new": []
+  },
+  {
+   "seed": "gifts for lawyers",
+   "count": 161,
+   "new": []
+  },
+  {
+   "seed": "gifts for accountants",
+   "count": 97,
+   "new": []
+  },
+  {
+   "seed": "gifts for therapists",
+   "count": 156,
+   "new": []
+  },
+  {
+   "seed": "gifts for counselors",
+   "count": 138,
+   "new": []
+  },
+  {
+   "seed": "gifts for volunteers",
+   "count": 125,
+   "new": []
+  },
+  {
+   "seed": "gifts for church ladies",
+   "count": 25,
+   "new": []
+  },
+  {
+   "seed": "bath lover gifts",
+   "count": 14,
+   "new": []
+  },
+  {
+   "seed": "candle lover gifts",
+   "count": 12,
+   "new": []
+  }
+ ]
+}

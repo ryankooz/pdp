@@ -1953,3 +1953,54 @@
 | home office ideas | 186 | first pass |
 | self care gifts | 273 | — |
 | spa day at home | 171 | first pass |
+
+## Sweep 116 (2026-12-15 05:22 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for boy moms | 71 | first pass |
+| gifts for girl moms | 71 | first pass |
+| gifts for twin moms | 22 | first pass |
+| gifts for new grandma | 173 | first pass |
+| gifts for step mom | 91 | first pass |
+| gifts for mother in law | 275 | first pass |
+| gifts for aunt | 270 | first pass |
+| gifts for godmother | 117 | first pass |
+| gifts for nurses week | 79 | first pass |
+| gifts for nicu nurses | 21 | first pass |
+| gifts for labor and delivery nurses | 33 | first pass |
+| gifts for dental assistants | 21 | first pass |
+
+## Sweep 117 (2026-12-15 05:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for vets | 136 | first pass |
+| gifts for hairdressers | 113 | first pass |
+| gifts for estheticians | 39 | first pass |
+| gifts for nail techs | 60 | first pass |
+| gifts for lawyers | 161 | first pass |
+| gifts for accountants | 97 | first pass |
+| gifts for therapists | 156 | first pass |
+| gifts for counselors | 138 | first pass |
+| gifts for volunteers | 125 | first pass |
+| gifts for church ladies | 25 | first pass |
+| bath lover gifts | 14 | first pass |
+| candle lover gifts | 12 | first pass |
+
+## Sweep 118 (2026-12-15 05:29 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cozy gifts | 292 | first pass |
+| hygge | 361 | first pass |
+| cold weather must haves | 35 | first pass |
+| winter must haves | 146 | first pass |
+| heated | 314 | heated grinch robe, heated hair brush, heated lunch box for adults, heated mat pilates, heated vest men |
+| hand warmers | 361 | first pass |
+| stained shoes | 117 | first pass |
+| smelly shoes | 186 | first pass |
+| pilling clothes | 137 | first pass |
+| sweaty hands | 218 | first pass |
+| hair tie dent | 17 | first pass |
+| static hair | 214 | — |

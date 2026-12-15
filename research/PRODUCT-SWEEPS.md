@@ -1409,3 +1409,20 @@
 | rust remover | 297 | first pass |
 | silver polish | 335 | first pass |
 | jewelry cleaner | 351 | first pass |
+
+## Sweep 84 (2026-12-15 03:36 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sneaker cleaner | 293 | first pass |
+| white shoes cleaner | 185 | first pass |
+| gifts for yoga lovers | 35 | first pass |
+| gifts for dancers | 210 | first pass |
+| gifts for musicians | 237 | first pass |
+| gifts for guitar players | 129 | first pass |
+| gifts for artists | 239 | first pass |
+| gifts for photographers | 173 | first pass |
+| gifts for writers | 199 | first pass |
+| gifts for puzzle lovers | 58 | first pass |
+| gifts for lego lovers | 53 | first pass |
+| gifts for disc golfers | 32 | first pass |

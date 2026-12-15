@@ -1,0 +1,65 @@
+{
+ "run": 84,
+ "rows": [
+  {
+   "seed": "sneaker cleaner",
+   "count": 293,
+   "new": []
+  },
+  {
+   "seed": "white shoes cleaner",
+   "count": 185,
+   "new": []
+  },
+  {
+   "seed": "gifts for yoga lovers",
+   "count": 35,
+   "new": []
+  },
+  {
+   "seed": "gifts for dancers",
+   "count": 210,
+   "new": []
+  },
+  {
+   "seed": "gifts for musicians",
+   "count": 237,
+   "new": []
+  },
+  {
+   "seed": "gifts for guitar players",
+   "count": 129,
+   "new": []
+  },
+  {
+   "seed": "gifts for artists",
+   "count": 239,
+   "new": []
+  },
+  {
+   "seed": "gifts for photographers",
+   "count": 173,
+   "new": []
+  },
+  {
+   "seed": "gifts for writers",
+   "count": 199,
+   "new": []
+  },
+  {
+   "seed": "gifts for puzzle lovers",
+   "count": 58,
+   "new": []
+  },
+  {
+   "seed": "gifts for lego lovers",
+   "count": 53,
+   "new": []
+  },
+  {
+   "seed": "gifts for disc golfers",
+   "count": 32,
+   "new": []
+  }
+ ]
+}

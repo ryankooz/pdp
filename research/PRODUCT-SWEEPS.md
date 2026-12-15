@@ -2650,3 +2650,37 @@
 | mom necklace | 308 | first pass |
 | birthstone | 347 | birthstone for july |
 | memorial necklace | 256 | first pass |
+
+## Sweep 157 (2026-12-15 07:38 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pregnancy announcement ideas | 200 | first pass |
+| gender reveal ideas | 202 | first pass |
+| pregnancy gifts for first time moms | 72 | first pass |
+| push present | 214 | first pass |
+| baby milestone | 327 | first pass |
+| new dad survival kit | 43 | first pass |
+| baby shower gifts for dad | 51 | first pass |
+| breastfeeding must haves | 28 | first pass |
+| baby memory book | 302 | first pass |
+| baby handprint kit | 137 | first pass |
+| big sister gifts | 175 | first pass |
+| big brother gifts | 159 | first pass |
+
+## Sweep 158 (2026-12-15 07:41 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sibling gifts new baby | 23 | first pass |
+| first christmas baby | 276 | first pass |
+| baby's first birthday | 254 | first pass |
+| pregnancy must haves | 97 | first pass |
+| third trimester must haves | 9 | first pass |
+| nesting must haves | 13 | first pass |
+| going home outfit baby | 184 | first pass |
+| urn necklace | 299 | first pass |
+| pet memorial | 345 | first pass |
+| pet portrait | 263 | first pass |
+| dog tag | 352 | first pass |
+| cat collar | 321 | cat collar pendant, cat collars breakaway |

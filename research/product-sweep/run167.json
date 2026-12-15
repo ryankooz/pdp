@@ -1,0 +1,65 @@
+{
+ "run": 167,
+ "rows": [
+  {
+   "seed": "herb scissors",
+   "count": 187,
+   "new": []
+  },
+  {
+   "seed": "pizza oven accessories",
+   "count": 198,
+   "new": []
+  },
+  {
+   "seed": "ice cream maker",
+   "count": 328,
+   "new": []
+  },
+  {
+   "seed": "mandoline slicer",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "tortilla press",
+   "count": 313,
+   "new": []
+  },
+  {
+   "seed": "bread slicer",
+   "count": 319,
+   "new": []
+  },
+  {
+   "seed": "butter spreader",
+   "count": 299,
+   "new": []
+  },
+  {
+   "seed": "electric can opener",
+   "count": 355,
+   "new": []
+  },
+  {
+   "seed": "meat thermometer wireless",
+   "count": 252,
+   "new": []
+  },
+  {
+   "seed": "salad spinner",
+   "count": 340,
+   "new": []
+  },
+  {
+   "seed": "oil sprayer",
+   "count": 332,
+   "new": []
+  },
+  {
+   "seed": "garlic press",
+   "count": 347,
+   "new": []
+  }
+ ]
+}

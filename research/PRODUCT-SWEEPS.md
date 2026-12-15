@@ -2820,3 +2820,37 @@
 | tea infuser | 331 | first pass |
 | spice organizer | 313 | first pass |
 | knife sharpener | 347 | knife sharpener reviews |
+
+## Sweep 167 (2026-12-15 08:11 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| herb scissors | 187 | first pass |
+| pizza oven accessories | 198 | first pass |
+| ice cream maker | 328 | first pass |
+| mandoline slicer | 336 | first pass |
+| tortilla press | 313 | first pass |
+| bread slicer | 319 | first pass |
+| butter spreader | 299 | first pass |
+| electric can opener | 355 | first pass |
+| meat thermometer wireless | 252 | first pass |
+| salad spinner | 340 | first pass |
+| oil sprayer | 332 | first pass |
+| garlic press | 347 | first pass |
+
+## Sweep 168 (2026-12-15 08:14 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cheese grater electric | 211 | first pass |
+| kitchen timer | 342 | first pass |
+| cutting board with containers | 46 | first pass |
+| cutting board | 346 | first pass |
+| meal prep containers | 345 | first pass |
+| lunch box adults | 198 | first pass |
+| bento box | 359 | — |
+| salad container | 282 | first pass |
+| snack containers | 317 | first pass |
+| food storage | 347 | first pass |
+| vacuum sealer | 350 | first pass |
+| sous vide | 377 | sous vide prime rib roast |

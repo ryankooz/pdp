@@ -5285,3 +5285,37 @@
 | how to stay organized | 175 | how to get everything organized |
 | how to stop procrastinating | 173 | first pass |
 | how to wake up early | 182 | first pass |
+
+## Sweep 312 (2026-12-15 16:27 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| half birthday ideas | 107 | first pass |
+| birthday crown for kids | 74 | first pass |
+| birthday sash | 334 | first pass |
+| birthday board personalized | 10 | first pass |
+| birthday traditions for kids | 96 | first pass |
+| birthday banner reusable | 22 | first pass |
+| birthday plate personalized | 25 | first pass |
+| birthday interview kids | 24 | first pass |
+| birthday morning surprise | 50 | first pass |
+| birthday door decorations | 90 | first pass |
+| birthday box for kids | 56 | first pass |
+| 1st birthday keepsake | 170 | first pass |
+
+## Sweep 313 (2026-12-15 16:30 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to drink more water | 165 | first pass |
+| how to walk more | 115 | first pass |
+| how to stop eating late | 35 | first pass |
+| how to relax after work | 92 | how to rest after working out gta 6 |
+| how to keep dog warm | 165 | first pass |
+| how to keep cat entertained | 88 | first pass |
+| how to keep dog busy while at work | 41 | first pass |
+| how to clean dog ears | 165 | first pass |
+| how to trim dog nails | 149 | first pass |
+| how to bathe a dog | 179 | first pass |
+| how to keep dog cool | 174 | first pass |
+| how to travel with a dog | 140 | first pass |

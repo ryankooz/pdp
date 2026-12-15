@@ -1,0 +1,65 @@
+{
+ "run": 214,
+ "rows": [
+  {
+   "seed": "romantasy",
+   "count": 362,
+   "new": []
+  },
+  {
+   "seed": "fantasy book lover",
+   "count": 91,
+   "new": []
+  },
+  {
+   "seed": "dark romance",
+   "count": 365,
+   "new": []
+  },
+  {
+   "seed": "booktok",
+   "count": 353,
+   "new": []
+  },
+  {
+   "seed": "kindle",
+   "count": 332,
+   "new": []
+  },
+  {
+   "seed": "ereader",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "audiobook",
+   "count": 375,
+   "new": []
+  },
+  {
+   "seed": "book club",
+   "count": 371,
+   "new": []
+  },
+  {
+   "seed": "book club gift",
+   "count": 188,
+   "new": []
+  },
+  {
+   "seed": "book club kit",
+   "count": 123,
+   "new": []
+  },
+  {
+   "seed": "journaling kit",
+   "count": 272,
+   "new": []
+  },
+  {
+   "seed": "junk journal",
+   "count": 348,
+   "new": []
+  }
+ ]
+}

@@ -3619,3 +3619,20 @@
 | sensory toys | 348 | sensory toys lights music toddler, sensory toys rain |
 | kids tablet alternative | 15 | first pass |
 | kids camera | 331 | kids camera bag for boys, kids camera hot wheels, kids camera kids, kids camera with sd card |
+
+## Sweep 214 (2026-12-15 10:51 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| romantasy | 362 | first pass |
+| fantasy book lover | 91 | first pass |
+| dark romance | 365 | first pass |
+| booktok | 353 | first pass |
+| kindle | 332 | first pass |
+| ereader | 346 | first pass |
+| audiobook | 375 | first pass |
+| book club | 371 | first pass |
+| book club gift | 188 | first pass |
+| book club kit | 123 | first pass |
+| journaling kit | 272 | first pass |
+| junk journal | 348 | first pass |

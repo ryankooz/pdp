@@ -6917,3 +6917,37 @@
 | hiking gear for beginners | 50 | first pass |
 | beach wagon | 273 | beach wagon all terrain wheels, beach wagon aluminum or stainless frame, beach wagon bigger wheels, beach wagon for sand heavy duty, beach wagon table top |
 | pickleball accessories | 215 | pickleball accessories ball pick up, pickleball accessories women charms |
+
+## Sweep 408 (2026-12-15 21:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| interchangeable porch sign | 15 | first pass |
+| interchangeable door hanger | 36 | first pass |
+| seasonal door hanger | 36 | first pass |
+| front door wreath for all seasons | 17 | first pass |
+| interchangeable welcome sign | 156 | first pass |
+| personalized garden flag | 90 | first pass |
+| seasonal garden flags set | 34 | first pass |
+| 4th of july porch decor | 48 | first pass |
+| porch leaner sign | 46 | first pass |
+| personalized yard sign | 155 | first pass |
+| interchangeable wreath | 60 | first pass |
+| tennis gifts | 220 | — |
+
+## Sweep 409 (2026-12-15 22:02 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| disc golf gifts | 74 | disc golf gifts men, funny disc golf gifts |
+| hammock camping | 227 | hammock camping portable, hammock camping stuff, hammock camping swinging chair, hammock camping with mosquito net |
+| ebike accessories | 302 | aipas ebike accessories, ebike accessories front basket, ebike accessories fun, ebike accessories guts seat cover, ebike accessories helmet for girl, ebike accessories parts |
+| running gear for beginners | 128 | first pass |
+| swim accessories | 213 | first pass |
+| gym accessories for women | 121 | gym accessories for women cheetah |
+| yoga accessories | 224 | yoga accessories bands |
+| pilates at home | 224 | first pass |
+| walking pad accessories | 59 | first pass |
+| home gym ideas small space | 28 | first pass |
+| outdoor games for adults | 180 | outdoor relay games for adults no equipment |
+| super bowl party ideas | 128 | first pass |

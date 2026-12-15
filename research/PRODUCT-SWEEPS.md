@@ -4809,3 +4809,37 @@
 | gifts for youtubers | 70 | first pass |
 | gifts for programmers | 26 | first pass |
 | gifts for engineers | 199 | gifts for engineers computer, gifts for engineers playing cards, gifts for engineers puzzles |
+
+## Sweep 284 (2026-12-15 14:48 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| expecting dad | 150 | first pass |
+| dad to be gifts | 208 | first pass |
+| mom to be gifts | 204 | first pass |
+| pregnancy care package | 91 | first pass |
+| gender reveal gifts | 214 | first pass |
+| baby announcement ideas | 201 | first pass |
+| pregnancy announcement to husband | 98 | first pass |
+| pregnancy announcement to grandparents christmas | 5 | first pass |
+| pregnancy announcement shirt | 168 | first pass |
+| pregnancy countdown | 194 | first pass |
+| baby bump journal | 19 | first pass |
+| pregnancy journal | 289 | first pass |
+
+## Sweep 285 (2026-12-15 14:52 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pregnancy pillow | 341 | first pass |
+| belly bump photo | 126 | first pass |
+| nursery ideas | 202 | first pass |
+| nursery decor | 311 | first pass |
+| gifts for scientists | 136 | first pass |
+| gifts for history buffs | 77 | first pass |
+| gifts for true crime lovers | 19 | first pass |
+| gifts for horror fans | 48 | first pass |
+| gifts for witches | 77 | first pass |
+| gifts for spiritual people | 24 | first pass |
+| gifts for crystal lovers | 19 | first pass |
+| gifts for tarot readers | 13 | first pass |

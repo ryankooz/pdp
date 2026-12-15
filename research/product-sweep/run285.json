@@ -1,0 +1,65 @@
+{
+ "run": 285,
+ "rows": [
+  {
+   "seed": "pregnancy pillow",
+   "count": 341,
+   "new": []
+  },
+  {
+   "seed": "belly bump photo",
+   "count": 126,
+   "new": []
+  },
+  {
+   "seed": "nursery ideas",
+   "count": 202,
+   "new": []
+  },
+  {
+   "seed": "nursery decor",
+   "count": 311,
+   "new": []
+  },
+  {
+   "seed": "gifts for scientists",
+   "count": 136,
+   "new": []
+  },
+  {
+   "seed": "gifts for history buffs",
+   "count": 77,
+   "new": []
+  },
+  {
+   "seed": "gifts for true crime lovers",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "gifts for horror fans",
+   "count": 48,
+   "new": []
+  },
+  {
+   "seed": "gifts for witches",
+   "count": 77,
+   "new": []
+  },
+  {
+   "seed": "gifts for spiritual people",
+   "count": 24,
+   "new": []
+  },
+  {
+   "seed": "gifts for crystal lovers",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "gifts for tarot readers",
+   "count": 13,
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "run": 32,
+ "rows": [
+  {
+   "seed": "neck reading light",
+   "count": 209,
+   "new": []
+  },
+  {
+   "seed": "book stand",
+   "count": 331,
+   "new": []
+  },
+  {
+   "seed": "heated vest",
+   "count": 343,
+   "new": []
+  },
+  {
+   "seed": "heated socks",
+   "count": 339,
+   "new": []
+  },
+  {
+   "seed": "heated gloves",
+   "count": 338,
+   "new": []
+  },
+  {
+   "seed": "heated insoles",
+   "count": 243,
+   "new": []
+  },
+  {
+   "seed": "electric blanket",
+   "count": 351,
+   "new": []
+  },
+  {
+   "seed": "neck warmer",
+   "count": 328,
+   "new": []
+  },
+  {
+   "seed": "ear warmers",
+   "count": 326,
+   "new": []
+  },
+  {
+   "seed": "snow brush",
+   "count": 331,
+   "new": []
+  },
+  {
+   "seed": "windshield cover",
+   "count": 348,
+   "new": []
+  },
+  {
+   "seed": "ice melt",
+   "count": 334,
+   "new": []
+  }
+ ]
+}

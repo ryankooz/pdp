@@ -525,3 +525,37 @@
 | diamond painting | 320 | first pass |
 | puzzle board | 331 | first pass |
 | reading light | 337 | first pass |
+
+## Sweep 32 (2026-12-15 00:46 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| neck reading light | 209 | first pass |
+| book stand | 331 | first pass |
+| heated vest | 343 | first pass |
+| heated socks | 339 | first pass |
+| heated gloves | 338 | first pass |
+| heated insoles | 243 | first pass |
+| electric blanket | 351 | first pass |
+| neck warmer | 328 | first pass |
+| ear warmers | 326 | first pass |
+| snow brush | 331 | first pass |
+| windshield cover | 348 | first pass |
+| ice melt | 334 | first pass |
+
+## Sweep 33 (2026-12-15 00:49 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| boot tray | 319 | first pass |
+| boot dryer | 318 | first pass |
+| glove dryer | 220 | first pass |
+| humidifier | 351 | first pass |
+| dry air | 270 | first pass |
+| static shock | 291 | first pass |
+| chapped hands | 205 | first pass |
+| window insulation | 314 | first pass |
+| draft stopper | 311 | first pass |
+| space heater | 348 | first pass |
+| foot warmer | 350 | first pass |
+| bed warmer | 297 | first pass |

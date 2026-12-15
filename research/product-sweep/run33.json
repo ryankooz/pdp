@@ -1,0 +1,65 @@
+{
+ "run": 33,
+ "rows": [
+  {
+   "seed": "boot tray",
+   "count": 319,
+   "new": []
+  },
+  {
+   "seed": "boot dryer",
+   "count": 318,
+   "new": []
+  },
+  {
+   "seed": "glove dryer",
+   "count": 220,
+   "new": []
+  },
+  {
+   "seed": "humidifier",
+   "count": 351,
+   "new": []
+  },
+  {
+   "seed": "dry air",
+   "count": 270,
+   "new": []
+  },
+  {
+   "seed": "static shock",
+   "count": 291,
+   "new": []
+  },
+  {
+   "seed": "chapped hands",
+   "count": 205,
+   "new": []
+  },
+  {
+   "seed": "window insulation",
+   "count": 314,
+   "new": []
+  },
+  {
+   "seed": "draft stopper",
+   "count": 311,
+   "new": []
+  },
+  {
+   "seed": "space heater",
+   "count": 348,
+   "new": []
+  },
+  {
+   "seed": "foot warmer",
+   "count": 350,
+   "new": []
+  },
+  {
+   "seed": "bed warmer",
+   "count": 297,
+   "new": []
+  }
+ ]
+}

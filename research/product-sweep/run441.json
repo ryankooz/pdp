@@ -1,0 +1,75 @@
+{
+ "run": 441,
+ "rows": [
+  {
+   "seed": "trivia game for adults",
+   "count": 167,
+   "new": []
+  },
+  {
+   "seed": "party game for adults",
+   "count": 187,
+   "new": []
+  },
+  {
+   "seed": "drinking game alternatives",
+   "count": 7,
+   "new": []
+  },
+  {
+   "seed": "card game for couples",
+   "count": 190,
+   "new": []
+  },
+  {
+   "seed": "conversation cards for friends",
+   "count": 25,
+   "new": []
+  },
+  {
+   "seed": "question cards for couples",
+   "count": 74,
+   "new": []
+  },
+  {
+   "seed": "friendship journal",
+   "count": 140,
+   "new": []
+  },
+  {
+   "seed": "memory book for best friend",
+   "count": 11,
+   "new": []
+  },
+  {
+   "seed": "bunk bed accessories",
+   "count": 92,
+   "new": [
+    "bunk bed accessories bottom bunk",
+    "bunk bed accessories fan"
+   ]
+  },
+  {
+   "seed": "kids bedroom must haves",
+   "count": 14,
+   "new": []
+  },
+  {
+   "seed": "nightlight for kids",
+   "count": 295,
+   "new": [
+    "night light for kids cute",
+    "night light for kids film",
+    "night light for kids joywell",
+    "night light for kids non led",
+    "night light for kids portable rechargeable",
+    "night light for kids with cord"
+   ]
+  },
+  {
+   "seed": "kids table and chair",
+   "count": 279,
+   "new": []
+  }
+ ]
+}

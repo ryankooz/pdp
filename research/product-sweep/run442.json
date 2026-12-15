@@ -1,0 +1,65 @@
+{
+ "run": 442,
+ "rows": [
+  {
+   "seed": "dog leash for walking",
+   "count": 86,
+   "new": []
+  },
+  {
+   "seed": "hands free dog leash",
+   "count": 264,
+   "new": []
+  },
+  {
+   "seed": "dog bowl elevated",
+   "count": 307,
+   "new": []
+  },
+  {
+   "seed": "dog stroller",
+   "count": 328,
+   "new": []
+  },
+  {
+   "seed": "dog sweater for small dogs",
+   "count": 77,
+   "new": []
+  },
+  {
+   "seed": "dog pajamas",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "dog birthday party supplies",
+   "count": 49,
+   "new": []
+  },
+  {
+   "seed": "dog birthday hat",
+   "count": 225,
+   "new": []
+  },
+  {
+   "seed": "dog toy box",
+   "count": 263,
+   "new": []
+  },
+  {
+   "seed": "dog toys for aggressive chewers",
+   "count": 330,
+   "new": []
+  },
+  {
+   "seed": "dog puzzle toy",
+   "count": 218,
+   "new": []
+  },
+  {
+   "seed": "cat toys for indoor cats",
+   "count": 297,
+   "new": []
+  }
+ ]
+}

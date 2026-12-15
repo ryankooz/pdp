@@ -7495,3 +7495,37 @@
 | kids bedroom must haves | 14 | first pass |
 | nightlight for kids | 295 | night light for kids cute, night light for kids film, night light for kids joywell, night light for kids non led, night light for kids portable rechargeable, night light for kids with cord |
 | kids table and chair | 279 | — |
+
+## Sweep 442 (2026-12-15 23:55 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dog leash for walking | 86 | first pass |
+| hands free dog leash | 264 | first pass |
+| dog bowl elevated | 307 | first pass |
+| dog stroller | 328 | first pass |
+| dog sweater for small dogs | 77 | first pass |
+| dog pajamas | 324 | first pass |
+| dog birthday party supplies | 49 | first pass |
+| dog birthday hat | 225 | first pass |
+| dog toy box | 263 | first pass |
+| dog toys for aggressive chewers | 330 | first pass |
+| dog puzzle toy | 218 | first pass |
+| cat toys for indoor cats | 297 | first pass |
+
+## Sweep 443 (2026-12-15 23:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| interactive cat toy | 336 | first pass |
+| cat hammock | 293 | first pass |
+| cat scratcher | 297 | first pass |
+| cat bed cave | 256 | first pass |
+| dog travel bag | 272 | first pass |
+| dog water bottle for walking | 22 | first pass |
+| dog poop bag holder cute | 13 | first pass |
+| dog collar personalized | 205 | first pass |
+| dog id tag personalized | 14 | first pass |
+| dog treat pouch | 276 | first pass |
+| dog harness no pull | 244 | first pass |
+| kids kitchen | 330 | big kids kitchen play set over 40 inches tall, kids kitchen accessories for real cooking, kids kitchen broom set, kids kitchen cookware, kids kitchen deals, kids kitchen food and dishes, kids kitchen island set, kids kitchen l shape, kids kitchen ladder foldable, kids kitchen learning set, kids kitchen lights and sounds, kids kitchen lights washing machine |

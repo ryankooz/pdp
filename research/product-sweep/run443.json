@@ -1,0 +1,81 @@
+{
+ "run": 443,
+ "rows": [
+  {
+   "seed": "interactive cat toy",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "cat hammock",
+   "count": 293,
+   "new": []
+  },
+  {
+   "seed": "cat scratcher",
+   "count": 297,
+   "new": []
+  },
+  {
+   "seed": "cat bed cave",
+   "count": 256,
+   "new": []
+  },
+  {
+   "seed": "dog travel bag",
+   "count": 272,
+   "new": []
+  },
+  {
+   "seed": "dog water bottle for walking",
+   "count": 22,
+   "new": []
+  },
+  {
+   "seed": "dog poop bag holder cute",
+   "count": 13,
+   "new": []
+  },
+  {
+   "seed": "dog collar personalized",
+   "count": 205,
+   "new": []
+  },
+  {
+   "seed": "dog id tag personalized",
+   "count": 14,
+   "new": []
+  },
+  {
+   "seed": "dog treat pouch",
+   "count": 276,
+   "new": []
+  },
+  {
+   "seed": "dog harness no pull",
+   "count": 244,
+   "new": []
+  },
+  {
+   "seed": "kids kitchen",
+   "count": 330,
+   "new": [
+    "big kids kitchen play set over 40 inches tall",
+    "kids kitchen accessories for real cooking",
+    "kids kitchen broom set",
+    "kids kitchen cookware",
+    "kids kitchen deals",
+    "kids kitchen food and dishes",
+    "kids kitchen island set",
+    "kids kitchen l shape",
+    "kids kitchen ladder foldable",
+    "kids kitchen learning set",
+    "kids kitchen lights and sounds",
+    "kids kitchen lights washing machine",
+    "kids kitchen little times",
+    "kids kitchen living room set",
+    "kids kitchen realistic food"
+   ]
+  }
+ ]
+}

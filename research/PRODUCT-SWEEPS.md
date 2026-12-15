@@ -5421,3 +5421,37 @@
 | how to make shower feel like spa | 6 | first pass |
 | how to organize under sink | 66 | first pass |
 | how to organize fridge | 151 | first pass |
+
+## Sweep 320 (2026-12-15 16:55 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| kids craft kits | 282 | first pass |
+| jewelry making kit for girls | 70 | first pass |
+| friendship bracelet kit | 312 | first pass |
+| nail polish kit for kids | 45 | first pass |
+| makeup kit for girls | 288 | first pass |
+| lip gloss making kit | 167 | first pass |
+| diamond painting kit kids | 94 | first pass |
+| paint your own kit | 209 | first pass |
+| tie dye kit | 290 | first pass |
+| kids sewing machine | 248 | first pass |
+| embroidery kit for kids | 77 | first pass |
+| how to keep produce fresh longer | 56 | first pass |
+
+## Sweep 321 (2026-12-15 16:59 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to keep bread fresh | 162 | first pass |
+| how to store spices | 181 | first pass |
+| how to organize closet small | 120 | first pass |
+| how to fold fitted sheets | 163 | first pass |
+| how to keep sheets from pilling | 28 | first pass |
+| how to remove pilling from sweaters | 86 | first pass |
+| how to stop static in hair | 144 | first pass |
+| how to whiten teeth at home | 160 | how to get white teeth at home |
+| how to make lashes longer | 145 | first pass |
+| how to stop nails breaking | 101 | first pass |
+| how to start pottery at home | 119 | first pass |
+| how to start embroidery | 155 | first pass |

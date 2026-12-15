@@ -1,0 +1,67 @@
+{
+ "run": 321,
+ "rows": [
+  {
+   "seed": "how to keep bread fresh",
+   "count": 162,
+   "new": []
+  },
+  {
+   "seed": "how to store spices",
+   "count": 181,
+   "new": []
+  },
+  {
+   "seed": "how to organize closet small",
+   "count": 120,
+   "new": []
+  },
+  {
+   "seed": "how to fold fitted sheets",
+   "count": 163,
+   "new": []
+  },
+  {
+   "seed": "how to keep sheets from pilling",
+   "count": 28,
+   "new": []
+  },
+  {
+   "seed": "how to remove pilling from sweaters",
+   "count": 86,
+   "new": []
+  },
+  {
+   "seed": "how to stop static in hair",
+   "count": 144,
+   "new": []
+  },
+  {
+   "seed": "how to whiten teeth at home",
+   "count": 160,
+   "new": [
+    "how to get white teeth at home"
+   ]
+  },
+  {
+   "seed": "how to make lashes longer",
+   "count": 145,
+   "new": []
+  },
+  {
+   "seed": "how to stop nails breaking",
+   "count": 101,
+   "new": []
+  },
+  {
+   "seed": "how to start pottery at home",
+   "count": 119,
+   "new": []
+  },
+  {
+   "seed": "how to start embroidery",
+   "count": 155,
+   "new": []
+  }
+ ]
+}

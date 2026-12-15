@@ -1188,3 +1188,71 @@
 | weighted utensils | 181 | first pass |
 | adaptive clothing | 278 | first pass |
 | magnetic buttons | 231 | first pass |
+
+## Sweep 71 (2026-12-15 02:54 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dementia clock | 284 | first pass |
+| dementia activities | 181 | first pass |
+| fidget blanket | 171 | first pass |
+| robotic cat for elderly | 8 | first pass |
+| doll therapy | 118 | first pass |
+| memory games | 278 | first pass |
+| gifts for new parents | 206 | first pass |
+| gifts for twins | 261 | first pass |
+| gifts for foster parents | 20 | first pass |
+| gifts for adoptive parents | 19 | first pass |
+| gifts for stay at home mom | 41 | first pass |
+| gifts for working moms | 64 | first pass |
+
+## Sweep 72 (2026-12-15 02:57 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for single moms | 53 | first pass |
+| gifts for dog groomers | 43 | first pass |
+| gifts for vet techs | 34 | first pass |
+| gifts for daycare teachers | 128 | first pass |
+| gifts for bus drivers | 94 | first pass |
+| gifts for construction workers | 64 | first pass |
+| gifts for plumbers | 45 | first pass |
+| gifts for carpenters | 83 | first pass |
+| gifts for hvac techs | 13 | first pass |
+| gifts for linemen | 28 | first pass |
+| gifts for oil field workers | 5 | first pass |
+| gifts for warehouse workers | 13 | first pass |
+
+## Sweep 73 (2026-12-15 03:00 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for delivery drivers | 34 | first pass |
+| gifts for uber drivers | 15 | first pass |
+| gifts for gamers girl | 30 | first pass |
+| gifts for streamers | 50 | first pass |
+| gifts for youtubers | 70 | first pass |
+| gifts for programmers | 26 | first pass |
+| gifts for engineers | 197 | first pass |
+| gifts for scientists | 136 | first pass |
+| gifts for history buffs | 77 | first pass |
+| gifts for true crime lovers | 19 | first pass |
+| gifts for horror fans | 48 | first pass |
+| gifts for witches | 77 | first pass |
+
+## Sweep 74 (2026-12-15 03:03 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for spiritual people | 24 | first pass |
+| gifts for crystal lovers | 19 | first pass |
+| gifts for tarot readers | 13 | first pass |
+| gifts for plant dads | 8 | first pass |
+| gifts for cowboys | 114 | first pass |
+| gifts for country girls | 24 | first pass |
+| gifts for southern women | 9 | first pass |
+| gifts for texans | 38 | first pass |
+| gifts for new yorkers | 97 | first pass |
+| gifts for floridians | 57 | first pass |
+| gifts for alaskans | 30 | first pass |
+| gifts for canadians | 65 | first pass |

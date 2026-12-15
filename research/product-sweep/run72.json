@@ -1,0 +1,65 @@
+{
+ "run": 72,
+ "rows": [
+  {
+   "seed": "gifts for single moms",
+   "count": 53,
+   "new": []
+  },
+  {
+   "seed": "gifts for dog groomers",
+   "count": 43,
+   "new": []
+  },
+  {
+   "seed": "gifts for vet techs",
+   "count": 34,
+   "new": []
+  },
+  {
+   "seed": "gifts for daycare teachers",
+   "count": 128,
+   "new": []
+  },
+  {
+   "seed": "gifts for bus drivers",
+   "count": 94,
+   "new": []
+  },
+  {
+   "seed": "gifts for construction workers",
+   "count": 64,
+   "new": []
+  },
+  {
+   "seed": "gifts for plumbers",
+   "count": 45,
+   "new": []
+  },
+  {
+   "seed": "gifts for carpenters",
+   "count": 83,
+   "new": []
+  },
+  {
+   "seed": "gifts for hvac techs",
+   "count": 13,
+   "new": []
+  },
+  {
+   "seed": "gifts for linemen",
+   "count": 28,
+   "new": []
+  },
+  {
+   "seed": "gifts for oil field workers",
+   "count": 5,
+   "new": []
+  },
+  {
+   "seed": "gifts for warehouse workers",
+   "count": 13,
+   "new": []
+  }
+ ]
+}

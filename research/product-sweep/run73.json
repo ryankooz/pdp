@@ -1,0 +1,65 @@
+{
+ "run": 73,
+ "rows": [
+  {
+   "seed": "gifts for delivery drivers",
+   "count": 34,
+   "new": []
+  },
+  {
+   "seed": "gifts for uber drivers",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "gifts for gamers girl",
+   "count": 30,
+   "new": []
+  },
+  {
+   "seed": "gifts for streamers",
+   "count": 50,
+   "new": []
+  },
+  {
+   "seed": "gifts for youtubers",
+   "count": 70,
+   "new": []
+  },
+  {
+   "seed": "gifts for programmers",
+   "count": 26,
+   "new": []
+  },
+  {
+   "seed": "gifts for engineers",
+   "count": 197,
+   "new": []
+  },
+  {
+   "seed": "gifts for scientists",
+   "count": 136,
+   "new": []
+  },
+  {
+   "seed": "gifts for history buffs",
+   "count": 77,
+   "new": []
+  },
+  {
+   "seed": "gifts for true crime lovers",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "gifts for horror fans",
+   "count": 48,
+   "new": []
+  },
+  {
+   "seed": "gifts for witches",
+   "count": 77,
+   "new": []
+  }
+ ]
+}

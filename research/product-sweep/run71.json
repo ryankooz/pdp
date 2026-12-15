@@ -1,0 +1,65 @@
+{
+ "run": 71,
+ "rows": [
+  {
+   "seed": "dementia clock",
+   "count": 284,
+   "new": []
+  },
+  {
+   "seed": "dementia activities",
+   "count": 181,
+   "new": []
+  },
+  {
+   "seed": "fidget blanket",
+   "count": 171,
+   "new": []
+  },
+  {
+   "seed": "robotic cat for elderly",
+   "count": 8,
+   "new": []
+  },
+  {
+   "seed": "doll therapy",
+   "count": 118,
+   "new": []
+  },
+  {
+   "seed": "memory games",
+   "count": 278,
+   "new": []
+  },
+  {
+   "seed": "gifts for new parents",
+   "count": 206,
+   "new": []
+  },
+  {
+   "seed": "gifts for twins",
+   "count": 261,
+   "new": []
+  },
+  {
+   "seed": "gifts for foster parents",
+   "count": 20,
+   "new": []
+  },
+  {
+   "seed": "gifts for adoptive parents",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "gifts for stay at home mom",
+   "count": 41,
+   "new": []
+  },
+  {
+   "seed": "gifts for working moms",
+   "count": 64,
+   "new": []
+  }
+ ]
+}

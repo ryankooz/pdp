@@ -6713,3 +6713,37 @@
 | groomsmen proposal | 197 | groomsmen proposal card 1, groomsmen proposal gift football |
 | groomsmen gifts | 266 | groomsmen gifts set of 2 |
 | maid of honor gifts | 199 | maid of honor gifts beach theme, maid of honor gifts christmas |
+
+## Sweep 396 (2026-12-15 21:17 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| uncle gifts | 307 | first pass |
+| gifts for uncle from niece | 32 | first pass |
+| best uncle ever | 104 | first pass |
+| niece gifts | 140 | first pass |
+| gifts for niece from aunt | 55 | first pass |
+| nephew gifts | 129 | first pass |
+| cousin gifts | 149 | first pass |
+| cousin crew shirts | 157 | first pass |
+| gifts for brother in law | 255 | first pass |
+| auntie gifts | 189 | first pass |
+| promoted to uncle | 109 | first pass |
+| wedding day emergency kit | 91 | first pass |
+
+## Sweep 397 (2026-12-15 21:21 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| honeymoon must haves | 12 | first pass |
+| just married gifts | 68 | just married gifts for men |
+| first anniversary gifts | 186 | first anniversary gifts unique, what is a gift for 1st wedding anniversary |
+| paper anniversary gifts | 187 | — |
+| wedding keepsake | 244 | personalized wedding keepsake box, wedding keepsake bix, wedding keepsake chest small |
+| ring dish personalized | 40 | first pass |
+| wedding card box | 281 | wedding card box winter, wedding card box with lights |
+| flower girl proposal | 169 | flower girl proposal card set |
+| mother of the bride gifts | 198 | — |
+| father of the bride gifts | 141 | father of the bride gifts frame, father of the bride gifts gold |
+| wedding welcome bags | 191 | — |
+| wedding favors for guests | 172 | wedding favors for guests bulk 100 pride and prejudice vibe, wedding favors for guests catholic, wedding favors for guests mint to be, wedding favors for guests sweets |

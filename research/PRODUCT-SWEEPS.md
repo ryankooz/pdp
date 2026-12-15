@@ -7019,3 +7019,37 @@
 | tortilla press | 312 | tortilla press by masienda, tortilla press cookbook, tortilla press for tamales, tortilla press king size, tortilla press non slip pad, tortilla press recipe book |
 | bread slicer | 326 | bread slicer blade sharpener, bread slicer cuisinart, bread slicer for kitchen, bread slicer guillotine, bread slicer handle, bread slicer machine for home, bread slicer n, bread slicer navy blue, bread slicer necklace for women, bread slicer ninja, bread slicer non adjustable, bread slicer non toxic |
 | butter spreader | 299 | butter spreader ceramic, butter spreader knife gold, butter spreader knife oxo, butter spreader with cover corn |
+
+## Sweep 414 (2026-12-15 22:19 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| name puzzle for toddlers | 39 | first pass |
+| personalized kids book | 214 | first pass |
+| personalized kids gifts | 138 | first pass |
+| personalized growth chart | 68 | first pass |
+| wooden name sign for nursery | 32 | first pass |
+| personalized kids backpack | 149 | first pass |
+| personalized kids water bottle | 65 | first pass |
+| personalized kids blanket | 116 | first pass |
+| personalized busy board | 46 | first pass |
+| personalized kids apron | 77 | first pass |
+| personalized kids headphones | 5 | first pass |
+| personalized stepping stool | 30 | first pass |
+
+## Sweep 415 (2026-12-15 22:22 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| electric can opener | 354 | cuisinart electric can opener one touch, electric can opener by drew barrymore, electric can opener easy use, electric can opener gor seniors, electric can opener hand, electric can opener handheld one touch, electric can opener light green, electric can opener on sale or clearance, electric can opener portable, electric can opener retractable cord, electric can opener with jar opener |
+| meat thermometer wireless | 251 | meat thermometer wireless with timer |
+| salad spinner | 340 | salad spinner bpa free non toxic, salad spinner crank, salad spinner grand gourmet, salad spinner metal bowl, salad spinner pump mechanism, salad spinner to dry lettuce, salad spinner tool |
+| oil sprayer | 332 | oil sprayer bottle for air fryer, oil sprayer for cooking 2 pack, oil sprayer gray, oil sprayer haul, oil sprayer lid for mason jar, oil sprayer mister for cooking dark glass, oil sprayer pressurized, oil sprayer with adjustable nozzle |
+| garlic press | 346 | garlic press and slicer in one, garlic press automatic, garlic press best rated, garlic press dalstrong, garlic press hingeless, garlic press kihn, garlic press mincer stainless, garlic press multi tool, garlic press prickly, garlic press that side swings open, garlic press that turns, stainless garlic press |
+| cheese grater electric | 211 | first pass |
+| kitchen timer | 342 | kitchen timer and stopwatch, kitchen timer bell, kitchen timer cute magnetic, kitchen timer load, kitchen timer multi, kitchen timer nice sound, kitchen timer number pad, kitchen timer portable, kitchen timer rustic, kitchen timer star wars, kitchen timer turn dial, kitchen timer with buzzer |
+| cutting board with containers | 46 | first pass |
+| scalp massager shampoo brush | 95 | — |
+| makeup mirror with lights | 319 | makeup mirror with lights and magnification rechargeable, makeup mirror with lights charger, makeup mirror with lights gift, makeup mirror with lights glam, makeup mirror with lights glo tech, makeup mirror with lights goes in vehicle, makeup mirror with lights gold frame, makeup mirror with lights gor wall, makeup mirror with lights gospire, makeup mirror with lights green, makeup mirror with lights momokuba, makeup mirror with lights rechargeable large |
+| nail drill kit | 212 | nail drill kit electric rechargeable set cordless nail art grinding, nail drill kit for acrylic remover and cuticle, nail drill kit for home, nail drill kit storage |
+| gel nail kit at home | 116 | first pass |

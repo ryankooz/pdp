@@ -1,0 +1,65 @@
+{
+ "run": 94,
+ "rows": [
+  {
+   "seed": "how to make bathroom look expensive",
+   "count": 18,
+   "new": []
+  },
+  {
+   "seed": "how to make kitchen look expensive",
+   "count": 23,
+   "new": []
+  },
+  {
+   "seed": "how to make bed look expensive",
+   "count": 30,
+   "new": []
+  },
+  {
+   "seed": "how to host a party",
+   "count": 195,
+   "new": []
+  },
+  {
+   "seed": "how to set a table",
+   "count": 199,
+   "new": []
+  },
+  {
+   "seed": "how to make coffee at home",
+   "count": 198,
+   "new": []
+  },
+  {
+   "seed": "gifts for teen girls",
+   "count": 370,
+   "new": []
+  },
+  {
+   "seed": "gifts for teen boys",
+   "count": 333,
+   "new": []
+  },
+  {
+   "seed": "gifts for college students",
+   "count": 210,
+   "new": []
+  },
+  {
+   "seed": "gifts for coworkers",
+   "count": 339,
+   "new": []
+  },
+  {
+   "seed": "gifts for boss",
+   "count": 310,
+   "new": []
+  },
+  {
+   "seed": "gifts for hairstylists",
+   "count": 143,
+   "new": []
+  }
+ ]
+}

@@ -1545,3 +1545,54 @@
 | gifts for new homeowners | 129 | first pass |
 | gifts for retirees | 70 | first pass |
 | gifts for grandpa | 337 | first pass |
+
+## Sweep 92 (2026-12-15 04:03 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to keep dog warm | 165 | first pass |
+| how to keep cat entertained | 88 | first pass |
+| how to keep dog busy while at work | 41 | first pass |
+| how to clean dog ears | 165 | first pass |
+| how to trim dog nails | 149 | first pass |
+| how to bathe a dog | 179 | first pass |
+| how to keep dog cool | 174 | first pass |
+| how to travel with a dog | 140 | first pass |
+| how to travel with a cat | 132 | first pass |
+| how to introduce cats | 186 | first pass |
+| how to keep chickens warm | 117 | first pass |
+| how to keep birds away | 175 | first pass |
+
+## Sweep 93 (2026-12-15 04:06 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to attract birds | 203 | first pass |
+| how to grow herbs indoors | 104 | first pass |
+| how to start seeds indoors | 183 | first pass |
+| how to make a terrarium | 196 | first pass |
+| how to start a garden | 202 | first pass |
+| how to keep house plants humid | 10 | first pass |
+| how to clean air in house | 140 | first pass |
+| how to make house smell good | 149 | first pass |
+| how to make bedroom cozy | 117 | first pass |
+| how to decorate small apartment | 95 | first pass |
+| how to hide cords | 193 | first pass |
+| how to hang pictures without nails | 117 | first pass |
+
+## Sweep 94 (2026-12-15 04:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to make bathroom look expensive | 18 | first pass |
+| how to make kitchen look expensive | 23 | first pass |
+| how to make bed look expensive | 30 | first pass |
+| how to host a party | 195 | first pass |
+| how to set a table | 199 | first pass |
+| how to make coffee at home | 198 | first pass |
+| gifts for teen girls | 370 | first pass |
+| gifts for teen boys | 333 | first pass |
+| gifts for college students | 210 | first pass |
+| gifts for coworkers | 339 | first pass |
+| gifts for boss | 310 | first pass |
+| gifts for hairstylists | 143 | first pass |

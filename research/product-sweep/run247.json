@@ -1,0 +1,65 @@
+{
+ "run": 247,
+ "rows": [
+  {
+   "seed": "encouragement gift",
+   "count": 83,
+   "new": []
+  },
+  {
+   "seed": "hug in a box",
+   "count": 220,
+   "new": []
+  },
+  {
+   "seed": "sending love box",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "sunshine box",
+   "count": 187,
+   "new": []
+  },
+  {
+   "seed": "box of sunshine",
+   "count": 135,
+   "new": []
+  },
+  {
+   "seed": "happy mail",
+   "count": 264,
+   "new": []
+  },
+  {
+   "seed": "open when box",
+   "count": 203,
+   "new": []
+  },
+  {
+   "seed": "gifts for someone grieving",
+   "count": 125,
+   "new": []
+  },
+  {
+   "seed": "gifts for someone moving away",
+   "count": 112,
+   "new": []
+  },
+  {
+   "seed": "gifts for someone going to college",
+   "count": 61,
+   "new": []
+  },
+  {
+   "seed": "gifts for military deployment",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "gifts for long distance boyfriend",
+   "count": 132,
+   "new": []
+  }
+ ]
+}

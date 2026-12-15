@@ -4163,3 +4163,37 @@
 | gifts after surgery | 169 | first pass |
 | gifts for new moms postpartum | 59 | first pass |
 | gifts for widow | 87 | first pass |
+
+## Sweep 246 (2026-12-15 12:39 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for someone going through | 134 | first pass |
+| get well soon gift | 239 | first pass |
+| get well basket | 230 | first pass |
+| thinking of you gift | 183 | first pass |
+| just because gift | 135 | first pass |
+| pick me up gift | 80 | first pass |
+| care package for | 315 | first pass |
+| college care package | 182 | first pass |
+| military care package | 142 | first pass |
+| finals care package | 110 | first pass |
+| sick care package | 145 | first pass |
+| cheer up gift | 94 | first pass |
+
+## Sweep 247 (2026-12-15 12:42 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| encouragement gift | 83 | first pass |
+| hug in a box | 220 | first pass |
+| sending love box | 6 | first pass |
+| sunshine box | 187 | first pass |
+| box of sunshine | 135 | first pass |
+| happy mail | 264 | first pass |
+| open when box | 203 | first pass |
+| gifts for someone grieving | 125 | first pass |
+| gifts for someone moving away | 112 | first pass |
+| gifts for someone going to college | 61 | first pass |
+| gifts for military deployment | 9 | first pass |
+| gifts for long distance boyfriend | 132 | — |

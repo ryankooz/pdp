@@ -1,0 +1,65 @@
+{
+ "run": 188,
+ "rows": [
+  {
+   "seed": "blind box toys",
+   "count": 230,
+   "new": []
+  },
+  {
+   "seed": "blind bag for adults",
+   "count": 31,
+   "new": []
+  },
+  {
+   "seed": "collectible figures",
+   "count": 307,
+   "new": []
+  },
+  {
+   "seed": "advent calendar for adults",
+   "count": 376,
+   "new": []
+  },
+  {
+   "seed": "beauty advent calendar",
+   "count": 330,
+   "new": []
+  },
+  {
+   "seed": "jewelry advent calendar",
+   "count": 260,
+   "new": []
+  },
+  {
+   "seed": "candle advent calendar",
+   "count": 221,
+   "new": []
+  },
+  {
+   "seed": "puzzle advent calendar",
+   "count": 294,
+   "new": []
+  },
+  {
+   "seed": "lego advent calendar alternative",
+   "count": 5,
+   "new": []
+  },
+  {
+   "seed": "12 days of christmas gifts",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "gift box for her",
+   "count": 199,
+   "new": []
+  },
+  {
+   "seed": "subscription box for women",
+   "count": 110,
+   "new": []
+  }
+ ]
+}

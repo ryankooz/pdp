@@ -3177,3 +3177,37 @@
 | solar lights | 331 | — |
 | security camera | 346 | first pass |
 | video doorbell | 328 | first pass |
+
+## Sweep 188 (2026-12-15 09:23 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| blind box toys | 230 | first pass |
+| blind bag for adults | 31 | first pass |
+| collectible figures | 307 | first pass |
+| advent calendar for adults | 376 | first pass |
+| beauty advent calendar | 330 | first pass |
+| jewelry advent calendar | 260 | first pass |
+| candle advent calendar | 221 | first pass |
+| puzzle advent calendar | 294 | first pass |
+| lego advent calendar alternative | 5 | first pass |
+| 12 days of christmas gifts | 192 | first pass |
+| gift box for her | 199 | first pass |
+| subscription box for women | 110 | first pass |
+
+## Sweep 189 (2026-12-15 09:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| care package for military | 79 | first pass |
+| care package for new moms | 97 | first pass |
+| care package for teenager | 191 | first pass |
+| sympathy care package | 73 | first pass |
+| spa gift box | 203 | first pass |
+| smart lock | 324 | first pass |
+| smart plug | 346 | first pass |
+| smart bulb | 340 | first pass |
+| alexa accessories | 84 | first pass |
+| robot vacuum | 349 | first pass |
+| cordless vacuum | 348 | first pass |
+| steam mop | 345 | first pass |

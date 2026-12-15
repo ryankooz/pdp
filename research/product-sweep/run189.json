@@ -1,0 +1,65 @@
+{
+ "run": 189,
+ "rows": [
+  {
+   "seed": "care package for military",
+   "count": 79,
+   "new": []
+  },
+  {
+   "seed": "care package for new moms",
+   "count": 97,
+   "new": []
+  },
+  {
+   "seed": "care package for teenager",
+   "count": 191,
+   "new": []
+  },
+  {
+   "seed": "sympathy care package",
+   "count": 73,
+   "new": []
+  },
+  {
+   "seed": "spa gift box",
+   "count": 203,
+   "new": []
+  },
+  {
+   "seed": "smart lock",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "smart plug",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "smart bulb",
+   "count": 340,
+   "new": []
+  },
+  {
+   "seed": "alexa accessories",
+   "count": 84,
+   "new": []
+  },
+  {
+   "seed": "robot vacuum",
+   "count": 349,
+   "new": []
+  },
+  {
+   "seed": "cordless vacuum",
+   "count": 348,
+   "new": []
+  },
+  {
+   "seed": "steam mop",
+   "count": 345,
+   "new": []
+  }
+ ]
+}

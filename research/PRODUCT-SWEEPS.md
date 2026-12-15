@@ -457,3 +457,54 @@
 | game night | 367 | — |
 | prank gadgets | 59 | gadgets for mobile phones, prank gadgets near me |
 | funny dog toys | 175 | first pass |
+
+## Sweep 28 (2026-12-15 00:33 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| stained shoes | 117 | first pass |
+| smelly shoes | 186 | first pass |
+| pilling clothes | 137 | first pass |
+| sweaty hands | 218 | first pass |
+| hair tie dent | 17 | first pass |
+| static hair | 215 | first pass |
+| frizzy hair | 299 | first pass |
+| messy car | 223 | first pass |
+| messy closet | 207 | first pass |
+| cluttered counter | 39 | first pass |
+| cord organizer | 330 | first pass |
+| cable management | 322 | first pass |
+
+## Sweep 29 (2026-12-15 00:36 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| under bed storage | 333 | first pass |
+| closet organization | 331 | first pass |
+| pantry organization | 293 | first pass |
+| fridge organization | 244 | first pass |
+| junk drawer | 292 | first pass |
+| shoe storage | 304 | first pass |
+| bathroom organization | 320 | first pass |
+| makeup organizer | 319 | first pass |
+| jewelry organizer | 328 | first pass |
+| car trash can | 332 | first pass |
+| car seat gap | 256 | first pass |
+| car phone holder | 346 | first pass |
+
+## Sweep 30 (2026-12-15 00:39 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| car organizer | 337 | first pass |
+| dog car seat | 328 | first pass |
+| dog stairs | 296 | first pass |
+| dog water bottle | 280 | first pass |
+| dog paw cleaner | 245 | first pass |
+| dog poop bag holder | 313 | first pass |
+| cat water fountain | 340 | first pass |
+| cat litter mat | 327 | first pass |
+| cat window perch | 297 | first pass |
+| bird feeder | 338 | first pass |
+| hummingbird feeder | 341 | first pass |
+| squirrel proof | 298 | first pass |

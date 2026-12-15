@@ -1,0 +1,65 @@
+{
+ "run": 28,
+ "rows": [
+  {
+   "seed": "stained shoes",
+   "count": 117,
+   "new": []
+  },
+  {
+   "seed": "smelly shoes",
+   "count": 186,
+   "new": []
+  },
+  {
+   "seed": "pilling clothes",
+   "count": 137,
+   "new": []
+  },
+  {
+   "seed": "sweaty hands",
+   "count": 218,
+   "new": []
+  },
+  {
+   "seed": "hair tie dent",
+   "count": 17,
+   "new": []
+  },
+  {
+   "seed": "static hair",
+   "count": 215,
+   "new": []
+  },
+  {
+   "seed": "frizzy hair",
+   "count": 299,
+   "new": []
+  },
+  {
+   "seed": "messy car",
+   "count": 223,
+   "new": []
+  },
+  {
+   "seed": "messy closet",
+   "count": 207,
+   "new": []
+  },
+  {
+   "seed": "cluttered counter",
+   "count": 39,
+   "new": []
+  },
+  {
+   "seed": "cord organizer",
+   "count": 330,
+   "new": []
+  },
+  {
+   "seed": "cable management",
+   "count": 322,
+   "new": []
+  }
+ ]
+}

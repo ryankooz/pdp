@@ -4843,3 +4843,37 @@
 | gifts for spiritual people | 24 | first pass |
 | gifts for crystal lovers | 19 | first pass |
 | gifts for tarot readers | 13 | first pass |
+
+## Sweep 286 (2026-12-15 14:56 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| murder mystery game for adults | 196 | first pass |
+| murder mystery date night | 91 | first pass |
+| escape room in a box | 190 | first pass |
+| escape room kit for adults | 51 | first pass |
+| cold case files game | 51 | first pass |
+| true crime gifts | 130 | first pass |
+| detective kit for adults | 14 | first pass |
+| mystery box for couples | 68 | first pass |
+| puzzle game for couples | 154 | first pass |
+| scavenger hunt for adults | 188 | first pass |
+| treasure hunt kit | 61 | first pass |
+| cipher puzzle box | 12 | first pass |
+
+## Sweep 287 (2026-12-15 14:59 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for plant dads | 8 | first pass |
+| gifts for cowboys | 114 | first pass |
+| gifts for country girls | 24 | first pass |
+| gifts for southern women | 9 | first pass |
+| gifts for texans | 39 | gifts for texans fans women, gifts for texas rangers fans |
+| gifts for new yorkers | 97 | first pass |
+| gifts for floridians | 57 | first pass |
+| gifts for alaskans | 30 | first pass |
+| gifts for canadians | 65 | first pass |
+| gifts for irish | 157 | gifts for irish couple, gifts for irish dance teacher, gifts for irish dancers girls |
+| gifts for italians | 138 | first pass |
+| gifts for mexicans | 126 | gifts for mexican stepdad |

@@ -3313,3 +3313,37 @@
 | posture corrector | 344 | first pass |
 | yoga mat | 325 | first pass |
 | resistance bands | 350 | first pass |
+
+## Sweep 196 (2026-12-15 09:50 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| what to get my mom who | 29 | first pass |
+| what to get my dad who | 21 | first pass |
+| what to bring to a | 186 | first pass |
+| what to put in a | 220 | first pass |
+| what to pack for | 204 | first pass |
+| must have for first apartment | 46 | first pass |
+| college dorm must haves | 19 | first pass |
+| going away to college gift | 48 | first pass |
+| dorm room essentials for guys | 46 | first pass |
+| moving out gift | 82 | first pass |
+| housewarming gift for couple | 79 | first pass |
+| housewarming gift ideas unique | 116 | first pass |
+
+## Sweep 197 (2026-12-15 09:54 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| new homeowner gift | 69 | first pass |
+| retirement gift for | 301 | first pass |
+| going away gift for coworker | 95 | first pass |
+| boss gift ideas | 137 | first pass |
+| secret santa gift under | 219 | first pass |
+| white elephant gift | 348 | first pass |
+| stocking stuffers for | 310 | first pass |
+| walking pad | 338 | — |
+| under desk treadmill | 304 | first pass |
+| adjustable dumbbells | 344 | first pass |
+| kettlebell | 386 | kettlebell chest workout, kettlebell exercises for beginners pdf, kettlebell front raise, kettlebell glute workout, kettlebell overhead press muscles worked |
+| pull up bar | 337 | first pass |

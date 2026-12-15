@@ -1,0 +1,65 @@
+{
+ "run": 104,
+ "rows": [
+  {
+   "seed": "apartment upgrades",
+   "count": 203,
+   "new": []
+  },
+  {
+   "seed": "renter friendly upgrades",
+   "count": 141,
+   "new": []
+  },
+  {
+   "seed": "cheap car upgrades",
+   "count": 42,
+   "new": []
+  },
+  {
+   "seed": "car interior upgrades",
+   "count": 182,
+   "new": []
+  },
+  {
+   "seed": "bathroom upgrades cheap",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "kitchen upgrades cheap",
+   "count": 7,
+   "new": []
+  },
+  {
+   "seed": "bedroom upgrades",
+   "count": 73,
+   "new": []
+  },
+  {
+   "seed": "desk upgrades",
+   "count": 93,
+   "new": []
+  },
+  {
+   "seed": "closet upgrades",
+   "count": 55,
+   "new": []
+  },
+  {
+   "seed": "backyard upgrades cheap",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "patio upgrades",
+   "count": 68,
+   "new": []
+  },
+  {
+   "seed": "garage upgrades",
+   "count": 126,
+   "new": []
+  }
+ ]
+}

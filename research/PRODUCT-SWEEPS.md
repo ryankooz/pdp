@@ -1749,3 +1749,54 @@
 | gifts for sister | 326 | first pass |
 | gifts for brother | 330 | first pass |
 | gifts for daughter | 304 | first pass |
+
+## Sweep 104 (2026-12-15 04:43 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| apartment upgrades | 203 | first pass |
+| renter friendly upgrades | 141 | first pass |
+| cheap car upgrades | 42 | first pass |
+| car interior upgrades | 182 | first pass |
+| bathroom upgrades cheap | 19 | first pass |
+| kitchen upgrades cheap | 7 | first pass |
+| bedroom upgrades | 73 | first pass |
+| desk upgrades | 93 | first pass |
+| closet upgrades | 55 | first pass |
+| backyard upgrades cheap | 6 | first pass |
+| patio upgrades | 68 | first pass |
+| garage upgrades | 126 | first pass |
+
+## Sweep 105 (2026-12-15 04:46 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| laundry room upgrades | 26 | first pass |
+| entryway upgrades | 11 | first pass |
+| nursery must haves | 65 | first pass |
+| cat mom must haves | 4 | first pass |
+| new puppy must haves | 16 | first pass |
+| new kitten must haves | 9 | first pass |
+| first apartment must haves | 48 | first pass |
+| home office must haves | 35 | first pass |
+| kitchen gadgets must haves | 15 | first pass |
+| bathroom must haves | 102 | first pass |
+| airplane must haves | 73 | first pass |
+| long flight essentials | 124 | first pass |
+
+## Sweep 106 (2026-12-15 04:49 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| car must haves for women | 9 | first pass |
+| truck accessories for men | 81 | first pass |
+| gifts for son | 306 | first pass |
+| gifts for wife | 351 | first pass |
+| gifts for husband | 337 | first pass |
+| gifts for boyfriend | 340 | first pass |
+| gifts for girlfriend | 359 | gifts for women who has everything |
+| anniversary gifts | 295 | first pass |
+| galentines gifts | 205 | first pass |
+| mothers day gifts | 243 | first pass |
+| fathers day gifts | 239 | first pass |
+| graduation gifts | 284 | — |

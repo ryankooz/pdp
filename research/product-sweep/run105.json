@@ -1,0 +1,65 @@
+{
+ "run": 105,
+ "rows": [
+  {
+   "seed": "laundry room upgrades",
+   "count": 26,
+   "new": []
+  },
+  {
+   "seed": "entryway upgrades",
+   "count": 11,
+   "new": []
+  },
+  {
+   "seed": "nursery must haves",
+   "count": 65,
+   "new": []
+  },
+  {
+   "seed": "cat mom must haves",
+   "count": 4,
+   "new": []
+  },
+  {
+   "seed": "new puppy must haves",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "new kitten must haves",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "first apartment must haves",
+   "count": 48,
+   "new": []
+  },
+  {
+   "seed": "home office must haves",
+   "count": 35,
+   "new": []
+  },
+  {
+   "seed": "kitchen gadgets must haves",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "bathroom must haves",
+   "count": 102,
+   "new": []
+  },
+  {
+   "seed": "airplane must haves",
+   "count": 73,
+   "new": []
+  },
+  {
+   "seed": "long flight essentials",
+   "count": 124,
+   "new": []
+  }
+ ]
+}

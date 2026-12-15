@@ -6577,3 +6577,20 @@
 | kids art station | 164 | — |
 | kids reading nook | 201 | kids reading nook bookshelf toy storage, kids reading nook with bookshelf, toy storage organizer |
 | bar cart decor | 133 | bar cart decor small frames |
+
+## Sweep 388 (2026-12-15 20:50 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| church busy bag | 19 | first pass |
+| quiet book for toddlers | 36 | first pass |
+| felt busy book | 210 | first pass |
+| restaurant activity kit for kids | 1 | first pass |
+| airplane activity kit for kids | 7 | first pass |
+| road trip activity kit | 9 | first pass |
+| car activity organizer for kids | 1 | first pass |
+| sticker activity book for toddlers | 12 | first pass |
+| water painting book | 255 | first pass |
+| magnetic drawing board | 306 | first pass |
+| lacing cards for toddlers | 23 | first pass |
+| man cave ideas | 191 | first pass |

@@ -5319,3 +5319,37 @@
 | how to bathe a dog | 179 | first pass |
 | how to keep dog cool | 174 | first pass |
 | how to travel with a dog | 140 | first pass |
+
+## Sweep 314 (2026-12-15 16:34 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dog grooming kit at home | 24 | first pass |
+| dog nail grinder | 300 | first pass |
+| deshedding glove | 51 | first pass |
+| portable dog bath tub | 37 | first pass |
+| pet shower sprayer | 90 | first pass |
+| dog hair dryer | 280 | first pass |
+| cat self groomer | 158 | first pass |
+| dog toothbrush finger | 88 | first pass |
+| dog grooming table | 290 | first pass |
+| pet grooming vacuum | 248 | first pass |
+| dog bath brush | 226 | first pass |
+| how to travel with a cat | 132 | first pass |
+
+## Sweep 315 (2026-12-15 16:37 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to introduce cats | 185 | how to introduce cat grass |
+| how to keep chickens warm | 117 | first pass |
+| how to keep birds away | 175 | first pass |
+| how to attract birds | 203 | first pass |
+| how to grow herbs indoors | 104 | first pass |
+| how to start seeds indoors | 183 | first pass |
+| how to make a terrarium | 196 | first pass |
+| how to start a garden | 202 | how to make a garden ecosystem, how to make a gardening journal, how to make a japanese garden bridge, how to make a japanese garden in minecraft, how to make a keyhole garden, how to start a market garden kate collyns |
+| how to keep house plants humid | 10 | first pass |
+| how to clean air in house | 140 | first pass |
+| how to make house smell good | 149 | first pass |
+| how to make bedroom cozy | 117 | first pass |

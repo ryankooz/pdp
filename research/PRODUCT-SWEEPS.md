@@ -1902,3 +1902,54 @@
 | lent | 373 | lenny kravitz drummer, lenticular clouds |
 | tax season | 260 | — |
 | spring break essentials | 16 | first pass |
+
+## Sweep 113 (2026-12-15 05:12 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for bourbon lovers | 56 | first pass |
+| gifts for car guys | 141 | first pass |
+| gifts for outdoorsmen | 188 | first pass |
+| gifts for fishermen | 194 | first pass |
+| gifts for gardeners men | 20 | first pass |
+| gifts for cigar lovers | 42 | first pass |
+| gifts for poker players | 24 | first pass |
+| gifts for runners | 264 | first pass |
+| gifts for gym lovers men | 29 | first pass |
+| gifts for coffee lovers men | 18 | first pass |
+| gifts for men who like to cook | 115 | first pass |
+| gifts for dads who have everything | 107 | first pass |
+
+## Sweep 114 (2026-12-15 05:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for retired men | 155 | first pass |
+| gifts for husband who has everything | 52 | first pass |
+| small apartment must haves | 18 | first pass |
+| renter friendly | 307 | first pass |
+| work from home must haves | 27 | first pass |
+| night shift must haves | 11 | first pass |
+| long hair must haves | 3 | first pass |
+| curly hair must haves | 21 | first pass |
+| big dog must haves | 4 | first pass |
+| senior dog must haves | 7 | first pass |
+| indoor cat enrichment | 33 | first pass |
+| tall people problems | 93 | first pass |
+
+## Sweep 115 (2026-12-15 05:19 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| short people problems | 54 | first pass |
+| left handed gifts | 58 | first pass |
+| commuter must haves | 13 | first pass |
+| road trip must haves | 61 | first pass |
+| new driver gifts | 63 | first pass |
+| first apartment checklist | 142 | first pass |
+| dorm must haves | 78 | — |
+| college essentials | 273 | first pass |
+| moving out essentials | 61 | first pass |
+| home office ideas | 186 | first pass |
+| self care gifts | 273 | — |
+| spa day at home | 171 | first pass |

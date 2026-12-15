@@ -1,0 +1,65 @@
+{
+ "run": 115,
+ "rows": [
+  {
+   "seed": "short people problems",
+   "count": 54,
+   "new": []
+  },
+  {
+   "seed": "left handed gifts",
+   "count": 58,
+   "new": []
+  },
+  {
+   "seed": "commuter must haves",
+   "count": 13,
+   "new": []
+  },
+  {
+   "seed": "road trip must haves",
+   "count": 61,
+   "new": []
+  },
+  {
+   "seed": "new driver gifts",
+   "count": 63,
+   "new": []
+  },
+  {
+   "seed": "first apartment checklist",
+   "count": 142,
+   "new": []
+  },
+  {
+   "seed": "dorm must haves",
+   "count": 78,
+   "new": []
+  },
+  {
+   "seed": "college essentials",
+   "count": 273,
+   "new": []
+  },
+  {
+   "seed": "moving out essentials",
+   "count": 61,
+   "new": []
+  },
+  {
+   "seed": "home office ideas",
+   "count": 186,
+   "new": []
+  },
+  {
+   "seed": "self care gifts",
+   "count": 273,
+   "new": []
+  },
+  {
+   "seed": "spa day at home",
+   "count": 171,
+   "new": []
+  }
+ ]
+}

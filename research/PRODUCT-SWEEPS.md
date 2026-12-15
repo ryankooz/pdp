@@ -3483,3 +3483,37 @@
 | hair straightener | 324 | first pass |
 | curling iron | 337 | first pass |
 | hair clips | 336 | first pass |
+
+## Sweep 206 (2026-12-15 10:24 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| birthday party ideas for | 200 | first pass |
+| birthday party favors for | 242 | first pass |
+| party favors for adults | 236 | first pass |
+| kids party activities | 205 | first pass |
+| backyard movie night | 212 | first pass |
+| camping in backyard | 65 | first pass |
+| indoor camping | 229 | first pass |
+| fort building kit | 270 | first pass |
+| play tent for | 259 | first pass |
+| teepee for kids | 205 | first pass |
+| reading nook for kids | 140 | first pass |
+| kids room ideas | 199 | first pass |
+
+## Sweep 207 (2026-12-15 10:27 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| bunk bed accessories | 91 | first pass |
+| kids bedroom must haves | 14 | first pass |
+| nightlight for kids | 296 | first pass |
+| kids table and chair | 282 | first pass |
+| kids kitchen | 326 | first pass |
+| dress up clothes for | 276 | first pass |
+| costume trunk | 136 | first pass |
+| claw clips | 347 | first pass |
+| scrunchies | 352 | first pass |
+| bonnet | 371 | first pass |
+| silk pillowcase | 342 | — |
+| satin pillowcase | 344 | first pass |

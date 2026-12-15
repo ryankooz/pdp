@@ -2004,3 +2004,54 @@
 | sweaty hands | 218 | first pass |
 | hair tie dent | 17 | first pass |
 | static hair | 214 | — |
+
+## Sweep 119 (2026-12-15 05:32 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| viral kitchen gadgets | 18 | first pass |
+| viral amazon finds | 25 | first pass |
+| amazon finds home | 145 | first pass |
+| amazon must haves 2026 | 29 | first pass |
+| target finds | 192 | first pass |
+| walmart finds | 192 | first pass |
+| temu finds | 170 | first pass |
+| gadgets that are worth it | 91 | first pass |
+| weird gadgets | 218 | first pass |
+| cool gadgets for home | 151 | first pass |
+| cool gadgets for men | 252 | first pass |
+| cool gadgets for women | 170 | first pass |
+
+## Sweep 120 (2026-12-15 05:36 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cool gadgets for kids | 122 | first pass |
+| cool gadgets for car | 128 | first pass |
+| cleaning gadgets | 231 | first pass |
+| life hacks gadgets | 16 | first pass |
+| genius inventions | 107 | first pass |
+| products that solve problems | 36 | first pass |
+| things you didnt know you needed | 10 | first pass |
+| underrated amazon products | 9 | first pass |
+| problem solving products | 90 | first pass |
+| home products that make life easier | 6 | first pass |
+| smart home gadgets cheap | 67 | first pass |
+| gifts under 50 that look expensive | 8 | first pass |
+
+## Sweep 121 (2026-12-15 05:39 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| luxury gifts under 100 | 75 | first pass |
+| useful gifts for women | 267 | first pass |
+| useful gifts for men | 257 | first pass |
+| frizzy hair | 299 | first pass |
+| messy car | 223 | first pass |
+| messy closet | 207 | first pass |
+| cluttered counter | 39 | first pass |
+| cord organizer | 330 | first pass |
+| cable management | 322 | first pass |
+| under bed storage | 333 | first pass |
+| closet organization | 330 | — |
+| pantry organization | 293 | first pass |

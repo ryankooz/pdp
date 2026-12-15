@@ -1,0 +1,65 @@
+{
+ "run": 120,
+ "rows": [
+  {
+   "seed": "cool gadgets for kids",
+   "count": 122,
+   "new": []
+  },
+  {
+   "seed": "cool gadgets for car",
+   "count": 128,
+   "new": []
+  },
+  {
+   "seed": "cleaning gadgets",
+   "count": 231,
+   "new": []
+  },
+  {
+   "seed": "life hacks gadgets",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "genius inventions",
+   "count": 107,
+   "new": []
+  },
+  {
+   "seed": "products that solve problems",
+   "count": 36,
+   "new": []
+  },
+  {
+   "seed": "things you didnt know you needed",
+   "count": 10,
+   "new": []
+  },
+  {
+   "seed": "underrated amazon products",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "problem solving products",
+   "count": 90,
+   "new": []
+  },
+  {
+   "seed": "home products that make life easier",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "smart home gadgets cheap",
+   "count": 67,
+   "new": []
+  },
+  {
+   "seed": "gifts under 50 that look expensive",
+   "count": 8,
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "run": 119,
+ "rows": [
+  {
+   "seed": "viral kitchen gadgets",
+   "count": 18,
+   "new": []
+  },
+  {
+   "seed": "viral amazon finds",
+   "count": 25,
+   "new": []
+  },
+  {
+   "seed": "amazon finds home",
+   "count": 145,
+   "new": []
+  },
+  {
+   "seed": "amazon must haves 2026",
+   "count": 29,
+   "new": []
+  },
+  {
+   "seed": "target finds",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "walmart finds",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "temu finds",
+   "count": 170,
+   "new": []
+  },
+  {
+   "seed": "gadgets that are worth it",
+   "count": 91,
+   "new": []
+  },
+  {
+   "seed": "weird gadgets",
+   "count": 218,
+   "new": []
+  },
+  {
+   "seed": "cool gadgets for home",
+   "count": 151,
+   "new": []
+  },
+  {
+   "seed": "cool gadgets for men",
+   "count": 252,
+   "new": []
+  },
+  {
+   "seed": "cool gadgets for women",
+   "count": 170,
+   "new": []
+  }
+ ]
+}

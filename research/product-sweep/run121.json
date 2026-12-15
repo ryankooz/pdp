@@ -1,0 +1,65 @@
+{
+ "run": 121,
+ "rows": [
+  {
+   "seed": "luxury gifts under 100",
+   "count": 75,
+   "new": []
+  },
+  {
+   "seed": "useful gifts for women",
+   "count": 267,
+   "new": []
+  },
+  {
+   "seed": "useful gifts for men",
+   "count": 257,
+   "new": []
+  },
+  {
+   "seed": "frizzy hair",
+   "count": 299,
+   "new": []
+  },
+  {
+   "seed": "messy car",
+   "count": 223,
+   "new": []
+  },
+  {
+   "seed": "messy closet",
+   "count": 207,
+   "new": []
+  },
+  {
+   "seed": "cluttered counter",
+   "count": 39,
+   "new": []
+  },
+  {
+   "seed": "cord organizer",
+   "count": 330,
+   "new": []
+  },
+  {
+   "seed": "cable management",
+   "count": 322,
+   "new": []
+  },
+  {
+   "seed": "under bed storage",
+   "count": 333,
+   "new": []
+  },
+  {
+   "seed": "closet organization",
+   "count": 330,
+   "new": []
+  },
+  {
+   "seed": "pantry organization",
+   "count": 293,
+   "new": []
+  }
+ ]
+}

@@ -6305,3 +6305,37 @@
 | custom house portrait | 48 | first pass |
 | personalized recipe | 242 | custom recipe ark calculator, personalized recipe cards 5 x 7 |
 | family name sign | 117 | family name sign with all names, family name sign wood white, family name sign wooden |
+
+## Sweep 372 (2026-12-15 19:55 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| date night at home kit | 19 | first pass |
+| cooking class at home | 72 | first pass |
+| couples cooking kit | 9 | first pass |
+| sushi making kit | 283 | first pass |
+| dumpling making kit | 90 | first pass |
+| pizza night kit | 23 | first pass |
+| cocktail making kit | 175 | first pass |
+| mocktail kit | 117 | first pass |
+| chocolate making kit | 143 | first pass |
+| cake decorating kit for adults | 98 | first pass |
+| cooking gifts for couples | 79 | first pass |
+| kids cooking set real | 135 | first pass |
+
+## Sweep 373 (2026-12-15 19:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| personalized jewelry box | 234 | personalized jewelry box boy, personalized jewelry box travel size |
+| custom photo blanket | 221 | custom photo blanket both sides, custom photo blanket sister gift, custom photo blanket super plush, custom photo blanket with 2 pictures, custom photo blanket with text for kids |
+| personalized coffee mug | 306 | personalized coffee mug blue-eyed cat portrait for lovers, personalized coffee mug clear, personalized coffee mug custom text both sides, personalized coffee mug for kids, personalized coffee mug gift sets with name, personalized coffee mug papa, personalized coffee mug papaw, personalized coffee mug soccer, personalized coffee mug stainless, personalized coffee mug with pets names |
+| custom name necklace | 316 | custom name necklace crystal, custom name necklace disney, custom name necklace emma, custom name necklace for teen girls, custom name necklace gold filled, custom name necklace gold plate, custom name necklace telugu, custom name necklace with picture |
+| bearded dragon accessories | 198 | bearded dragon accessories and toys, bearded dragon accessories funny, bearded dragon accessories rocks |
+| chicken coop accessories | 117 | chicken coop accessories fun, chicken coop accessories gift set |
+| backyard chickens gifts | 2 | first pass |
+| horse lover gifts | 106 | horse lover gifts girls |
+| equestrian gifts | 150 | equestrian gifts tote |
+| rabbit accessories | 217 | rabbit accessories boy, rabbit accessories for cages water |
+| guinea pig accessories | 211 | guinea pig accessories foraging enrichment, guinea pig accessories girl |
+| hamster cage ideas | 58 | first pass |

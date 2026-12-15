@@ -4537,3 +4537,37 @@
 | glasses holder | 326 | glasses holder plush lined, glasses holder teen |
 | eyeglass cleaner | 309 | eyeglass cleaner for car, eyeglass cleaner that fits in case, eyeglass cleaner to keep in car |
 | denture case | 255 | denture case with airtag, henry schein denture case |
+
+## Sweep 268 (2026-12-15 13:53 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| summer camp | 338 | first pass |
+| summer camp packing list | 68 | first pass |
+| summer camp care package | 17 | first pass |
+| sleepaway camp | 270 | first pass |
+| camp trunk | 226 | first pass |
+| camp gifts | 198 | first pass |
+| camp name labels | 24 | first pass |
+| kids name labels | 164 | first pass |
+| clothing labels for kids | 66 | first pass |
+| school supplies | 371 | first pass |
+| back to school must haves | 31 | first pass |
+| first day of school | 305 | first pass |
+
+## Sweep 269 (2026-12-15 13:56 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| first day of kindergarten | 211 | first pass |
+| kindergarten gift | 178 | first pass |
+| preschool graduation | 238 | first pass |
+| kindergarten graduation | 259 | first pass |
+| 100th day of school | 268 | first pass |
+| teacher first day | 146 | first pass |
+| classroom must haves | 235 | first pass |
+| new teacher gifts | 44 | first pass |
+| hand warmer for arthritis | 57 | first pass |
+| compression gloves | 329 | compression gloves hand, compression gloves hot and cold therapy women, compression gloves imam, compression gloves pain, compression gloves patterned |
+| jar opener | 340 | jar opener electronic, jar opener pack |
+| button hook | 252 | — |

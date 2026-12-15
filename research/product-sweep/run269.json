@@ -1,0 +1,74 @@
+{
+ "run": 269,
+ "rows": [
+  {
+   "seed": "first day of kindergarten",
+   "count": 211,
+   "new": []
+  },
+  {
+   "seed": "kindergarten gift",
+   "count": 178,
+   "new": []
+  },
+  {
+   "seed": "preschool graduation",
+   "count": 238,
+   "new": []
+  },
+  {
+   "seed": "kindergarten graduation",
+   "count": 259,
+   "new": []
+  },
+  {
+   "seed": "100th day of school",
+   "count": 268,
+   "new": []
+  },
+  {
+   "seed": "teacher first day",
+   "count": 146,
+   "new": []
+  },
+  {
+   "seed": "classroom must haves",
+   "count": 235,
+   "new": []
+  },
+  {
+   "seed": "new teacher gifts",
+   "count": 44,
+   "new": []
+  },
+  {
+   "seed": "hand warmer for arthritis",
+   "count": 57,
+   "new": []
+  },
+  {
+   "seed": "compression gloves",
+   "count": 329,
+   "new": [
+    "compression gloves hand",
+    "compression gloves hot and cold therapy women",
+    "compression gloves imam",
+    "compression gloves pain",
+    "compression gloves patterned"
+   ]
+  },
+  {
+   "seed": "jar opener",
+   "count": 340,
+   "new": [
+    "jar opener electronic",
+    "jar opener pack"
+   ]
+  },
+  {
+   "seed": "button hook",
+   "count": 252,
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "run": 268,
+ "rows": [
+  {
+   "seed": "summer camp",
+   "count": 338,
+   "new": []
+  },
+  {
+   "seed": "summer camp packing list",
+   "count": 68,
+   "new": []
+  },
+  {
+   "seed": "summer camp care package",
+   "count": 17,
+   "new": []
+  },
+  {
+   "seed": "sleepaway camp",
+   "count": 270,
+   "new": []
+  },
+  {
+   "seed": "camp trunk",
+   "count": 226,
+   "new": []
+  },
+  {
+   "seed": "camp gifts",
+   "count": 198,
+   "new": []
+  },
+  {
+   "seed": "camp name labels",
+   "count": 24,
+   "new": []
+  },
+  {
+   "seed": "kids name labels",
+   "count": 164,
+   "new": []
+  },
+  {
+   "seed": "clothing labels for kids",
+   "count": 66,
+   "new": []
+  },
+  {
+   "seed": "school supplies",
+   "count": 371,
+   "new": []
+  },
+  {
+   "seed": "back to school must haves",
+   "count": 31,
+   "new": []
+  },
+  {
+   "seed": "first day of school",
+   "count": 305,
+   "new": []
+  }
+ ]
+}

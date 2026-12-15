@@ -1,0 +1,65 @@
+{
+ "run": 386,
+ "rows": [
+  {
+   "seed": "windshield snow cover",
+   "count": 285,
+   "new": []
+  },
+  {
+   "seed": "heated ice scraper",
+   "count": 140,
+   "new": []
+  },
+  {
+   "seed": "car seat heater cover",
+   "count": 140,
+   "new": []
+  },
+  {
+   "seed": "snow brush for car",
+   "count": 243,
+   "new": []
+  },
+  {
+   "seed": "winter car kit",
+   "count": 138,
+   "new": []
+  },
+  {
+   "seed": "door draft stopper",
+   "count": 330,
+   "new": []
+  },
+  {
+   "seed": "window insulation kit",
+   "count": 271,
+   "new": []
+  },
+  {
+   "seed": "ear warmer headband",
+   "count": 288,
+   "new": []
+  },
+  {
+   "seed": "neck warmer for women",
+   "count": 184,
+   "new": []
+  },
+  {
+   "seed": "cozy socks gift set",
+   "count": 20,
+   "new": []
+  },
+  {
+   "seed": "toddler activities at home",
+   "count": 115,
+   "new": []
+  },
+  {
+   "seed": "screen free activities for kids",
+   "count": 48,
+   "new": []
+  }
+ ]
+}

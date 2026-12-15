@@ -6543,3 +6543,37 @@
 | kindergarten must haves | 48 | first pass |
 | teething must haves | 13 | first pass |
 | toddler travel must haves | 27 | first pass |
+
+## Sweep 386 (2026-12-15 20:43 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| windshield snow cover | 285 | first pass |
+| heated ice scraper | 140 | first pass |
+| car seat heater cover | 140 | first pass |
+| snow brush for car | 243 | first pass |
+| winter car kit | 138 | first pass |
+| door draft stopper | 330 | first pass |
+| window insulation kit | 271 | first pass |
+| ear warmer headband | 288 | first pass |
+| neck warmer for women | 184 | first pass |
+| cozy socks gift set | 20 | first pass |
+| toddler activities at home | 115 | first pass |
+| screen free activities for kids | 48 | — |
+
+## Sweep 387 (2026-12-15 20:46 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| quiet time activities toddler | 15 | first pass |
+| busy bag ideas | 26 | first pass |
+| sensory toys for toddlers | 240 | sensory toys for toddlers glitter, sensory toys for toddlers movement |
+| learning toys for 2 year olds | 232 | learning toys for 2 year olds book, learning toys for 2 year olds for girls |
+| montessori toys for 1 year old | 295 | montessori toys for 1 year old bath, montessori toys for 1 year old camera, montessori toys for 1 year old cloth fishing game, montessori toys for 1 year old coin, montessori toys for 1 year old fisher price, montessori toys for 1 year old pack, montessori toys for 1 year old piano, montessori toys for 1 year old stacking rings, montessori toys for 1 year old with name |
+| bath toys for toddlers | 219 | bath toys for toddlers car track, bath toys for toddlers lovery, bath toys for toddlers mold resistant |
+| toddler room ideas | 183 | first pass |
+| big kid bed | 174 | big kids bed girls, big kids bedding accessories |
+| toddler tower | 324 | toddler tower bamboo, toddler tower dark brown wood, toddler tower doubles as adult stool, toddler tower grows with baby, toddler tower highchair, toddler tower kitchen stool helper, toddler tower no assembly required, toddler tower overall pick, toddler tower piccalio foldable, toddler tower real wood, toddler tower recliner, toddler tower red |
+| kids art station | 164 | — |
+| kids reading nook | 201 | kids reading nook bookshelf toy storage, kids reading nook with bookshelf, toy storage organizer |
+| bar cart decor | 133 | bar cart decor small frames |

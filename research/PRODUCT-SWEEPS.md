@@ -7257,3 +7257,37 @@
 | halloween gnome | 189 | first pass |
 | halloween village | 274 | first pass |
 | halloween wreath | 256 | first pass |
+
+## Sweep 428 (2026-12-15 23:07 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| vbs crafts | 134 | first pass |
+| vbs decorations | 197 | first pass |
+| vbs volunteer gifts | 6 | first pass |
+| sunday school gifts for students | 23 | first pass |
+| sunday school teacher gifts | 37 | first pass |
+| youth group gifts | 31 | first pass |
+| youth group games | 192 | first pass |
+| mission trip gifts | 6 | first pass |
+| mission trip essentials | 12 | first pass |
+| pastor appreciation gifts | 165 | first pass |
+| pastor appreciation month ideas | 28 | first pass |
+| church volunteer appreciation gifts | 15 | first pass |
+
+## Sweep 429 (2026-12-15 23:10 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| bible study gifts for women | 38 | first pass |
+| bible cover for women | 167 | first pass |
+| prayer journal for women | 205 | first pass |
+| christian gifts for kids | 124 | first pass |
+| church welcome gifts | 21 | first pass |
+| jewelry making kit | 329 | jewelry making kit crystal beads, jewelry making kit earrings and necklaces, jewelry making kit girls 12-14, jewelry making kit harry potter, jewelry making kit japanese, jewelry making kit necklace for adults, jewelry making kit storage, jewelry making kit string, jewelry making kit turquoise |
+| bracelet making kit | 352 | bracelet making kit crystal, bracelet making kit hockey, bracelet making kit in a jar, bracelet making kit in box, bracelet making kit jewelry beads set child 464 pieces, bracelet making kit k pop, bracelet making kit marble beads, bracelet making kit olivia rodrigo, bracelet making kit rave, bracelet making kit rubber band loom, bracelet making kit rubber band maker, bracelet making kit rubberband |
+| sewing kit for kids | 235 | sewing kit for kids cats, sewing kit for kids cheap, sewing kit for kids dress |
+| art set for kids | 231 | art set for kids ages 8-12 with markers |
+| sketch book set | 125 | sketchbook set adult, sketchbook set bound, sketchbook set with case, sketchbook set with pens |
+| drawing kit for teens | 116 | drawing kit for teens under 20 |
+| nail kit for kids | 189 | nail kit for kids acrylic, nail kit for kids age 9, nail kit for kids hand, nail kit for kids long, nail kit for kids pink |

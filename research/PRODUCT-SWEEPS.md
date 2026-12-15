@@ -7325,3 +7325,37 @@
 | lemon decor gifts | 6 | first pass |
 | makeup kit for kids | 219 | makeup box for kids daraz, makeup kit for kids full kit with case, makeup kit for kids real makeup |
 | spa kit for girls | 73 | spa kit for girls purple |
+
+## Sweep 432 (2026-12-15 23:21 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for women in their 20s | 100 | first pass |
+| gifts for women in their 30s | 74 | first pass |
+| gifts for women in their 40s | 81 | first pass |
+| gifts for men in their 20s | 107 | first pass |
+| gifts for men in their 30s | 77 | first pass |
+| gifts for men in their 40s | 58 | first pass |
+| gifts for older women | 270 | first pass |
+| gifts for elderly women | 215 | first pass |
+| gifts for older men | 213 | first pass |
+| gifts for elderly men | 173 | first pass |
+| gifts for women over 70 | 54 | first pass |
+| gifts for busy moms | 82 | first pass |
+
+## Sweep 433 (2026-12-15 23:24 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for tired moms | 19 | first pass |
+| gifts for moms of toddlers | 65 | first pass |
+| gifts for moms of teens | 21 | first pass |
+| gifts for new grandparents | 151 | first pass |
+| gifts for young couples | 138 | first pass |
+| gifts for college girls | 213 | first pass |
+| gifts for college guys | 139 | first pass |
+| gifts for young professionals | 77 | first pass |
+| gifts for women who travel | 69 | first pass |
+| gifts for men who work outside | 58 | first pass |
+| sleepover party | 298 | sleepover party decorations for girls blue, sleepover party favors boys, sleepover party pj sets, sleepover party supplies for girls 8-10 |
+| birthday party ideas for | 200 | first pass |

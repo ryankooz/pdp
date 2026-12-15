@@ -1,0 +1,65 @@
+{
+ "run": 432,
+ "rows": [
+  {
+   "seed": "gifts for women in their 20s",
+   "count": 100,
+   "new": []
+  },
+  {
+   "seed": "gifts for women in their 30s",
+   "count": 74,
+   "new": []
+  },
+  {
+   "seed": "gifts for women in their 40s",
+   "count": 81,
+   "new": []
+  },
+  {
+   "seed": "gifts for men in their 20s",
+   "count": 107,
+   "new": []
+  },
+  {
+   "seed": "gifts for men in their 30s",
+   "count": 77,
+   "new": []
+  },
+  {
+   "seed": "gifts for men in their 40s",
+   "count": 58,
+   "new": []
+  },
+  {
+   "seed": "gifts for older women",
+   "count": 270,
+   "new": []
+  },
+  {
+   "seed": "gifts for elderly women",
+   "count": 215,
+   "new": []
+  },
+  {
+   "seed": "gifts for older men",
+   "count": 213,
+   "new": []
+  },
+  {
+   "seed": "gifts for elderly men",
+   "count": 173,
+   "new": []
+  },
+  {
+   "seed": "gifts for women over 70",
+   "count": 54,
+   "new": []
+  },
+  {
+   "seed": "gifts for busy moms",
+   "count": 82,
+   "new": []
+  }
+ ]
+}

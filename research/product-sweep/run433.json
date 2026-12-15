@@ -1,0 +1,70 @@
+{
+ "run": 433,
+ "rows": [
+  {
+   "seed": "gifts for tired moms",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "gifts for moms of toddlers",
+   "count": 65,
+   "new": []
+  },
+  {
+   "seed": "gifts for moms of teens",
+   "count": 21,
+   "new": []
+  },
+  {
+   "seed": "gifts for new grandparents",
+   "count": 151,
+   "new": []
+  },
+  {
+   "seed": "gifts for young couples",
+   "count": 138,
+   "new": []
+  },
+  {
+   "seed": "gifts for college girls",
+   "count": 213,
+   "new": []
+  },
+  {
+   "seed": "gifts for college guys",
+   "count": 139,
+   "new": []
+  },
+  {
+   "seed": "gifts for young professionals",
+   "count": 77,
+   "new": []
+  },
+  {
+   "seed": "gifts for women who travel",
+   "count": 69,
+   "new": []
+  },
+  {
+   "seed": "gifts for men who work outside",
+   "count": 58,
+   "new": []
+  },
+  {
+   "seed": "sleepover party",
+   "count": 298,
+   "new": [
+    "sleepover party decorations for girls blue",
+    "sleepover party favors boys",
+    "sleepover party pj sets",
+    "sleepover party supplies for girls 8-10"
+   ]
+  },
+  {
+   "seed": "birthday party ideas for",
+   "count": 200,
+   "new": []
+  }
+ ]
+}

@@ -5965,3 +5965,37 @@
 | valentines gifts for her unique | 122 | first pass |
 | valentines gifts for mom | 108 | first pass |
 | valentines gifts for coworkers | 155 | first pass |
+
+## Sweep 352 (2026-12-15 18:46 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| family movie night ideas | 100 | first pass |
+| popcorn bucket | 352 | first pass |
+| movie night box | 158 | first pass |
+| home theater decor | 158 | first pass |
+| movie lover gifts | 55 | first pass |
+| cinema room decor | 72 | first pass |
+| popcorn bowls set | 30 | first pass |
+| movie ticket gift | 76 | first pass |
+| projector screen outdoor | 246 | first pass |
+| kids movie night | 204 | first pass |
+| movie night pajamas | 32 | first pass |
+| valentines box for him | 18 | first pass |
+
+## Sweep 353 (2026-12-15 18:50 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| valentines basket for her | 56 | first pass |
+| valentines day ideas for couples | 184 | first pass |
+| valentines day date night | 136 | first pass |
+| valentines day at home | 142 | first pass |
+| personalized valentines gifts | 108 | first pass |
+| valentines jewelry | 209 | valentines jewelry sets |
+| valentines decor | 262 | valentines decorations for office |
+| valentines gifts for long distance | 80 | first pass |
+| valentines gifts for new relationship | 27 | first pass |
+| first valentines day gifts | 60 | — |
+| valentines gifts for dog | 121 | valentines day dog treats homemade |
+| galentines party ideas | 99 | first pass |

@@ -1,0 +1,65 @@
+{
+ "run": 78,
+ "rows": [
+  {
+   "seed": "pimple patches",
+   "count": 357,
+   "new": []
+  },
+  {
+   "seed": "acne patches",
+   "count": 330,
+   "new": []
+  },
+  {
+   "seed": "razor bump",
+   "count": 296,
+   "new": []
+  },
+  {
+   "seed": "ingrown hair",
+   "count": 348,
+   "new": []
+  },
+  {
+   "seed": "beard kit",
+   "count": 297,
+   "new": []
+  },
+  {
+   "seed": "beard straightener",
+   "count": 270,
+   "new": []
+  },
+  {
+   "seed": "nose hair trimmer",
+   "count": 344,
+   "new": []
+  },
+  {
+   "seed": "ear hair trimmer",
+   "count": 202,
+   "new": []
+  },
+  {
+   "seed": "body groomer",
+   "count": 267,
+   "new": []
+  },
+  {
+   "seed": "back shaver",
+   "count": 254,
+   "new": []
+  },
+  {
+   "seed": "manscaping",
+   "count": 276,
+   "new": []
+  },
+  {
+   "seed": "mens skincare set",
+   "count": 213,
+   "new": []
+  }
+ ]
+}

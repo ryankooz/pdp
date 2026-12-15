@@ -1,0 +1,65 @@
+{
+ "run": 76,
+ "rows": [
+  {
+   "seed": "cooling towel",
+   "count": 329,
+   "new": []
+  },
+  {
+   "seed": "cooling pillow",
+   "count": 351,
+   "new": []
+  },
+  {
+   "seed": "cooling blanket",
+   "count": 354,
+   "new": []
+  },
+  {
+   "seed": "night sweats sheets",
+   "count": 55,
+   "new": []
+  },
+  {
+   "seed": "portable neck fan",
+   "count": 252,
+   "new": []
+  },
+  {
+   "seed": "handheld fan",
+   "count": 352,
+   "new": []
+  },
+  {
+   "seed": "desk fan quiet",
+   "count": 114,
+   "new": []
+  },
+  {
+   "seed": "cooling vest",
+   "count": 235,
+   "new": []
+  },
+  {
+   "seed": "ice pack for neck",
+   "count": 188,
+   "new": []
+  },
+  {
+   "seed": "heat pack microwavable",
+   "count": 144,
+   "new": []
+  },
+  {
+   "seed": "rice bag heating pad",
+   "count": 66,
+   "new": []
+  },
+  {
+   "seed": "neck wrap heated",
+   "count": 144,
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "run": 75,
+ "rows": [
+  {
+   "seed": "gifts for irish",
+   "count": 154,
+   "new": []
+  },
+  {
+   "seed": "gifts for italians",
+   "count": 138,
+   "new": []
+  },
+  {
+   "seed": "gifts for mexicans",
+   "count": 125,
+   "new": []
+  },
+  {
+   "seed": "gifts for filipinos",
+   "count": 111,
+   "new": []
+  },
+  {
+   "seed": "gifts for jewish friends",
+   "count": 18,
+   "new": []
+  },
+  {
+   "seed": "gifts for catholics",
+   "count": 162,
+   "new": []
+  },
+  {
+   "seed": "gifts for pastors",
+   "count": 187,
+   "new": []
+  },
+  {
+   "seed": "gifts for church members",
+   "count": 53,
+   "new": []
+  },
+  {
+   "seed": "products for women over 50",
+   "count": 90,
+   "new": []
+  },
+  {
+   "seed": "products for men over 50",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "menopause gifts",
+   "count": 83,
+   "new": []
+  },
+  {
+   "seed": "hot flash fan",
+   "count": 29,
+   "new": []
+  }
+ ]
+}

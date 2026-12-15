@@ -1256,3 +1256,71 @@
 | gifts for floridians | 57 | first pass |
 | gifts for alaskans | 30 | first pass |
 | gifts for canadians | 65 | first pass |
+
+## Sweep 75 (2026-12-15 03:07 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for irish | 154 | first pass |
+| gifts for italians | 138 | first pass |
+| gifts for mexicans | 125 | first pass |
+| gifts for filipinos | 111 | first pass |
+| gifts for jewish friends | 18 | first pass |
+| gifts for catholics | 162 | first pass |
+| gifts for pastors | 187 | first pass |
+| gifts for church members | 53 | first pass |
+| products for women over 50 | 90 | first pass |
+| products for men over 50 | 19 | first pass |
+| menopause gifts | 83 | first pass |
+| hot flash fan | 29 | first pass |
+
+## Sweep 76 (2026-12-15 03:10 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cooling towel | 329 | first pass |
+| cooling pillow | 351 | first pass |
+| cooling blanket | 354 | first pass |
+| night sweats sheets | 55 | first pass |
+| portable neck fan | 252 | first pass |
+| handheld fan | 352 | first pass |
+| desk fan quiet | 114 | first pass |
+| cooling vest | 235 | first pass |
+| ice pack for neck | 188 | first pass |
+| heat pack microwavable | 144 | first pass |
+| rice bag heating pad | 66 | first pass |
+| neck wrap heated | 144 | first pass |
+
+## Sweep 77 (2026-12-15 03:13 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| lavender eye pillow | 147 | first pass |
+| bath pillow | 324 | first pass |
+| bath caddy | 275 | first pass |
+| shower steamers | 368 | first pass |
+| foot soak tub | 208 | first pass |
+| pedicure kit | 288 | first pass |
+| callus remover | 341 | first pass |
+| heel balm socks | 24 | first pass |
+| moisturizing gloves | 225 | first pass |
+| lip mask | 340 | first pass |
+| under eye patches | 339 | first pass |
+| nose strips | 330 | first pass |
+
+## Sweep 78 (2026-12-15 03:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pimple patches | 357 | first pass |
+| acne patches | 330 | first pass |
+| razor bump | 296 | first pass |
+| ingrown hair | 348 | first pass |
+| beard kit | 297 | first pass |
+| beard straightener | 270 | first pass |
+| nose hair trimmer | 344 | first pass |
+| ear hair trimmer | 202 | first pass |
+| body groomer | 267 | first pass |
+| back shaver | 254 | first pass |
+| manscaping | 276 | first pass |
+| mens skincare set | 213 | first pass |

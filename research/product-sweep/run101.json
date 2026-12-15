@@ -1,0 +1,65 @@
+{
+ "run": 101,
+ "rows": [
+  {
+   "seed": "cruise essentials",
+   "count": 313,
+   "new": []
+  },
+  {
+   "seed": "first cruise must haves",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "disney trip must haves",
+   "count": 65,
+   "new": []
+  },
+  {
+   "seed": "road trip essentials",
+   "count": 247,
+   "new": []
+  },
+  {
+   "seed": "road trip with kids essentials",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "beach essentials",
+   "count": 229,
+   "new": []
+  },
+  {
+   "seed": "pool essentials",
+   "count": 189,
+   "new": []
+  },
+  {
+   "seed": "camping essentials",
+   "count": 350,
+   "new": []
+  },
+  {
+   "seed": "camping must haves for women",
+   "count": 54,
+   "new": []
+  },
+  {
+   "seed": "rv must haves",
+   "count": 115,
+   "new": []
+  },
+  {
+   "seed": "van life essentials",
+   "count": 35,
+   "new": []
+  },
+  {
+   "seed": "hospital bag essentials",
+   "count": 270,
+   "new": []
+  }
+ ]
+}

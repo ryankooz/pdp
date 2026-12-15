@@ -1,0 +1,65 @@
+{
+ "run": 102,
+ "rows": [
+  {
+   "seed": "new apartment essentials",
+   "count": 153,
+   "new": []
+  },
+  {
+   "seed": "dorm essentials",
+   "count": 244,
+   "new": []
+  },
+  {
+   "seed": "baby registry must haves",
+   "count": 95,
+   "new": []
+  },
+  {
+   "seed": "new homeowner essentials",
+   "count": 28,
+   "new": []
+  },
+  {
+   "seed": "golf bag essentials",
+   "count": 37,
+   "new": []
+  },
+  {
+   "seed": "gym bag essentials",
+   "count": 101,
+   "new": []
+  },
+  {
+   "seed": "truck driver essentials",
+   "count": 61,
+   "new": []
+  },
+  {
+   "seed": "hunting essentials",
+   "count": 216,
+   "new": []
+  },
+  {
+   "seed": "fishing must haves",
+   "count": 103,
+   "new": []
+  },
+  {
+   "seed": "ski trip essentials",
+   "count": 57,
+   "new": []
+  },
+  {
+   "seed": "concert essentials",
+   "count": 85,
+   "new": []
+  },
+  {
+   "seed": "festival essentials",
+   "count": 159,
+   "new": []
+  }
+ ]
+}

@@ -1698,3 +1698,54 @@
 | gifts for beach lovers | 50 | first pass |
 | gifts for cruise lovers | 21 | first pass |
 | gifts for travelers | 263 | first pass |
+
+## Sweep 101 (2026-12-15 04:33 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cruise essentials | 313 | first pass |
+| first cruise must haves | 9 | first pass |
+| disney trip must haves | 65 | first pass |
+| road trip essentials | 247 | first pass |
+| road trip with kids essentials | 16 | first pass |
+| beach essentials | 229 | first pass |
+| pool essentials | 189 | first pass |
+| camping essentials | 350 | first pass |
+| camping must haves for women | 54 | first pass |
+| rv must haves | 115 | first pass |
+| van life essentials | 35 | first pass |
+| hospital bag essentials | 270 | first pass |
+
+## Sweep 102 (2026-12-15 04:36 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| new apartment essentials | 153 | first pass |
+| dorm essentials | 244 | first pass |
+| baby registry must haves | 95 | first pass |
+| new homeowner essentials | 28 | first pass |
+| golf bag essentials | 37 | first pass |
+| gym bag essentials | 101 | first pass |
+| truck driver essentials | 61 | first pass |
+| hunting essentials | 216 | first pass |
+| fishing must haves | 103 | first pass |
+| ski trip essentials | 57 | first pass |
+| concert essentials | 85 | first pass |
+| festival essentials | 159 | first pass |
+
+## Sweep 103 (2026-12-15 04:39 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| date night essentials | 26 | first pass |
+| self care essentials | 175 | first pass |
+| winter essentials | 286 | first pass |
+| gifts for introverts | 56 | first pass |
+| gifts for overthinkers | 14 | first pass |
+| gifts for people who are always cold | 51 | first pass |
+| gifts for people who have everything | 159 | first pass |
+| gifts for long distance friends | 81 | first pass |
+| gifts for best friend | 291 | first pass |
+| gifts for sister | 326 | first pass |
+| gifts for brother | 330 | first pass |
+| gifts for daughter | 304 | first pass |

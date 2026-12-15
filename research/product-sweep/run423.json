@@ -1,0 +1,67 @@
+{
+ "run": 423,
+ "rows": [
+  {
+   "seed": "how to organize medications",
+   "count": 112,
+   "new": []
+  },
+  {
+   "seed": "how to organize papers",
+   "count": 189,
+   "new": []
+  },
+  {
+   "seed": "how to organize purses",
+   "count": 174,
+   "new": [
+    "how to organize purses on a wall"
+   ]
+  },
+  {
+   "seed": "how to organize hats",
+   "count": 70,
+   "new": []
+  },
+  {
+   "seed": "how to organize lego",
+   "count": 132,
+   "new": []
+  },
+  {
+   "seed": "how to organize books",
+   "count": 175,
+   "new": []
+  },
+  {
+   "seed": "how to organize stuffed animals",
+   "count": 47,
+   "new": []
+  },
+  {
+   "seed": "how to organize kitchen cabinets",
+   "count": 118,
+   "new": []
+  },
+  {
+   "seed": "how to organize a small bedroom",
+   "count": 93,
+   "new": []
+  },
+  {
+   "seed": "how to clean car interior",
+   "count": 186,
+   "new": []
+  },
+  {
+   "seed": "how to clean couch",
+   "count": 197,
+   "new": []
+  },
+  {
+   "seed": "how to clean carpet stains",
+   "count": 138,
+   "new": []
+  }
+ ]
+}

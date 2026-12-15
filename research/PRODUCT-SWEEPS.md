@@ -7155,3 +7155,37 @@
 | how to organize tupperware | 55 | first pass |
 | how to organize closet | 196 | first pass |
 | how to organize desk | 180 | first pass |
+
+## Sweep 422 (2026-12-15 22:46 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| bag tags for sports teams | 6 | first pass |
+| personalized sports bag tag | 7 | first pass |
+| team keychains bulk | 1 | first pass |
+| sports water bottle personalized | 18 | first pass |
+| baseball team gifts | 72 | first pass |
+| basketball team gifts | 79 | first pass |
+| football team gifts for players | 2 | first pass |
+| hockey team gifts | 53 | first pass |
+| wrestling team gifts | 11 | first pass |
+| track team gifts | 30 | first pass |
+| band gifts for students | 20 | first pass |
+| choir gifts for students | 8 | first pass |
+
+## Sweep 423 (2026-12-15 22:50 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to organize medications | 112 | first pass |
+| how to organize papers | 189 | first pass |
+| how to organize purses | 174 | how to organize purses on a wall |
+| how to organize hats | 70 | first pass |
+| how to organize lego | 132 | first pass |
+| how to organize books | 175 | first pass |
+| how to organize stuffed animals | 47 | first pass |
+| how to organize kitchen cabinets | 118 | first pass |
+| how to organize a small bedroom | 93 | first pass |
+| how to clean car interior | 186 | first pass |
+| how to clean couch | 197 | first pass |
+| how to clean carpet stains | 138 | first pass |

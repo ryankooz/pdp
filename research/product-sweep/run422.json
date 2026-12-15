@@ -1,0 +1,65 @@
+{
+ "run": 422,
+ "rows": [
+  {
+   "seed": "bag tags for sports teams",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "personalized sports bag tag",
+   "count": 7,
+   "new": []
+  },
+  {
+   "seed": "team keychains bulk",
+   "count": 1,
+   "new": []
+  },
+  {
+   "seed": "sports water bottle personalized",
+   "count": 18,
+   "new": []
+  },
+  {
+   "seed": "baseball team gifts",
+   "count": 72,
+   "new": []
+  },
+  {
+   "seed": "basketball team gifts",
+   "count": 79,
+   "new": []
+  },
+  {
+   "seed": "football team gifts for players",
+   "count": 2,
+   "new": []
+  },
+  {
+   "seed": "hockey team gifts",
+   "count": 53,
+   "new": []
+  },
+  {
+   "seed": "wrestling team gifts",
+   "count": 11,
+   "new": []
+  },
+  {
+   "seed": "track team gifts",
+   "count": 30,
+   "new": []
+  },
+  {
+   "seed": "band gifts for students",
+   "count": 20,
+   "new": []
+  },
+  {
+   "seed": "choir gifts for students",
+   "count": 8,
+   "new": []
+  }
+ ]
+}

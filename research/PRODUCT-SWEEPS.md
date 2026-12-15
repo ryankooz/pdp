@@ -5251,3 +5251,37 @@
 | how to stop toddler | 198 | first pass |
 | how to get baby to sleep | 154 | first pass |
 | how to stop baby crying in car | 46 | first pass |
+
+## Sweep 310 (2026-12-15 16:20 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| airplane activities for toddlers | 45 | first pass |
+| quiet book | 255 | first pass |
+| car seat travel tray | 53 | first pass |
+| travel activity kit for kids | 16 | first pass |
+| road trip activities for kids | 109 | first pass |
+| travel bingo | 197 | first pass |
+| toddler travel bag | 225 | first pass |
+| tablet holder for car kids | 14 | first pass |
+| busy book toddler | 179 | first pass |
+| sticker activity book | 287 | first pass |
+| water wow | 318 | first pass |
+| reusable sticker book | 324 | first pass |
+
+## Sweep 311 (2026-12-15 16:23 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to keep baby warm | 172 | first pass |
+| how to keep kids in bed | 75 | first pass |
+| how to stop kids fighting | 59 | first pass |
+| how to make car rides easier | 48 | first pass |
+| how to keep phone from | 194 | how to keep phone in longer |
+| how to stop losing keys | 28 | first pass |
+| how to find lost | 200 | first pass |
+| how to stop forgetting | 118 | first pass |
+| how to remember to | 188 | how to remember well |
+| how to stay organized | 175 | how to get everything organized |
+| how to stop procrastinating | 173 | first pass |
+| how to wake up early | 182 | first pass |

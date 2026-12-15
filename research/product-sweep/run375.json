@@ -1,0 +1,87 @@
+{
+ "run": 375,
+ "rows": [
+  {
+   "seed": "fish tank decor",
+   "count": 337,
+   "new": [
+    "fish tank decor aztec",
+    "fish tank decor big hiding",
+    "fish tank decor bunnings",
+    "fish tank decor colorful",
+    "fish tank decor driftwood small",
+    "fish tank decor hiding",
+    "fish tank decor krusty krab",
+    "fish tank decor light up",
+    "fish tank decor neutral",
+    "fish tank decor ocean",
+    "fish tank decor truck"
+   ]
+  },
+  {
+   "seed": "bird cage accessories",
+   "count": 150,
+   "new": []
+  },
+  {
+   "seed": "parrot toys",
+   "count": 262,
+   "new": [
+    "parrot toys for large birds african grey",
+    "parrot toys ladder",
+    "parrot toys sun conure"
+   ]
+  },
+  {
+   "seed": "duck lover gifts",
+   "count": 13,
+   "new": []
+  },
+  {
+   "seed": "goat lover gifts",
+   "count": 14,
+   "new": []
+  },
+  {
+   "seed": "reptile gifts",
+   "count": 54,
+   "new": []
+  },
+  {
+   "seed": "gecko accessories",
+   "count": 96,
+   "new": []
+  },
+  {
+   "seed": "aquarium gifts",
+   "count": 106,
+   "new": []
+  },
+  {
+   "seed": "beekeeping gifts",
+   "count": 21,
+   "new": []
+  },
+  {
+   "seed": "dog dad gifts",
+   "count": 95,
+   "new": []
+  },
+  {
+   "seed": "cat dad gifts",
+   "count": 61,
+   "new": [
+    "cat dad gifts for man",
+    "cat dad gifts for men funny",
+    "cat dad gifts for men in office"
+   ]
+  },
+  {
+   "seed": "pet loss gifts",
+   "count": 228,
+   "new": [
+    "pet loss gifts for cat"
+   ]
+  }
+ ]
+}

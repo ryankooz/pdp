@@ -6339,3 +6339,37 @@
 | rabbit accessories | 217 | rabbit accessories boy, rabbit accessories for cages water |
 | guinea pig accessories | 211 | guinea pig accessories foraging enrichment, guinea pig accessories girl |
 | hamster cage ideas | 58 | first pass |
+
+## Sweep 374 (2026-12-15 20:02 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dry january gifts | 7 | first pass |
+| sober gifts | 109 | first pass |
+| sobriety gifts | 139 | first pass |
+| non alcoholic gifts | 78 | first pass |
+| mocktail glasses | 231 | first pass |
+| alcohol free drinks gift | 24 | first pass |
+| sober curious | 185 | first pass |
+| mocktail recipe book | 122 | first pass |
+| mocktail bar | 263 | first pass |
+| zero proof | 271 | first pass |
+| mocktail gift basket | 14 | first pass |
+| gifts for non drinkers | 30 | first pass |
+
+## Sweep 375 (2026-12-15 20:05 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| fish tank decor | 337 | fish tank decor aztec, fish tank decor big hiding, fish tank decor bunnings, fish tank decor colorful, fish tank decor driftwood small, fish tank decor hiding, fish tank decor krusty krab, fish tank decor light up, fish tank decor neutral, fish tank decor ocean, fish tank decor truck |
+| bird cage accessories | 150 | — |
+| parrot toys | 262 | parrot toys for large birds african grey, parrot toys ladder, parrot toys sun conure |
+| duck lover gifts | 13 | first pass |
+| goat lover gifts | 14 | — |
+| reptile gifts | 54 | first pass |
+| gecko accessories | 96 | — |
+| aquarium gifts | 106 | first pass |
+| beekeeping gifts | 21 | first pass |
+| dog dad gifts | 95 | first pass |
+| cat dad gifts | 61 | cat dad gifts for man, cat dad gifts for men funny, cat dad gifts for men in office |
+| pet loss gifts | 228 | pet loss gifts for cat |

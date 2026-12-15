@@ -3959,3 +3959,37 @@
 | mailbox cover | 332 | magnetic mailbox cover winter |
 | garden flag | 340 | garden flag ecu, garden flag navidad |
 | wind chimes | 359 | memorial wind chimes with picture |
+
+## Sweep 234 (2026-12-15 11:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sympathy gift | 320 | first pass |
+| sympathy gift for loss of mother | 70 | first pass |
+| sympathy gift for loss of father | 55 | first pass |
+| sympathy gift for loss of husband | 19 | first pass |
+| sympathy gift for loss of dog | 34 | first pass |
+| sympathy gift for loss of cat | 25 | first pass |
+| loss of child gift | 41 | first pass |
+| miscarriage gift | 124 | first pass |
+| in memory of | 345 | first pass |
+| memorial gift for | 261 | first pass |
+| memorial garden stone | 134 | first pass |
+| memorial ornament | 308 | first pass |
+
+## Sweep 235 (2026-12-15 12:01 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cardinal gifts | 198 | first pass |
+| urn for | 308 | first pass |
+| pet urn | 333 | first pass |
+| memorial bench | 239 | first pass |
+| remembrance gift | 230 | first pass |
+| celebration of life ideas | 147 | first pass |
+| funeral guest book | 260 | first pass |
+| bird bath | 336 | bird bath algae preventer, bird bath hanging for outside, bird bath planter ideas |
+| fairy garden | 339 | indoor fairy garden kit |
+| garden gnome | 370 | garden gnome mug, garden gnome table lamp, garden gnomes for sale |
+| solar fountain | 264 | solar fountain with planter |
+| patio decor | 313 | patio decor for grandparents, patio decor funny, patio decor waterproof |

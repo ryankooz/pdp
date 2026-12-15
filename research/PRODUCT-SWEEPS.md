@@ -5999,3 +5999,37 @@
 | first valentines day gifts | 60 | — |
 | valentines gifts for dog | 121 | valentines day dog treats homemade |
 | galentines party ideas | 99 | first pass |
+
+## Sweep 354 (2026-12-15 18:53 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| ok to wake clock | 92 | first pass |
+| bedtime routine chart | 106 | first pass |
+| kids routine chart | 179 | first pass |
+| star projector for kids | 140 | first pass |
+| story projector | 238 | first pass |
+| glow in the dark stars | 313 | first pass |
+| toddler clock | 242 | first pass |
+| bedtime books | 218 | first pass |
+| bedtime box | 191 | first pass |
+| kids sleeping bag | 330 | first pass |
+| toddler pillow and blanket set | 33 | first pass |
+| anti valentines day | 129 | first pass |
+
+## Sweep 355 (2026-12-15 18:57 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| single on valentines day | 134 | valentine's day when your single, what to do if single on valentine's day |
+| gifts for women over 60 | 114 | gifts for women over 60 ring |
+| gifts for women over 50 | 154 | gifts for women over 50 basket, gifts for women over 50 fun |
+| must haves for women over 50 | 5 | first pass |
+| gadgets for women over 50 | 55 | first pass |
+| gifts for men over 60 | 65 | first pass |
+| gifts for 70 year old woman | 135 | first pass |
+| gifts for 90 year old | 145 | first pass |
+| gifts for elderly mom | 86 | first pass |
+| gifts for elderly dad | 83 | — |
+| gifts for grandparents who have everything | 59 | first pass |
+| gifts for great grandma | 189 | gifts for great grandma christmas picture frame, gifts for great grandma funny, gifts for great grandma that has everything, gifts for great grandpa golf |

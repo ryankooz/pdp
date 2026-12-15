@@ -5489,3 +5489,37 @@
 | how to start a reading habit | 37 | first pass |
 | how to start scrapbooking | 27 | first pass |
 | how to start calligraphy | 121 | first pass |
+
+## Sweep 324 (2026-12-15 17:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| preppy room decor | 147 | first pass |
+| preppy stuff | 237 | first pass |
+| coquette room decor | 108 | first pass |
+| bow gifts | 204 | first pass |
+| coquette gifts | 66 | first pass |
+| smiley face decor | 114 | first pass |
+| clean girl aesthetic gifts | 16 | first pass |
+| coastal granddaughter | 145 | first pass |
+| beachy room decor | 180 | first pass |
+| aesthetic gifts for girls | 96 | first pass |
+| trendy accessories for girls | 61 | first pass |
+| how to start woodworking | 91 | first pass |
+
+## Sweep 325 (2026-12-15 17:13 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to start leather working | 34 | first pass |
+| how to start soap making | 174 | first pass |
+| how to start knitting | 174 | first pass |
+| how to start sewing | 195 | how to start jasmine stitch |
+| how to start gardening indoors | 8 | first pass |
+| how to start astronomy | 22 | first pass |
+| how to start metal detecting | 74 | — |
+| how to start rock tumbling | 36 | first pass |
+| how to start a terrarium hobby | 0 | — |
+| how to start puzzles | 84 | first pass |
+| how to start a coffee hobby | 3 | first pass |
+| how to start a tea hobby | 4 | first pass |

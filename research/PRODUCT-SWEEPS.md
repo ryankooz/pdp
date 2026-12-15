@@ -593,3 +593,71 @@
 | bluetooth speaker shower | 177 | first pass |
 | waterproof phone case | 288 | first pass |
 | apple watch band | 336 | first pass |
+
+## Sweep 36 (2026-12-15 00:59 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| airpods case | 347 | first pass |
+| phone strap | 316 | first pass |
+| phone grip | 345 | first pass |
+| magsafe wallet | 310 | first pass |
+| valentines day gifts for him | 192 | first pass |
+| valentines day gifts for her | 212 | first pass |
+| valentines gifts for boyfriend | 190 | first pass |
+| valentines gifts for girlfriend | 201 | first pass |
+| valentines gifts for wife | 179 | first pass |
+| valentines gifts for husband | 183 | first pass |
+| valentines gifts for kids | 186 | first pass |
+| valentines gifts for teachers | 102 | first pass |
+
+## Sweep 37 (2026-12-15 01:03 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| valentines basket | 201 | first pass |
+| valentines box | 221 | first pass |
+| couples matching | 332 | first pass |
+| matching bracelets | 312 | first pass |
+| couples necklace | 280 | first pass |
+| promise ring | 336 | first pass |
+| name necklace | 331 | first pass |
+| photo gift | 255 | first pass |
+| custom portrait | 265 | first pass |
+| song plaque | 176 | first pass |
+| star map | 274 | first pass |
+| love letter | 352 | first pass |
+
+## Sweep 38 (2026-12-15 01:06 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| open when letters | 205 | first pass |
+| date night box | 166 | first pass |
+| couples game | 299 | first pass |
+| couples journal | 208 | first pass |
+| anniversary box | 217 | first pass |
+| proposal ideas | 201 | first pass |
+| engagement gifts | 270 | first pass |
+| bridesmaid proposal | 320 | first pass |
+| bachelorette party | 345 | first pass |
+| wedding guest | 357 | first pass |
+| mothers day 2027 | 176 | first pass |
+| grandma necklace | 264 | first pass |
+
+## Sweep 39 (2026-12-15 01:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mom necklace | 308 | first pass |
+| birthstone | 347 | first pass |
+| memorial necklace | 256 | first pass |
+| urn necklace | 299 | first pass |
+| pet memorial | 345 | first pass |
+| pet portrait | 263 | first pass |
+| dog tag | 352 | first pass |
+| cat collar | 319 | first pass |
+| dog bandana | 337 | first pass |
+| dog sweater | 347 | first pass |
+| dog boots | 314 | first pass |
+| dog coat | 339 | first pass |

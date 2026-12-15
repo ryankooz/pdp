@@ -1,0 +1,81 @@
+{
+ "run": 215,
+ "rows": [
+  {
+   "seed": "sticker book",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "stationery set",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "fountain pen",
+   "count": 345,
+   "new": []
+  },
+  {
+   "seed": "calligraphy kit",
+   "count": 217,
+   "new": []
+  },
+  {
+   "seed": "wax seal kit",
+   "count": 327,
+   "new": []
+  },
+  {
+   "seed": "letter writing set",
+   "count": 218,
+   "new": []
+  },
+  {
+   "seed": "pen pal kit",
+   "count": 49,
+   "new": []
+  },
+  {
+   "seed": "kids walkie talkie",
+   "count": 284,
+   "new": [
+    "kids walkie talkie telephone",
+    "kids walkie talkie thomas the train"
+   ]
+  },
+  {
+   "seed": "kids smart watch",
+   "count": 336,
+   "new": [
+    "jrtrack pro kids smart watch by cosmo"
+   ]
+  },
+  {
+   "seed": "kids night light",
+   "count": 282,
+   "new": [
+    "kids night light frozen",
+    "kids night light ocean projector",
+    "kids night light on bed",
+    "kids night light projector unicorn"
+   ]
+  },
+  {
+   "seed": "toddler bed rail",
+   "count": 293,
+   "new": [
+    "toddler bed rail block"
+   ]
+  },
+  {
+   "seed": "baby monitor",
+   "count": 346,
+   "new": [
+    "baby monitor hello baby camera only",
+    "nanit smart baby monitor system with floor stand",
+    "vtech baby monitor holder"
+   ]
+  }
+ ]
+}

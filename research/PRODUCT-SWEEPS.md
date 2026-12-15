@@ -3636,3 +3636,20 @@
 | book club kit | 123 | first pass |
 | journaling kit | 272 | first pass |
 | junk journal | 348 | first pass |
+
+## Sweep 215 (2026-12-15 10:54 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sticker book | 346 | first pass |
+| stationery set | 336 | first pass |
+| fountain pen | 345 | first pass |
+| calligraphy kit | 217 | first pass |
+| wax seal kit | 327 | first pass |
+| letter writing set | 218 | first pass |
+| pen pal kit | 49 | first pass |
+| kids walkie talkie | 284 | kids walkie talkie telephone, kids walkie talkie thomas the train |
+| kids smart watch | 336 | jrtrack pro kids smart watch by cosmo |
+| kids night light | 282 | kids night light frozen, kids night light ocean projector, kids night light on bed, kids night light projector unicorn |
+| toddler bed rail | 293 | toddler bed rail block |
+| baby monitor | 346 | baby monitor hello baby camera only, nanit smart baby monitor system with floor stand, vtech baby monitor holder |

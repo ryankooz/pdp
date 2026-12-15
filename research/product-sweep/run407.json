@@ -1,0 +1,87 @@
+{
+ "run": 407,
+ "rows": [
+  {
+   "seed": "birthday box for her",
+   "count": 60,
+   "new": []
+  },
+  {
+   "seed": "birthday basket for him",
+   "count": 141,
+   "new": []
+  },
+  {
+   "seed": "birthday gifts for mom from daughter",
+   "count": 107,
+   "new": []
+  },
+  {
+   "seed": "birthday gifts for dad from daughter",
+   "count": 96,
+   "new": []
+  },
+  {
+   "seed": "birthday gifts for wife who has everything",
+   "count": 37,
+   "new": []
+  },
+  {
+   "seed": "birthday gifts for husband who has everything",
+   "count": 53,
+   "new": []
+  },
+  {
+   "seed": "kayak accessories",
+   "count": 237,
+   "new": [
+    "kayak accessories camping",
+    "kayak accessories clearance sale",
+    "kayak accessories clips",
+    "kayak accessories cool",
+    "kayak accessories cooler",
+    "kayak accessories cover",
+    "kayak accessories cute",
+    "kayak accessories lanyards",
+    "lifetime kayak accessories"
+   ]
+  },
+  {
+   "seed": "paddle board accessories",
+   "count": 191,
+   "new": [
+    "paddle board accessories dogs",
+    "paddle board accessories kids"
+   ]
+  },
+  {
+   "seed": "camping gadgets for women",
+   "count": 26,
+   "new": []
+  },
+  {
+   "seed": "hiking gear for beginners",
+   "count": 50,
+   "new": []
+  },
+  {
+   "seed": "beach wagon",
+   "count": 273,
+   "new": [
+    "beach wagon all terrain wheels",
+    "beach wagon aluminum or stainless frame",
+    "beach wagon bigger wheels",
+    "beach wagon for sand heavy duty",
+    "beach wagon table top"
+   ]
+  },
+  {
+   "seed": "pickleball accessories",
+   "count": 215,
+   "new": [
+    "pickleball accessories ball pick up",
+    "pickleball accessories women charms"
+   ]
+  }
+ ]
+}

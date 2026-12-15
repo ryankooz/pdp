@@ -6883,3 +6883,37 @@
 | 18th birthday gifts | 208 | — |
 | 21st birthday gifts | 217 | first pass |
 | milestone birthday ideas | 203 | first pass |
+
+## Sweep 406 (2026-12-15 21:52 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| golf cart gifts | 36 | first pass |
+| golf cart cup holder | 160 | first pass |
+| golf cart storage | 227 | first pass |
+| golf cart decorations | 241 | first pass |
+| golf cart organizer | 201 | first pass |
+| golf cart fan | 191 | first pass |
+| golf cart heater | 255 | first pass |
+| golf cart rear seat cooler | 15 | first pass |
+| golf cart name plate | 12 | first pass |
+| golf cart flag | 165 | first pass |
+| golf cart speaker | 238 | first pass |
+| lake sign personalized | 8 | first pass |
+
+## Sweep 407 (2026-12-15 21:55 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| birthday box for her | 60 | first pass |
+| birthday basket for him | 141 | first pass |
+| birthday gifts for mom from daughter | 107 | first pass |
+| birthday gifts for dad from daughter | 96 | first pass |
+| birthday gifts for wife who has everything | 37 | first pass |
+| birthday gifts for husband who has everything | 53 | first pass |
+| kayak accessories | 237 | kayak accessories camping, kayak accessories clearance sale, kayak accessories clips, kayak accessories cool, kayak accessories cooler, kayak accessories cover, kayak accessories cute, kayak accessories lanyards, lifetime kayak accessories |
+| paddle board accessories | 191 | paddle board accessories dogs, paddle board accessories kids |
+| camping gadgets for women | 26 | first pass |
+| hiking gear for beginners | 50 | first pass |
+| beach wagon | 273 | beach wagon all terrain wheels, beach wagon aluminum or stainless frame, beach wagon bigger wheels, beach wagon for sand heavy duty, beach wagon table top |
+| pickleball accessories | 215 | pickleball accessories ball pick up, pickleball accessories women charms |

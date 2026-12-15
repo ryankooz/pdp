@@ -1,0 +1,67 @@
+{
+ "run": 130,
+ "rows": [
+  {
+   "seed": "electric blanket",
+   "count": 351,
+   "new": []
+  },
+  {
+   "seed": "neck warmer",
+   "count": 328,
+   "new": []
+  },
+  {
+   "seed": "ear warmers",
+   "count": 326,
+   "new": []
+  },
+  {
+   "seed": "snow brush",
+   "count": 331,
+   "new": []
+  },
+  {
+   "seed": "windshield cover",
+   "count": 348,
+   "new": []
+  },
+  {
+   "seed": "ice melt",
+   "count": 334,
+   "new": []
+  },
+  {
+   "seed": "boot tray",
+   "count": 319,
+   "new": []
+  },
+  {
+   "seed": "boot dryer",
+   "count": 318,
+   "new": []
+  },
+  {
+   "seed": "glove dryer",
+   "count": 220,
+   "new": []
+  },
+  {
+   "seed": "humidifier",
+   "count": 352,
+   "new": [
+    "humidifier not misting"
+   ]
+  },
+  {
+   "seed": "dry air",
+   "count": 270,
+   "new": []
+  },
+  {
+   "seed": "static shock",
+   "count": 291,
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "run": 53,
+ "rows": [
+  {
+   "seed": "montessori toys",
+   "count": 360,
+   "new": []
+  },
+  {
+   "seed": "sensory toys",
+   "count": 348,
+   "new": []
+  },
+  {
+   "seed": "kids tablet alternative",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "kids camera",
+   "count": 333,
+   "new": []
+  },
+  {
+   "seed": "kids walkie talkie",
+   "count": 283,
+   "new": []
+  },
+  {
+   "seed": "kids smart watch",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "kids night light",
+   "count": 282,
+   "new": []
+  },
+  {
+   "seed": "toddler bed rail",
+   "count": 293,
+   "new": []
+  },
+  {
+   "seed": "baby monitor",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "baby carrier",
+   "count": 313,
+   "new": []
+  },
+  {
+   "seed": "stroller accessories",
+   "count": 244,
+   "new": []
+  },
+  {
+   "seed": "stroller fan",
+   "count": 282,
+   "new": []
+  }
+ ]
+}

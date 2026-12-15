@@ -865,3 +865,71 @@
 | makeup brushes | 347 | first pass |
 | lash curler | 324 | first pass |
 | nail kit | 345 | first pass |
+
+## Sweep 52 (2026-12-15 01:52 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gel nail kit | 321 | first pass |
+| press on nails | 339 | first pass |
+| nail drill | 346 | first pass |
+| eyebrow razor | 334 | first pass |
+| dermaplaning | 335 | first pass |
+| face roller | 330 | first pass |
+| gua sha | 352 | first pass |
+| ice roller | 323 | first pass |
+| led face mask | 333 | first pass |
+| blackhead remover | 325 | first pass |
+| toddler activities | 317 | first pass |
+| busy board | 335 | first pass |
+
+## Sweep 53 (2026-12-15 01:55 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| montessori toys | 360 | first pass |
+| sensory toys | 348 | first pass |
+| kids tablet alternative | 15 | first pass |
+| kids camera | 333 | first pass |
+| kids walkie talkie | 283 | first pass |
+| kids smart watch | 336 | first pass |
+| kids night light | 282 | first pass |
+| toddler bed rail | 293 | first pass |
+| baby monitor | 347 | first pass |
+| baby carrier | 313 | first pass |
+| stroller accessories | 244 | first pass |
+| stroller fan | 282 | first pass |
+
+## Sweep 54 (2026-12-15 01:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| car seat organizer | 306 | first pass |
+| diaper bag | 333 | first pass |
+| bottle warmer | 346 | first pass |
+| baby sound machine | 267 | first pass |
+| teething toys | 346 | first pass |
+| baby bath | 311 | first pass |
+| kids bath toys | 267 | first pass |
+| kids art supplies | 287 | first pass |
+| craft kits for kids | 281 | first pass |
+| slime kit | 354 | first pass |
+| science kits | 304 | first pass |
+| stem toys | 332 | first pass |
+
+## Sweep 55 (2026-12-15 02:01 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| magnetic tiles | 345 | first pass |
+| marble run | 343 | first pass |
+| kids puzzles | 329 | first pass |
+| kids board games | 304 | first pass |
+| card games for adults | 297 | first pass |
+| drinking games | 290 | first pass |
+| party games | 342 | first pass |
+| outdoor games | 320 | first pass |
+| yard games | 285 | first pass |
+| cornhole | 319 | first pass |
+| giant jenga | 291 | first pass |
+| pickleball paddle | 348 | first pass |

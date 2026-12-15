@@ -1,0 +1,65 @@
+{
+ "run": 55,
+ "rows": [
+  {
+   "seed": "magnetic tiles",
+   "count": 345,
+   "new": []
+  },
+  {
+   "seed": "marble run",
+   "count": 343,
+   "new": []
+  },
+  {
+   "seed": "kids puzzles",
+   "count": 329,
+   "new": []
+  },
+  {
+   "seed": "kids board games",
+   "count": 304,
+   "new": []
+  },
+  {
+   "seed": "card games for adults",
+   "count": 297,
+   "new": []
+  },
+  {
+   "seed": "drinking games",
+   "count": 290,
+   "new": []
+  },
+  {
+   "seed": "party games",
+   "count": 342,
+   "new": []
+  },
+  {
+   "seed": "outdoor games",
+   "count": 320,
+   "new": []
+  },
+  {
+   "seed": "yard games",
+   "count": 285,
+   "new": []
+  },
+  {
+   "seed": "cornhole",
+   "count": 319,
+   "new": []
+  },
+  {
+   "seed": "giant jenga",
+   "count": 291,
+   "new": []
+  },
+  {
+   "seed": "pickleball paddle",
+   "count": 348,
+   "new": []
+  }
+ ]
+}

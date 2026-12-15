@@ -5693,3 +5693,37 @@
 | collapsible | 302 | collapsible clothing rack, collapsible cooling rack, collapsible outdoor trash cans, collapsible prep tub with cutting board, collapsible towel warmer |
 | weighted | 325 | weighted back extension, weighted infant sleepsack, weighted koala, weighted minky blanket, weighted orca |
 | portable | 285 | portable ekg, portable ice maker machine, portable mini printer |
+
+## Sweep 336 (2026-12-15 17:51 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| wedding morning gift for bride | 66 | first pass |
+| wedding day gift for groom | 72 | first pass |
+| bride survival kit | 127 | first pass |
+| day of wedding emergency kit | 54 | first pass |
+| getting ready robe bridal party | 7 | first pass |
+| destination wedding welcome bag | 34 | first pass |
+| hotel welcome bag wedding | 21 | first pass |
+| wedding letter from bride to groom | 32 | first pass |
+| something blue gift | 154 | first pass |
+| wedding shoe stickers | 15 | first pass |
+| wedding vow books | 132 | first pass |
+| mini | 340 | mini answers, mini brands books, mini excavator for sale, mini flower press, mini hints, mini instant pot, mini items, mini itx motherboard, mini keg, mini mouse toys for girls, mini notebooks bulk, mini nyt crossword |
+
+## Sweep 337 (2026-12-15 17:54 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| smart | 356 | smart edition nursing, smart elegant dress code, smart kids toys, smart meaning, smart mirror bathroom, smart recovery meetings near me, smart recruiter |
+| ai powered | 350 | ai powered camera detector, ai powered charger, ai powered cyber attacks, ai powered drawing projector, ai powered gambling, ai powered indoor security cameras, ai powered innovation in materials, ai powered insight, ai powered mirror for weddings, ai powered robotic pet dog |
+| light up | 323 | light up beanie, light up jesus cross, light up landa, light up necklace christmas, light up oak ridge, light up puzzle, light up skeleton |
+| glow in the dark | 312 | glow in the dark apple watch band, glow in the dark earrings for women, glow in the dark puzzle, glow in the dark rocks outdoor |
+| silicone | 328 | food grade silicone grease, silicone handle for cast iron skillet, silicone jumbo muffin pans for baking, silicone toe caps |
+| bamboo | 344 | bamboo arthritis gloves for women, bamboo gardening gloves, bamboo gucci, bamboo hyannis, bamboo kitchen drawer organizer, bamboo over the stove shelf |
+| personalized | 312 | personalized bracelets, personalized desk calendar, personalized gifts for mom, personalized grandma gifts, personalized meaning, personalized necklaces for girls, personalized pocket knife |
+| custom photo | 318 | custom photo box, custom photo boxer briefs, custom photo boxers for men, custom photo decor, custom photo reel, custom photo things |
+| 3d printed | 349 | 3d printed airless basketball, 3d printed battery holder, 3d printed bear, 3d printed fidget toys bulk, 3d printed jujutsu kaisen figure, 3d printed meat in stores, 3d printed mosasaurus, 3d printed octocontrabass clarinet, 3d printed octopus mini, 3d printed phone holder, 3d printed t rex, 3d printed white elephant gift ideas |
+| waterproof | 307 | waterproof blanket for bed, waterproof fanny packs for women, waterproof plywood, waterproof winter jacket |
+| anti slip | 313 | anti slip ankle socks for women, anti slip exterior stair treads, anti slip iphone 18 pro max case, anti slip laptop, anti slip outdoor mat snow ice, anti slip toddler socks |
+| no drill | 289 | no drill expandable cabinet organizer, no drill extendable curtain rod brackets, no drill magnetic knife holder, no drill natural woven shades, no drill pull out drawers |

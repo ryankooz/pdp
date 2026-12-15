@@ -1,0 +1,67 @@
+{
+ "run": 193,
+ "rows": [
+  {
+   "seed": "handheld game console",
+   "count": 333,
+   "new": []
+  },
+  {
+   "seed": "arcade machine for home",
+   "count": 84,
+   "new": []
+  },
+  {
+   "seed": "board games for adults",
+   "count": 326,
+   "new": []
+  },
+  {
+   "seed": "party games for adults",
+   "count": 248,
+   "new": []
+  },
+  {
+   "seed": "couples board games",
+   "count": 124,
+   "new": []
+  },
+  {
+   "seed": "family game night",
+   "count": 335,
+   "new": []
+  },
+  {
+   "seed": "sauna blanket",
+   "count": 279,
+   "new": []
+  },
+  {
+   "seed": "cold plunge",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "cold plunge tub",
+   "count": 262,
+   "new": []
+  },
+  {
+   "seed": "red light therapy",
+   "count": 346,
+   "new": [
+    "red light therapy planet fitness benefits"
+   ]
+  },
+  {
+   "seed": "massage gun",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "neck massager",
+   "count": 345,
+   "new": []
+  }
+ ]
+}

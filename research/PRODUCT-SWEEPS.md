@@ -3245,3 +3245,37 @@
 | window cleaner robot | 279 | first pass |
 | pool cleaner | 338 | first pass |
 | hot tub accessories | 249 | first pass |
+
+## Sweep 192 (2026-12-15 09:36 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gaming setup accessories | 131 | first pass |
+| streaming setup for beginners | 40 | first pass |
+| headset stand | 301 | first pass |
+| controller holder | 304 | first pass |
+| gaming chair accessories | 179 | first pass |
+| desk mat | 335 | first pass |
+| monitor light bar | 303 | first pass |
+| gaming room decor | 263 | first pass |
+| cable management gaming desk | 34 | first pass |
+| gifts for pc gamers | 64 | first pass |
+| gifts for console gamers | 9 | first pass |
+| retro gaming console | 330 | first pass |
+
+## Sweep 193 (2026-12-15 09:39 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| handheld game console | 333 | first pass |
+| arcade machine for home | 84 | first pass |
+| board games for adults | 326 | first pass |
+| party games for adults | 248 | first pass |
+| couples board games | 124 | first pass |
+| family game night | 335 | first pass |
+| sauna blanket | 279 | first pass |
+| cold plunge | 347 | first pass |
+| cold plunge tub | 262 | first pass |
+| red light therapy | 346 | red light therapy planet fitness benefits |
+| massage gun | 346 | first pass |
+| neck massager | 345 | first pass |

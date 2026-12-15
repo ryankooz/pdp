@@ -5455,3 +5455,37 @@
 | how to stop nails breaking | 101 | first pass |
 | how to start pottery at home | 119 | first pass |
 | how to start embroidery | 155 | first pass |
+
+## Sweep 322 (2026-12-15 17:02 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| teen boy room decor | 209 | first pass |
+| teen boy stocking stuffers | 151 | first pass |
+| teen girl room decor | 235 | first pass |
+| gifts for 13 year old boy | 354 | first pass |
+| gifts for 15 year old girl | 237 | first pass |
+| preppy gifts | 97 | first pass |
+| trendy gifts for teens | 215 | first pass |
+| cool things for teens | 209 | first pass |
+| gifts for teenage son | 151 | first pass |
+| how to start crocheting | 196 | how to start a crochet knot |
+| how to start journaling | 191 | first pass |
+| how to start painting | 194 | first pass |
+
+## Sweep 323 (2026-12-15 17:06 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to start candle making | 147 | first pass |
+| how to start resin art | 78 | first pass |
+| how to start birdwatching | 52 | — |
+| how to start fishing | 193 | how to start fishing in project zomboid, how to start fishing in valheim |
+| how to start camping | 157 | first pass |
+| how to start hiking | 160 | first pass |
+| how to start pickleball | 82 | first pass |
+| how to start running | 199 | how to start running from scratch |
+| how to start lifting at home | 37 | first pass |
+| how to start a reading habit | 37 | first pass |
+| how to start scrapbooking | 27 | first pass |
+| how to start calligraphy | 121 | first pass |

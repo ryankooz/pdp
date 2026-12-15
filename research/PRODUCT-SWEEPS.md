@@ -1341,3 +1341,71 @@
 | keychain for men | 302 | first pass |
 | gifts for cyclists | 187 | first pass |
 | gifts for swimmers | 152 | first pass |
+
+## Sweep 80 (2026-12-15 03:23 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| bedroom gadgets | 220 | first pass |
+| bathroom gadgets | 230 | first pass |
+| shower gadgets | 191 | first pass |
+| shower head filter | 333 | first pass |
+| shower caddy | 322 | first pass |
+| toilet gadgets | 207 | first pass |
+| toilet night light | 183 | first pass |
+| bidet attachment | 298 | first pass |
+| squatty potty | 343 | first pass |
+| towel warmer | 335 | first pass |
+| robe | 372 | first pass |
+| heated towel rack | 274 | first pass |
+
+## Sweep 81 (2026-12-15 03:27 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| laundry gadgets | 120 | first pass |
+| laundry basket | 327 | first pass |
+| drying rack clothes | 346 | first pass |
+| lint remover | 320 | first pass |
+| steamer for clothes | 347 | first pass |
+| iron alternative | 173 | first pass |
+| wrinkle release spray | 299 | first pass |
+| closet dehumidifier | 161 | first pass |
+| shoe deodorizer | 305 | first pass |
+| fridge deodorizer | 237 | first pass |
+| air purifier small | 237 | first pass |
+| odor eliminator | 328 | first pass |
+
+## Sweep 82 (2026-12-15 03:30 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pet odor | 298 | first pass |
+| litter box odor | 206 | first pass |
+| dog smell in house | 147 | first pass |
+| smoke smell removal | 110 | first pass |
+| mold remover | 309 | first pass |
+| shower cleaner | 322 | first pass |
+| toilet cleaner | 348 | first pass |
+| oven cleaner | 334 | first pass |
+| grout cleaner | 324 | first pass |
+| drain clog remover | 335 | first pass |
+| garbage disposal cleaner | 286 | first pass |
+| dishwasher cleaner | 323 | first pass |
+
+## Sweep 83 (2026-12-15 03:33 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| microwave cleaner | 257 | first pass |
+| stove top cleaner | 251 | first pass |
+| glass cleaner streak free | 103 | first pass |
+| car interior cleaner | 294 | first pass |
+| headlight restoration | 320 | first pass |
+| scratch remover car | 192 | first pass |
+| pet hair car | 137 | first pass |
+| car seat stain | 132 | first pass |
+| sticky residue remover | 159 | first pass |
+| rust remover | 297 | first pass |
+| silver polish | 335 | first pass |
+| jewelry cleaner | 351 | first pass |

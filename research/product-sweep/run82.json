@@ -1,0 +1,65 @@
+{
+ "run": 82,
+ "rows": [
+  {
+   "seed": "pet odor",
+   "count": 298,
+   "new": []
+  },
+  {
+   "seed": "litter box odor",
+   "count": 206,
+   "new": []
+  },
+  {
+   "seed": "dog smell in house",
+   "count": 147,
+   "new": []
+  },
+  {
+   "seed": "smoke smell removal",
+   "count": 110,
+   "new": []
+  },
+  {
+   "seed": "mold remover",
+   "count": 309,
+   "new": []
+  },
+  {
+   "seed": "shower cleaner",
+   "count": 322,
+   "new": []
+  },
+  {
+   "seed": "toilet cleaner",
+   "count": 348,
+   "new": []
+  },
+  {
+   "seed": "oven cleaner",
+   "count": 334,
+   "new": []
+  },
+  {
+   "seed": "grout cleaner",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "drain clog remover",
+   "count": 335,
+   "new": []
+  },
+  {
+   "seed": "garbage disposal cleaner",
+   "count": 286,
+   "new": []
+  },
+  {
+   "seed": "dishwasher cleaner",
+   "count": 323,
+   "new": []
+  }
+ ]
+}

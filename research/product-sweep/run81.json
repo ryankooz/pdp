@@ -1,0 +1,65 @@
+{
+ "run": 81,
+ "rows": [
+  {
+   "seed": "laundry gadgets",
+   "count": 120,
+   "new": []
+  },
+  {
+   "seed": "laundry basket",
+   "count": 327,
+   "new": []
+  },
+  {
+   "seed": "drying rack clothes",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "lint remover",
+   "count": 320,
+   "new": []
+  },
+  {
+   "seed": "steamer for clothes",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "iron alternative",
+   "count": 173,
+   "new": []
+  },
+  {
+   "seed": "wrinkle release spray",
+   "count": 299,
+   "new": []
+  },
+  {
+   "seed": "closet dehumidifier",
+   "count": 161,
+   "new": []
+  },
+  {
+   "seed": "shoe deodorizer",
+   "count": 305,
+   "new": []
+  },
+  {
+   "seed": "fridge deodorizer",
+   "count": 237,
+   "new": []
+  },
+  {
+   "seed": "air purifier small",
+   "count": 237,
+   "new": []
+  },
+  {
+   "seed": "odor eliminator",
+   "count": 328,
+   "new": []
+  }
+ ]
+}

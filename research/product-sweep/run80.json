@@ -1,0 +1,65 @@
+{
+ "run": 80,
+ "rows": [
+  {
+   "seed": "bedroom gadgets",
+   "count": 220,
+   "new": []
+  },
+  {
+   "seed": "bathroom gadgets",
+   "count": 230,
+   "new": []
+  },
+  {
+   "seed": "shower gadgets",
+   "count": 191,
+   "new": []
+  },
+  {
+   "seed": "shower head filter",
+   "count": 333,
+   "new": []
+  },
+  {
+   "seed": "shower caddy",
+   "count": 322,
+   "new": []
+  },
+  {
+   "seed": "toilet gadgets",
+   "count": 207,
+   "new": []
+  },
+  {
+   "seed": "toilet night light",
+   "count": 183,
+   "new": []
+  },
+  {
+   "seed": "bidet attachment",
+   "count": 298,
+   "new": []
+  },
+  {
+   "seed": "squatty potty",
+   "count": 343,
+   "new": []
+  },
+  {
+   "seed": "towel warmer",
+   "count": 335,
+   "new": []
+  },
+  {
+   "seed": "robe",
+   "count": 372,
+   "new": []
+  },
+  {
+   "seed": "heated towel rack",
+   "count": 274,
+   "new": []
+  }
+ ]
+}

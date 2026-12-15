@@ -1,0 +1,65 @@
+{
+ "run": 83,
+ "rows": [
+  {
+   "seed": "microwave cleaner",
+   "count": 257,
+   "new": []
+  },
+  {
+   "seed": "stove top cleaner",
+   "count": 251,
+   "new": []
+  },
+  {
+   "seed": "glass cleaner streak free",
+   "count": 103,
+   "new": []
+  },
+  {
+   "seed": "car interior cleaner",
+   "count": 294,
+   "new": []
+  },
+  {
+   "seed": "headlight restoration",
+   "count": 320,
+   "new": []
+  },
+  {
+   "seed": "scratch remover car",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "pet hair car",
+   "count": 137,
+   "new": []
+  },
+  {
+   "seed": "car seat stain",
+   "count": 132,
+   "new": []
+  },
+  {
+   "seed": "sticky residue remover",
+   "count": 159,
+   "new": []
+  },
+  {
+   "seed": "rust remover",
+   "count": 297,
+   "new": []
+  },
+  {
+   "seed": "silver polish",
+   "count": 335,
+   "new": []
+  },
+  {
+   "seed": "jewelry cleaner",
+   "count": 351,
+   "new": []
+  }
+ ]
+}

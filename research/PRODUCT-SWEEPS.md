@@ -3143,3 +3143,37 @@
 | leaf blower | 350 | leaf blowers at walmart |
 | snow blower | 344 | first pass |
 | heated driveway | 212 | first pass |
+
+## Sweep 186 (2026-12-15 09:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| grab bars no drill | 28 | first pass |
+| bed assist rail | 188 | first pass |
+| non slip bath mat for elderly | 95 | first pass |
+| aging in place products | 8 | first pass |
+| stair lift alternative | 15 | first pass |
+| walk in tub alternative | 5 | first pass |
+| lift recliner accessories | 5 | first pass |
+| transfer pole | 134 | first pass |
+| elderly fall prevention | 99 | first pass |
+| handrail for outdoor steps | 149 | first pass |
+| raised toilet seat with handles | 226 | first pass |
+| shower bench | 325 | first pass |
+
+## Sweep 187 (2026-12-15 09:19 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| long handled sponge | 188 | first pass |
+| lever door handles | 172 | first pass |
+| easy pull drawer handles | 0 | — |
+| automatic night lights hallway | 1 | first pass |
+| elderly bed alarm | 46 | first pass |
+| caregiver must haves | 7 | first pass |
+| respite for caregivers | 80 | first pass |
+| outdoor lights | 334 | first pass |
+| string lights | 334 | string lights for windows |
+| solar lights | 331 | — |
+| security camera | 346 | first pass |
+| video doorbell | 328 | first pass |

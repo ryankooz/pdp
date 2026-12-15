@@ -1,0 +1,67 @@
+{
+ "run": 187,
+ "rows": [
+  {
+   "seed": "long handled sponge",
+   "count": 188,
+   "new": []
+  },
+  {
+   "seed": "lever door handles",
+   "count": 172,
+   "new": []
+  },
+  {
+   "seed": "easy pull drawer handles",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "automatic night lights hallway",
+   "count": 1,
+   "new": []
+  },
+  {
+   "seed": "elderly bed alarm",
+   "count": 46,
+   "new": []
+  },
+  {
+   "seed": "caregiver must haves",
+   "count": 7,
+   "new": []
+  },
+  {
+   "seed": "respite for caregivers",
+   "count": 80,
+   "new": []
+  },
+  {
+   "seed": "outdoor lights",
+   "count": 334,
+   "new": []
+  },
+  {
+   "seed": "string lights",
+   "count": 334,
+   "new": [
+    "string lights for windows"
+   ]
+  },
+  {
+   "seed": "solar lights",
+   "count": 331,
+   "new": []
+  },
+  {
+   "seed": "security camera",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "video doorbell",
+   "count": 328,
+   "new": []
+  }
+ ]
+}

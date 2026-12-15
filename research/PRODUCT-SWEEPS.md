@@ -7189,3 +7189,37 @@
 | how to clean car interior | 186 | first pass |
 | how to clean couch | 197 | first pass |
 | how to clean carpet stains | 138 | first pass |
+
+## Sweep 424 (2026-12-15 22:53 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| halloween costumes for family | 152 | first pass |
+| family halloween costumes | 209 | first pass |
+| dog halloween costume | 326 | first pass |
+| halloween gifts for kids | 158 | first pass |
+| boo basket | 320 | first pass |
+| boo basket for kids | 120 | first pass |
+| thanksgiving table decor | 305 | first pass |
+| thanksgiving kids activities | 158 | first pass |
+| friendsgiving gifts | 231 | first pass |
+| 4th of july shirts family | 35 | first pass |
+| 4th of july outfits for kids | 88 | first pass |
+| memorial day decor | 144 | first pass |
+
+## Sweep 425 (2026-12-15 22:57 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to clean windows streak free | 48 | first pass |
+| how to clean blinds | 189 | first pass |
+| how to clean baseboards | 185 | first pass |
+| how to clean ceiling fan | 160 | first pass |
+| how to clean shower glass | 187 | first pass |
+| how to clean makeup brushes | 173 | first pass |
+| how to clean dog bed | 146 | first pass |
+| how to clean air vents | 174 | first pass |
+| how to clean dryer vent | 173 | first pass |
+| how to clean mattress | 200 | first pass |
+| how to clean pillows | 186 | how to clean pillows that can't be washed, how to clean pillows that cannot be washed |
+| how to clean keyboard | 190 | first pass |

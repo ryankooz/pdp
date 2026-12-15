@@ -1,0 +1,67 @@
+{
+ "run": 142,
+ "rows": [
+  {
+   "seed": "2026 must haves",
+   "count": 172,
+   "new": []
+  },
+  {
+   "seed": "2027 trends",
+   "count": 204,
+   "new": []
+  },
+  {
+   "seed": "trending hobbies 2026",
+   "count": 12,
+   "new": []
+  },
+  {
+   "seed": "trending pets products",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "trending beauty tools",
+   "count": 71,
+   "new": []
+  },
+  {
+   "seed": "trending fitness products",
+   "count": 29,
+   "new": []
+  },
+  {
+   "seed": "trending car accessories",
+   "count": 72,
+   "new": []
+  },
+  {
+   "seed": "trending travel products",
+   "count": 7,
+   "new": []
+  },
+  {
+   "seed": "hanging toiletry bag",
+   "count": 319,
+   "new": []
+  },
+  {
+   "seed": "compression bag",
+   "count": 267,
+   "new": []
+  },
+  {
+   "seed": "portable charger",
+   "count": 340,
+   "new": [
+    "portable charger for iphone duo"
+   ]
+  },
+  {
+   "seed": "phone tripod",
+   "count": 320,
+   "new": []
+  }
+ ]
+}

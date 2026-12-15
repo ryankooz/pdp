@@ -1,0 +1,65 @@
+{
+ "run": 141,
+ "rows": [
+  {
+   "seed": "trending gifts 2026",
+   "count": 145,
+   "new": []
+  },
+  {
+   "seed": "trending products 2026",
+   "count": 129,
+   "new": []
+  },
+  {
+   "seed": "trending home decor 2026",
+   "count": 30,
+   "new": []
+  },
+  {
+   "seed": "trending kitchen gadgets 2026",
+   "count": 8,
+   "new": []
+  },
+  {
+   "seed": "trending toys 2026",
+   "count": 70,
+   "new": []
+  },
+  {
+   "seed": "trending gadgets 2026",
+   "count": 23,
+   "new": []
+  },
+  {
+   "seed": "popular gifts 2026",
+   "count": 121,
+   "new": []
+  },
+  {
+   "seed": "hottest gifts 2026",
+   "count": 101,
+   "new": []
+  },
+  {
+   "seed": "viral products 2026",
+   "count": 61,
+   "new": []
+  },
+  {
+   "seed": "best selling products 2026",
+   "count": 79,
+   "new": []
+  },
+  {
+   "seed": "new inventions 2026",
+   "count": 33,
+   "new": []
+  },
+  {
+   "seed": "new gadgets 2026",
+   "count": 122,
+   "new": []
+  }
+ ]
+}

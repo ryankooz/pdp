@@ -2378,3 +2378,37 @@
 | passport holder | 334 | first pass |
 | tsa approved | 339 | first pass |
 | toiletry bag | 354 | first pass |
+
+## Sweep 141 (2026-12-15 06:45 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| trending gifts 2026 | 145 | first pass |
+| trending products 2026 | 129 | first pass |
+| trending home decor 2026 | 30 | first pass |
+| trending kitchen gadgets 2026 | 8 | first pass |
+| trending toys 2026 | 70 | first pass |
+| trending gadgets 2026 | 23 | first pass |
+| popular gifts 2026 | 121 | first pass |
+| hottest gifts 2026 | 101 | first pass |
+| viral products 2026 | 61 | first pass |
+| best selling products 2026 | 79 | first pass |
+| new inventions 2026 | 33 | first pass |
+| new gadgets 2026 | 122 | first pass |
+
+## Sweep 142 (2026-12-15 06:48 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| 2026 must haves | 172 | first pass |
+| 2027 trends | 204 | first pass |
+| trending hobbies 2026 | 12 | first pass |
+| trending pets products | 15 | first pass |
+| trending beauty tools | 71 | first pass |
+| trending fitness products | 29 | first pass |
+| trending car accessories | 72 | first pass |
+| trending travel products | 7 | first pass |
+| hanging toiletry bag | 319 | first pass |
+| compression bag | 267 | first pass |
+| portable charger | 340 | portable charger for iphone duo |
+| phone tripod | 320 | first pass |

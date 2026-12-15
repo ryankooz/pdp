@@ -1,0 +1,71 @@
+{
+ "run": 333,
+ "rows": [
+  {
+   "seed": "patio upgrades",
+   "count": 68,
+   "new": []
+  },
+  {
+   "seed": "garage upgrades",
+   "count": 126,
+   "new": []
+  },
+  {
+   "seed": "laundry room upgrades",
+   "count": 26,
+   "new": []
+  },
+  {
+   "seed": "entryway upgrades",
+   "count": 11,
+   "new": []
+  },
+  {
+   "seed": "nursery must haves",
+   "count": 66,
+   "new": [
+    "nursing must haves for mom"
+   ]
+  },
+  {
+   "seed": "cat mom must haves",
+   "count": 4,
+   "new": []
+  },
+  {
+   "seed": "new puppy must haves",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "new kitten must haves",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "first apartment must haves",
+   "count": 49,
+   "new": [
+    "first apartment must haves amazon"
+   ]
+  },
+  {
+   "seed": "home office must haves",
+   "count": 35,
+   "new": []
+  },
+  {
+   "seed": "kitchen gadgets must haves",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "bathroom must haves",
+   "count": 102,
+   "new": [
+    "bathroom must haves girl"
+   ]
+  }
+ ]
+}

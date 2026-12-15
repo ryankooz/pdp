@@ -3041,3 +3041,37 @@
 | kitchenaid alternative | 74 | first pass |
 | nespresso alternative | 170 | first pass |
 | ring doorbell alternative | 75 | first pass |
+
+## Sweep 180 (2026-12-15 08:56 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| apple watch alternative | 181 | first pass |
+| air tag alternative | 60 | first pass |
+| lovesac alternative | 56 | first pass |
+| solo stove alternative | 57 | first pass |
+| theragun alternative | 32 | first pass |
+| oura ring alternative | 129 | first pass |
+| peloton alternative | 91 | first pass |
+| vitamix alternative | 41 | first pass |
+| keychain gadgets | 149 | first pass |
+| tactical pen | 336 | first pass |
+| flashlight rechargeable | 375 | first pass |
+| headlamp | 355 | first pass |
+
+## Sweep 181 (2026-12-15 08:59 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| camping lantern | 325 | first pass |
+| solar generator | 354 | first pass |
+| power station | 366 | — |
+| car jump starter | 312 | first pass |
+| tire inflator portable | 255 | first pass |
+| dash cam | 350 | dash cam recorder, dash camera front and rear |
+| car vacuum | 338 | car wash express near me |
+| car air freshener | 330 | first pass |
+| car seat cover | 347 | first pass |
+| steering wheel cover | 345 | first pass |
+| car sun shade | 332 | first pass |
+| garage organization | 319 | first pass |

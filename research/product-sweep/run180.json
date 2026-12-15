@@ -1,0 +1,65 @@
+{
+ "run": 180,
+ "rows": [
+  {
+   "seed": "apple watch alternative",
+   "count": 181,
+   "new": []
+  },
+  {
+   "seed": "air tag alternative",
+   "count": 60,
+   "new": []
+  },
+  {
+   "seed": "lovesac alternative",
+   "count": 56,
+   "new": []
+  },
+  {
+   "seed": "solo stove alternative",
+   "count": 57,
+   "new": []
+  },
+  {
+   "seed": "theragun alternative",
+   "count": 32,
+   "new": []
+  },
+  {
+   "seed": "oura ring alternative",
+   "count": 129,
+   "new": []
+  },
+  {
+   "seed": "peloton alternative",
+   "count": 91,
+   "new": []
+  },
+  {
+   "seed": "vitamix alternative",
+   "count": 41,
+   "new": []
+  },
+  {
+   "seed": "keychain gadgets",
+   "count": 149,
+   "new": []
+  },
+  {
+   "seed": "tactical pen",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "flashlight rechargeable",
+   "count": 375,
+   "new": []
+  },
+  {
+   "seed": "headlamp",
+   "count": 355,
+   "new": []
+  }
+ ]
+}

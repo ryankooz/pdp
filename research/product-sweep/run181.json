@@ -1,0 +1,70 @@
+{
+ "run": 181,
+ "rows": [
+  {
+   "seed": "camping lantern",
+   "count": 325,
+   "new": []
+  },
+  {
+   "seed": "solar generator",
+   "count": 354,
+   "new": []
+  },
+  {
+   "seed": "power station",
+   "count": 366,
+   "new": []
+  },
+  {
+   "seed": "car jump starter",
+   "count": 312,
+   "new": []
+  },
+  {
+   "seed": "tire inflator portable",
+   "count": 255,
+   "new": []
+  },
+  {
+   "seed": "dash cam",
+   "count": 350,
+   "new": [
+    "dash cam recorder",
+    "dash camera front and rear"
+   ]
+  },
+  {
+   "seed": "car vacuum",
+   "count": 338,
+   "new": [
+    "car wash express near me"
+   ]
+  },
+  {
+   "seed": "car air freshener",
+   "count": 330,
+   "new": []
+  },
+  {
+   "seed": "car seat cover",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "steering wheel cover",
+   "count": 345,
+   "new": []
+  },
+  {
+   "seed": "car sun shade",
+   "count": 332,
+   "new": []
+  },
+  {
+   "seed": "garage organization",
+   "count": 319,
+   "new": []
+  }
+ ]
+}

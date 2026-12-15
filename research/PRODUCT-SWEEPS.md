@@ -4095,3 +4095,37 @@
 | snowman kit | 287 | snowman kit building, snowman kit dry clay, snowman kit in box, snowman kit in jar |
 | hot cocoa bar | 317 | hot cocoa bar box tray, hot cocoa bar cookies, hot cocoa bar round tablecloth |
 | winter decor | 368 | winter decor birthday, winter decor for school, winter decor outside metal, winter decor towels, winter decor tray |
+
+## Sweep 242 (2026-12-15 12:25 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to get my dog to | 189 | first pass |
+| how to get my cat to | 179 | first pass |
+| how to keep my cat | 178 | first pass |
+| how to keep cats off | 200 | first pass |
+| how to keep dogs off | 186 | first pass |
+| how to stop cat from | 199 | first pass |
+| dog keeps | 205 | first pass |
+| cat keeps | 212 | first pass |
+| best way to clean | 207 | first pass |
+| how to get rid of smell | 207 | first pass |
+| how to get rid of mice | 194 | first pass |
+| how to get rid of ants | 191 | first pass |
+
+## Sweep 243 (2026-12-15 12:28 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to get rid of spiders | 191 | first pass |
+| how to get rid of stink bugs | 168 | first pass |
+| candle warmer | 325 | candle warmer boho, candle warmer including candle, electric candle warmer |
+| wax melts | 354 | wax melts dr pepper, wax melts rain scent |
+| diffuser | 338 | diffuser hair dryer men, diffuser pen with smoke |
+| essential oil | 346 | essential oil spray bottle |
+| incense | 334 | incense and peppermints, incense rori, incense smell, incense smoke |
+| salt lamp | 348 | himalayan salt lamp bowl |
+| lava lamp | 353 | jellyfish lava lamp aquarium, lava lamp elf on the shelf, lava lamp green and blue, lava lamp heater, lava lamp kids safe, lava lamp northern lights, lava lamp rocket |
+| neon sign | 365 | neon sign adult, neon sign girl |
+| led strip lights | 328 | led strip lights installation kit, led strip lights noise activated, led strip lights that work with alexa |
+| gifts for nurses | 292 | gifts for nurses female socks, gifts for nurses ob |

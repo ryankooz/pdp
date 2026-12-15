@@ -1,0 +1,65 @@
+{
+ "run": 242,
+ "rows": [
+  {
+   "seed": "how to get my dog to",
+   "count": 189,
+   "new": []
+  },
+  {
+   "seed": "how to get my cat to",
+   "count": 179,
+   "new": []
+  },
+  {
+   "seed": "how to keep my cat",
+   "count": 178,
+   "new": []
+  },
+  {
+   "seed": "how to keep cats off",
+   "count": 200,
+   "new": []
+  },
+  {
+   "seed": "how to keep dogs off",
+   "count": 186,
+   "new": []
+  },
+  {
+   "seed": "how to stop cat from",
+   "count": 199,
+   "new": []
+  },
+  {
+   "seed": "dog keeps",
+   "count": 205,
+   "new": []
+  },
+  {
+   "seed": "cat keeps",
+   "count": 212,
+   "new": []
+  },
+  {
+   "seed": "best way to clean",
+   "count": 207,
+   "new": []
+  },
+  {
+   "seed": "how to get rid of smell",
+   "count": 207,
+   "new": []
+  },
+  {
+   "seed": "how to get rid of mice",
+   "count": 194,
+   "new": []
+  },
+  {
+   "seed": "how to get rid of ants",
+   "count": 191,
+   "new": []
+  }
+ ]
+}

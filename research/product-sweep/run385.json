@@ -1,0 +1,76 @@
+{
+ "run": 385,
+ "rows": [
+  {
+   "seed": "memory loss clock",
+   "count": 24,
+   "new": []
+  },
+  {
+   "seed": "talking clock for elderly",
+   "count": 20,
+   "new": []
+  },
+  {
+   "seed": "lift chair accessories",
+   "count": 48,
+   "new": []
+  },
+  {
+   "seed": "toilet seat riser",
+   "count": 293,
+   "new": [
+    "toilet seat riser accessories",
+    "toilet seat riser and bidet",
+    "toilet seat riser cushion for seniors",
+    "toilet seat riser for elderly",
+    "toilet seat riser replacement parts"
+   ]
+  },
+  {
+   "seed": "reacher grabber",
+   "count": 209,
+   "new": []
+  },
+  {
+   "seed": "jar opener for weak hands",
+   "count": 41,
+   "new": [
+    "jar opener for weak hands stainless steel"
+   ]
+  },
+  {
+   "seed": "potty training must haves",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "toddler bedtime routine",
+   "count": 112,
+   "new": [
+    "example of toddler bedtime routine",
+    "toddler bedtime routine example"
+   ]
+  },
+  {
+   "seed": "baby first birthday gifts",
+   "count": 164,
+   "new": []
+  },
+  {
+   "seed": "kindergarten must haves",
+   "count": 48,
+   "new": []
+  },
+  {
+   "seed": "teething must haves",
+   "count": 13,
+   "new": []
+  },
+  {
+   "seed": "toddler travel must haves",
+   "count": 27,
+   "new": []
+  }
+ ]
+}

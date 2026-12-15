@@ -6509,3 +6509,37 @@
 | video calling device for seniors | 16 | first pass |
 | simple phone for elderly | 100 | first pass |
 | gps tracker for elderly | 96 | first pass |
+
+## Sweep 384 (2026-12-15 20:36 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| heated desk pad | 207 | first pass |
+| under desk foot warmer | 113 | first pass |
+| heated throw blanket | 346 | first pass |
+| wearable blanket | 331 | first pass |
+| heated vest for women | 279 | first pass |
+| usb hand warmer | 258 | first pass |
+| rechargeable hand warmer | 362 | first pass |
+| cold office gifts | 6 | first pass |
+| heated gloves for women | 334 | first pass |
+| easy tv remote for seniors | 16 | first pass |
+| large button phone | 157 | first pass |
+| smart home for elderly | 33 | first pass |
+
+## Sweep 385 (2026-12-15 20:40 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| memory loss clock | 24 | first pass |
+| talking clock for elderly | 20 | first pass |
+| lift chair accessories | 48 | first pass |
+| toilet seat riser | 293 | toilet seat riser accessories, toilet seat riser and bidet, toilet seat riser cushion for seniors, toilet seat riser for elderly, toilet seat riser replacement parts |
+| reacher grabber | 209 | — |
+| jar opener for weak hands | 41 | jar opener for weak hands stainless steel |
+| potty training must haves | 19 | first pass |
+| toddler bedtime routine | 112 | example of toddler bedtime routine, toddler bedtime routine example |
+| baby first birthday gifts | 164 | first pass |
+| kindergarten must haves | 48 | first pass |
+| teething must haves | 13 | first pass |
+| toddler travel must haves | 27 | first pass |

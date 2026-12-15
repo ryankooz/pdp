@@ -3585,3 +3585,37 @@
 | face roller | 330 | face roller pouch, north face roller duffel bag |
 | gua sha | 352 | gua sha neck cream korean, gua sha oil for face anti aging, gua sha with red light therapy |
 | ice roller | 323 | ice roller icy me |
+
+## Sweep 212 (2026-12-15 10:45 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| new years resolution | 255 | first pass |
+| new year new me | 208 | first pass |
+| january reset | 53 | first pass |
+| vision board kit | 186 | first pass |
+| goal planner | 239 | first pass |
+| reading challenge | 234 | first pass |
+| book journal | 317 | first pass |
+| book lover gifts | 242 | first pass |
+| book light | 361 | first pass |
+| book sleeve | 354 | first pass |
+| bookshelf decor | 310 | first pass |
+| library at home | 163 | first pass |
+
+## Sweep 213 (2026-12-15 10:48 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| reading pillow | 327 | first pass |
+| reading socks | 175 | first pass |
+| book of the month | 228 | first pass |
+| reading tracker | 277 | first pass |
+| led face mask | 333 | led face mask hard shell travel case |
+| blackhead remover | 324 | blackhead remover l |
+| toddler activities | 317 | toddler activities flight, toddler activities for long car rides, toddler activities to help visualize math principles |
+| busy board | 333 | — |
+| montessori toys | 360 | 2 yr old montessori toys boy, montessori toys cooking set, montessori toys girl toddler, montessori toys horse, montessori toys in spanish for 2 year old, montessori toys nine months and over, montessori toys wooden color sorting stacking rings |
+| sensory toys | 348 | sensory toys lights music toddler, sensory toys rain |
+| kids tablet alternative | 15 | first pass |
+| kids camera | 331 | kids camera bag for boys, kids camera hot wheels, kids camera kids, kids camera with sd card |

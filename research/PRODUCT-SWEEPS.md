@@ -6067,3 +6067,37 @@
 | easter gifts for toddlers | 155 | first pass |
 | st patricks day decor | 190 | first pass |
 | st patricks day shirts | 234 | st patricks day shirt boys size 6, st patricks day shirt men polo, st patricks day shirt plus size womens |
+
+## Sweep 358 (2026-12-15 19:07 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| game day party ideas | 29 | first pass |
+| football party decor | 129 | first pass |
+| game day snack stadium | 10 | first pass |
+| football mom gifts | 26 | first pass |
+| football gifts for boys | 162 | first pass |
+| fantasy football trophy | 222 | first pass |
+| fantasy football gifts | 62 | first pass |
+| football watch party | 173 | first pass |
+| game day outfit | 242 | first pass |
+| tailgate gifts for men | 5 | first pass |
+| sports fan gifts | 57 | first pass |
+| mothers day gifts from kids | 123 | first pass |
+
+## Sweep 359 (2026-12-15 19:11 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mothers day gifts for grandma | 122 | first pass |
+| mothers day gifts for wife | 197 | first pass |
+| mothers day gifts for new moms | 139 | first pass |
+| mothers day gifts personalized | 63 | first pass |
+| graduation gifts for her | 276 | graduation gifts for her coffee, graduation gifts for her food, graduation gifts for her framed photo, graduation gifts for her silver, graduation gifts for her skincare, graduation gifts for her teaching |
+| graduation gifts for him | 185 | first pass |
+| nurse graduation gifts | 86 | first pass |
+| spring cleaning products | 130 | first pass |
+| spring garden must haves | 1 | first pass |
+| porch decor spring | 56 | first pass |
+| garden gifts for women | 190 | garden gifts for women knee, gardening gifts for women at tous, gardening gifts for women bonsai, gardening gifts for women fun |
+| outdoor gifts for dad | 33 | first pass |

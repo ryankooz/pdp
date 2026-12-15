@@ -6985,3 +6985,37 @@
 | valentines classroom gifts | 46 | first pass |
 | presidents day sale | 196 | first pass |
 | tax refund purchases | 118 | first pass |
+
+## Sweep 412 (2026-12-15 22:12 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for homebodies | 62 | first pass |
+| gifts for people who are hard to shop for | 53 | first pass |
+| gifts for night owls | 4 | first pass |
+| gifts for people who love naps | 10 | first pass |
+| gifts for chronically online | 10 | first pass |
+| gifts for people who love to cook | 122 | first pass |
+| gifts for people who love to travel | 79 | first pass |
+| gifts for people who love to read | 57 | first pass |
+| gifts for clumsy people | 13 | first pass |
+| gifts for people who are always late | 8 | first pass |
+| spring break ideas | 194 | first pass |
+| march madness party | 84 | first pass |
+
+## Sweep 413 (2026-12-15 22:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mardi gras decor | 208 | first pass |
+| lunar new year decor | 213 | lunar new year decor lighting, lunar new year decorations vietnamese |
+| leap year | 236 | leap year learning |
+| winter wedding | 336 | winter wedding a line, winter wedding dress long sleeve, winter wedding flats, winter wedding guest outfit for women, winter wedding jewel tone, winter wedding mini dress, winter wedding pants outfit, winter wedding shaw, winter wedding topper, winter wedding wrap sweater |
+| ski gifts | 185 | ski gifts for teen girls, ski gifts picture frame |
+| herb scissors | 187 | herb scissors cuisinart, herb scissors for green onions, herb scissors kitchen tools, herb scissors multi, herb scissors with cover |
+| pizza oven accessories | 199 | pizza oven accessories 14 inch, pizza oven accessories for |
+| ice cream maker | 330 | ice cream maker add ins, ice cream maker bath, ice cream maker cold stone, ice cream maker easy to clean, ice cream maker erasers with ice cream sandwich and cookie, ice cream maker for 2, ice cream maker kids rolled, ice cream maker kit roller, ice cream maker l, ice cream maker like cold stone, ice cream maker ninja 13-in-1, ice cream maker rival |
+| mandoline slicer | 337 | mandoline slicer all metal, mandoline slicer blue, mandoline slicer french, mandoline slicer item no mdl-15 slicer blades, mandoline slicer japanese stainless steel, mandoline slicer kitchenaid mixer, mandoline slicer multiple blades, mandoline slicer pusher, mandoline slicer replaceable blade, mandoline slicer replacement, mandoline slicer ridges, mandoline slicer simple |
+| tortilla press | 312 | tortilla press by masienda, tortilla press cookbook, tortilla press for tamales, tortilla press king size, tortilla press non slip pad, tortilla press recipe book |
+| bread slicer | 326 | bread slicer blade sharpener, bread slicer cuisinart, bread slicer for kitchen, bread slicer guillotine, bread slicer handle, bread slicer machine for home, bread slicer n, bread slicer navy blue, bread slicer necklace for women, bread slicer ninja, bread slicer non adjustable, bread slicer non toxic |
+| butter spreader | 299 | butter spreader ceramic, butter spreader knife gold, butter spreader knife oxo, butter spreader with cover corn |

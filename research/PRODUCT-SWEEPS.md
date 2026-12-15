@@ -2344,3 +2344,37 @@
 | blackout curtains travel | 54 | first pass |
 | travel pillow | 337 | travel pillow for plane |
 | packing cubes | 345 | packing cubes kmart |
+
+## Sweep 139 (2026-12-15 06:38 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| bearded dragon accessories | 198 | first pass |
+| chicken coop accessories | 115 | first pass |
+| backyard chickens gifts | 2 | first pass |
+| horse lover gifts | 105 | first pass |
+| equestrian gifts | 149 | first pass |
+| rabbit accessories | 217 | first pass |
+| guinea pig accessories | 211 | first pass |
+| hamster cage ideas | 58 | first pass |
+| fish tank decor | 335 | first pass |
+| bird cage accessories | 151 | first pass |
+| parrot toys | 263 | first pass |
+| duck lover gifts | 13 | first pass |
+
+## Sweep 140 (2026-12-15 06:41 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| goat lover gifts | 15 | first pass |
+| reptile gifts | 54 | first pass |
+| gecko accessories | 98 | first pass |
+| aquarium gifts | 106 | first pass |
+| beekeeping gifts | 21 | first pass |
+| dog dad gifts | 95 | first pass |
+| cat dad gifts | 62 | first pass |
+| pet loss gifts | 229 | first pass |
+| luggage scale | 320 | first pass |
+| passport holder | 334 | first pass |
+| tsa approved | 339 | first pass |
+| toiletry bag | 354 | first pass |

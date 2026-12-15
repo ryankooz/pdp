@@ -1,0 +1,65 @@
+{
+ "run": 140,
+ "rows": [
+  {
+   "seed": "goat lover gifts",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "reptile gifts",
+   "count": 54,
+   "new": []
+  },
+  {
+   "seed": "gecko accessories",
+   "count": 98,
+   "new": []
+  },
+  {
+   "seed": "aquarium gifts",
+   "count": 106,
+   "new": []
+  },
+  {
+   "seed": "beekeeping gifts",
+   "count": 21,
+   "new": []
+  },
+  {
+   "seed": "dog dad gifts",
+   "count": 95,
+   "new": []
+  },
+  {
+   "seed": "cat dad gifts",
+   "count": 62,
+   "new": []
+  },
+  {
+   "seed": "pet loss gifts",
+   "count": 229,
+   "new": []
+  },
+  {
+   "seed": "luggage scale",
+   "count": 320,
+   "new": []
+  },
+  {
+   "seed": "passport holder",
+   "count": 334,
+   "new": []
+  },
+  {
+   "seed": "tsa approved",
+   "count": 339,
+   "new": []
+  },
+  {
+   "seed": "toiletry bag",
+   "count": 354,
+   "new": []
+  }
+ ]
+}

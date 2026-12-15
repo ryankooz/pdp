@@ -1,0 +1,76 @@
+{
+ "run": 329,
+ "rows": [
+  {
+   "seed": "dorm essentials",
+   "count": 246,
+   "new": [
+    "dorm essentials robe",
+    "dorm essentials rolling laundry"
+   ]
+  },
+  {
+   "seed": "baby registry must haves",
+   "count": 96,
+   "new": [
+    "baby registry must haves 2 under 2",
+    "baby registry must haves feeding essentials"
+   ]
+  },
+  {
+   "seed": "new homeowner essentials",
+   "count": 28,
+   "new": []
+  },
+  {
+   "seed": "golf bag essentials",
+   "count": 37,
+   "new": []
+  },
+  {
+   "seed": "gym bag essentials",
+   "count": 101,
+   "new": []
+  },
+  {
+   "seed": "truck driver essentials",
+   "count": 61,
+   "new": [
+    "truck driver essentials travel tumbler"
+   ]
+  },
+  {
+   "seed": "hunting essentials",
+   "count": 218,
+   "new": [
+    "hunting essentials cheap",
+    "hunting essentials deer season gear"
+   ]
+  },
+  {
+   "seed": "fishing must haves",
+   "count": 101,
+   "new": []
+  },
+  {
+   "seed": "ski trip essentials",
+   "count": 57,
+   "new": []
+  },
+  {
+   "seed": "concert essentials",
+   "count": 85,
+   "new": []
+  },
+  {
+   "seed": "festival essentials",
+   "count": 158,
+   "new": []
+  },
+  {
+   "seed": "date night essentials",
+   "count": 26,
+   "new": []
+  }
+ ]
+}

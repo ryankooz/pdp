@@ -5557,3 +5557,37 @@
 | van life essentials | 35 | first pass |
 | hospital bag essentials | 270 | hospital bag essentials for mom to be |
 | new apartment essentials | 154 | new apartment essentials furniture |
+
+## Sweep 328 (2026-12-15 17:23 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| easter basket for toddlers | 156 | first pass |
+| easter basket for teens | 165 | first pass |
+| personalized easter basket | 148 | first pass |
+| easter basket stuffers for boys | 144 | first pass |
+| non candy easter basket | 35 | first pass |
+| easter egg hunt ideas | 196 | first pass |
+| fillable easter eggs | 200 | first pass |
+| easter bunny footprints | 104 | first pass |
+| baby's first easter | 142 | first pass |
+| easter gifts for grandkids | 21 | first pass |
+| easter basket for husband | 104 | first pass |
+| easter activities for kids | 194 | first pass |
+
+## Sweep 329 (2026-12-15 17:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dorm essentials | 246 | dorm essentials robe, dorm essentials rolling laundry |
+| baby registry must haves | 96 | baby registry must haves 2 under 2, baby registry must haves feeding essentials |
+| new homeowner essentials | 28 | first pass |
+| golf bag essentials | 37 | first pass |
+| gym bag essentials | 101 | first pass |
+| truck driver essentials | 61 | truck driver essentials travel tumbler |
+| hunting essentials | 218 | hunting essentials cheap, hunting essentials deer season gear |
+| fishing must haves | 101 | — |
+| ski trip essentials | 57 | first pass |
+| concert essentials | 85 | first pass |
+| festival essentials | 158 | — |
+| date night essentials | 26 | first pass |

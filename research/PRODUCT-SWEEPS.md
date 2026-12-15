@@ -4775,3 +4775,37 @@
 | gifts for warehouse workers | 13 | first pass |
 | gifts for delivery drivers | 35 | gifts for delivery drivers men bulk |
 | gifts for uber drivers | 15 | first pass |
+
+## Sweep 282 (2026-12-15 14:41 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| fathers day gifts from kids | 127 | first pass |
+| fathers day gifts for grandpa | 82 | first pass |
+| fathers day gifts for husband | 111 | first pass |
+| first fathers day gift | 147 | first pass |
+| fathers day gift basket | 75 | first pass |
+| fathers day personalized | 166 | first pass |
+| fathers day grill gifts | 21 | first pass |
+| fathers day golf gifts | 51 | first pass |
+| fathers day fishing gifts | 27 | first pass |
+| fathers day crafts for kids | 140 | first pass |
+| fathers day for dog dad | 39 | first pass |
+| fathers day for stepdad | 90 | first pass |
+
+## Sweep 283 (2026-12-15 14:44 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| fathers day memorial | 50 | first pass |
+| dad birthday gift | 325 | first pass |
+| gifts for dad from daughter | 215 | first pass |
+| gifts for dad from son | 129 | first pass |
+| gifts for father in law | 241 | first pass |
+| grandpa gifts from grandkids | 36 | first pass |
+| papa gifts | 233 | first pass |
+| gifts for gamers girl | 30 | first pass |
+| gifts for streamers | 50 | first pass |
+| gifts for youtubers | 70 | first pass |
+| gifts for programmers | 26 | first pass |
+| gifts for engineers | 199 | gifts for engineers computer, gifts for engineers playing cards, gifts for engineers puzzles |

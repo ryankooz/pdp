@@ -6441,3 +6441,37 @@
 | how to protect | 230 | how to protect a torn calf muscle, how to protect accounts from ai, how to protect against ai cyber attacks, how to protect blueberry bushes in winter, how to protect my bank account from ai, how to protect potted plants in winter, how to protect your home, how to protect your life savings from nursing homes |
 | how to make last longer | 88 | how to make for hard boiled eggs, how to make herbs last longer, how to make herbs last longer in fridge, how to make your hair stay fresh for longer |
 | how to keep from | 192 | first pass |
+
+## Sweep 380 (2026-12-15 20:23 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| retirement gifts for men | 291 | first pass |
+| retirement gifts for women | 276 | first pass |
+| retirement gifts for teachers | 72 | first pass |
+| retirement gifts for nurses | 29 | first pass |
+| retirement party decorations | 315 | first pass |
+| retirement countdown | 184 | first pass |
+| funny retirement gifts | 112 | first pass |
+| retirement keepsake | 98 | first pass |
+| retirement shadow box | 75 | first pass |
+| retirement plaque | 181 | first pass |
+| retired dad gifts | 22 | first pass |
+| officially retired | 164 | first pass |
+
+## Sweep 381 (2026-12-15 20:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| boss day gifts | 152 | first pass |
+| gifts for boss female | 153 | first pass |
+| gifts for boss male | 180 | first pass |
+| how to stop from | 188 | first pass |
+| how to get rid of | 302 | how to get rid of abandoned vehicles in augusta georgia, how to get rid of boils fast, how to get rid of chipmunks, how to get rid of double chin fast, how to get rid of ear mites in dogs, how to get rid of facial hair on women, how to get rid of fleas on dogs, how to get rid of frizzy hair, how to get rid of gnats and fruit flies, how to get rid of gray hair, how to get rid of kitchen gnats, how to get rid of mice in your house |
+| how to deal with | 309 | how to deal with a break up, how to deal with anger book, how to deal with being sexy, how to deal with dye packs gta 6, how to deal with marked bills gta 6, how to deal with teenagers, how to deal with wall glue |
+| how to survive | 344 | how to survive a romance fantasy, how to survive being a care giver, how to survive being hunted gta 6, how to survive bigfoot, how to survive handbook, how to survive hunger games, how to survive in minecraft, how to survive in the woods novel, how to survive national geographic, how to survive off the grid from backyard homestead to bunkers, how to survive on your own, how to survive the purge |
+| how to make it easier to | 184 | how to make it easier to drive gta 6 |
+| how to make my | 255 | how to make my beard soft |
+| how to keep my | 213 | how to keep my order private from family members |
+| how to stop my | 206 | how to stop my sister from becoming the villainess |
+| how to help my dog | 185 | first pass |

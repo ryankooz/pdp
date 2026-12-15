@@ -576,3 +576,20 @@
 | packing cubes | 345 | first pass |
 | luggage scale | 320 | first pass |
 | passport holder | 334 | first pass |
+
+## Sweep 35 (2026-12-15 00:56 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| tsa approved | 339 | first pass |
+| toiletry bag | 354 | first pass |
+| hanging toiletry bag | 319 | first pass |
+| compression bag | 267 | first pass |
+| portable charger | 339 | first pass |
+| phone tripod | 320 | first pass |
+| selfie stick | 345 | first pass |
+| ring light | 341 | first pass |
+| mini projector | 338 | first pass |
+| bluetooth speaker shower | 177 | first pass |
+| waterproof phone case | 288 | first pass |
+| apple watch band | 336 | first pass |

@@ -1,0 +1,65 @@
+{
+ "run": 35,
+ "rows": [
+  {
+   "seed": "tsa approved",
+   "count": 339,
+   "new": []
+  },
+  {
+   "seed": "toiletry bag",
+   "count": 354,
+   "new": []
+  },
+  {
+   "seed": "hanging toiletry bag",
+   "count": 319,
+   "new": []
+  },
+  {
+   "seed": "compression bag",
+   "count": 267,
+   "new": []
+  },
+  {
+   "seed": "portable charger",
+   "count": 339,
+   "new": []
+  },
+  {
+   "seed": "phone tripod",
+   "count": 320,
+   "new": []
+  },
+  {
+   "seed": "selfie stick",
+   "count": 345,
+   "new": []
+  },
+  {
+   "seed": "ring light",
+   "count": 341,
+   "new": []
+  },
+  {
+   "seed": "mini projector",
+   "count": 338,
+   "new": []
+  },
+  {
+   "seed": "bluetooth speaker shower",
+   "count": 177,
+   "new": []
+  },
+  {
+   "seed": "waterproof phone case",
+   "count": 288,
+   "new": []
+  },
+  {
+   "seed": "apple watch band",
+   "count": 336,
+   "new": []
+  }
+ ]
+}

@@ -6815,3 +6815,37 @@
 | led strip ideas | 114 | first pass |
 | custom neon sign | 328 | custom neon sign circle, custom neon sign lashes, custom neon sign star, custom neon sign studio, custom neon sign with picture, custom neon sign woodshop, custom wedding neon sign etsy, ibaynawi custom neon signs |
 | aesthetic room decor | 290 | aesthetic room decor cutecore, aesthetic room decor silver, aesthetic room decor small things, aesthetic room decor softball, aesthetic room decor teens, aesthetic room decor trendy, aesthetic room decor wall art and prints |
+
+## Sweep 402 (2026-12-15 21:38 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| nurses week gifts for staff | 13 | first pass |
+| staff appreciation gifts | 256 | first pass |
+| admin professionals day gifts | 62 | first pass |
+| customer service week gifts | 63 | first pass |
+| employee recognition awards | 109 | first pass |
+| team building gifts | 41 | first pass |
+| employee gifts bulk | 92 | first pass |
+| thank you gifts for staff | 123 | first pass |
+| healthcare workers week gifts | 2 | first pass |
+| cloud lamp | 228 | cloud lamp chandelier, thunder cloud lamp |
+| mushroom lamp | 320 | mushroom lamp for table, mushroom lamp mario, mushroom lamp replacement bulb, mushroom lamp table lamp for bedroom |
+| electric fireplace | 329 | electric fireplace arched, electric fireplace bellows, electric fireplace guard, electric fireplace motor, electric fireplace no assembly required, febo flame electric fireplace parts |
+
+## Sweep 403 (2026-12-15 21:41 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| fake candles | 193 | ghost fake candles |
+| flameless candles with remote | 313 | 3 flameless candles with remote, flameless candles with remote and suction cups, flameless candles with remote and timer for lanterns, flameless candles with remote big, flameless candles with remote rechargeable glass, flameless candles with remote ribbed, flameless candles with remote that change colors, flameless candles with remote tree, flameless candles with remote two, flameless candles with remote waterproof |
+| fiber optic lamp | 254 | — |
+| ocean wave projector | 184 | ocean wave projector light with sound, ocean wave projector realistic, ocean wave projector with speaker |
+| smart bulbs | 324 | smart bulbs dimmer, smart bulbs gosund, smart bulbs sengled, smart bulbs that work with iphone, smart bulbs tp link |
+| motion sensor lights | 309 | motion sensor lights closet battery, motion sensor lights large, motion sensor lights outdoor hard wired, motion sensor lights rechargeable magnetic, motion sensor lights that stay on, motion sensor lights with switch |
+| under cabinet lighting | 328 | under cabinet lighting apartment friendly, under cabinet lighting bathroom floor motion sensor, under cabinet lighting google, under cabinet lighting google compatible, under cabinet lighting green, under cabinet lighting gritin, under cabinet lighting individual, under cabinet lighting motion sensored, under cabinet lighting rechargeable battery, under cabinet lighting that works with alexa, under cabinet lighting with timer |
+| closet light | 334 | closet light directional, closet light for shelf, closet light lamp, closet light long lasting battery, closet light no electric, closet light plugin, closet light remote, closet light up, motion sensor closet light wired |
+| stair lights | 299 | stair lights for inside, stair lights motion sensor rechargeable, stair lights switched |
+| outdoor string lights | 341 | led outdoor string lights christmas, led outdoor string lights color changing, outdoor string lights christmas fairy solar, outdoor string lights color, outdoor string lights colored, outdoor string lights cool white, outdoor string lights diamond, outdoor string lights for deck railing, outdoor string lights g50, outdoor string lights hanger hooks, outdoor string lights in the shape of a christmas tree, outdoor string lights larger bulbs |
+| 30th birthday gifts for her | 170 | — |
+| 30th birthday gifts for him | 173 | first pass |

@@ -5217,3 +5217,37 @@
 | how to stop shoes from slipping | 110 | first pass |
 | how to stop blisters | 186 | first pass |
 | how to keep glasses from fogging | 78 | first pass |
+
+## Sweep 308 (2026-12-15 16:13 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| custom photo puzzle | 163 | first pass |
+| song lyrics print | 100 | first pass |
+| 3d crystal photo | 235 | first pass |
+| photo lamp custom | 18 | first pass |
+| custom socks with face | 61 | first pass |
+| custom illustrated portrait | 9 | first pass |
+| photo collage gift | 87 | first pass |
+| custom lego figure | 213 | first pass |
+| custom plush from photo | 28 | first pass |
+| memory book scrapbook | 49 | first pass |
+| how to stop glasses sliding | 92 | first pass |
+| how to stop jeans from | 143 | first pass |
+
+## Sweep 309 (2026-12-15 16:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to keep shirt tucked | 98 | first pass |
+| how to stop bra straps | 67 | first pass |
+| how to stop sheets from | 145 | how to stop sheets from rolling in dryer |
+| how to keep blanket on bed | 56 | first pass |
+| how to keep pillows cold | 21 | first pass |
+| how to stop light coming through | 37 | first pass |
+| how to block light from window | 45 | first pass |
+| how to soundproof | 200 | first pass |
+| how to keep kids busy | 121 | first pass |
+| how to stop toddler | 198 | first pass |
+| how to get baby to sleep | 154 | first pass |
+| how to stop baby crying in car | 46 | first pass |

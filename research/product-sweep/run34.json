@@ -1,0 +1,65 @@
+{
+ "run": 34,
+ "rows": [
+  {
+   "seed": "hot water bottle",
+   "count": 343,
+   "new": []
+  },
+  {
+   "seed": "slippers",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "weighted blanket",
+   "count": 340,
+   "new": []
+  },
+  {
+   "seed": "sunrise alarm clock",
+   "count": 339,
+   "new": []
+  },
+  {
+   "seed": "light therapy lamp",
+   "count": 308,
+   "new": []
+  },
+  {
+   "seed": "white noise machine",
+   "count": 335,
+   "new": []
+  },
+  {
+   "seed": "sleep mask",
+   "count": 343,
+   "new": []
+  },
+  {
+   "seed": "blackout curtains travel",
+   "count": 54,
+   "new": []
+  },
+  {
+   "seed": "travel pillow",
+   "count": 337,
+   "new": []
+  },
+  {
+   "seed": "packing cubes",
+   "count": 345,
+   "new": []
+  },
+  {
+   "seed": "luggage scale",
+   "count": 320,
+   "new": []
+  },
+  {
+   "seed": "passport holder",
+   "count": 334,
+   "new": []
+  }
+ ]
+}

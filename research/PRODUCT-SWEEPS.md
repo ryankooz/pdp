@@ -559,3 +559,20 @@
 | space heater | 348 | first pass |
 | foot warmer | 350 | first pass |
 | bed warmer | 297 | first pass |
+
+## Sweep 34 (2026-12-15 00:53 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| hot water bottle | 343 | first pass |
+| slippers | 347 | first pass |
+| weighted blanket | 340 | first pass |
+| sunrise alarm clock | 339 | first pass |
+| light therapy lamp | 308 | first pass |
+| white noise machine | 335 | first pass |
+| sleep mask | 343 | first pass |
+| blackout curtains travel | 54 | first pass |
+| travel pillow | 337 | first pass |
+| packing cubes | 345 | first pass |
+| luggage scale | 320 | first pass |
+| passport holder | 334 | first pass |

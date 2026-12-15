@@ -3653,3 +3653,37 @@
 | kids night light | 282 | kids night light frozen, kids night light ocean projector, kids night light on bed, kids night light projector unicorn |
 | toddler bed rail | 293 | toddler bed rail block |
 | baby monitor | 346 | baby monitor hello baby camera only, nanit smart baby monitor system with floor stand, vtech baby monitor holder |
+
+## Sweep 216 (2026-12-15 10:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| grandparents gifts from grandkids | 28 | first pass |
+| long distance grandparents | 34 | first pass |
+| grandma and me | 249 | first pass |
+| grandpa and me | 187 | first pass |
+| gifts for grandma who has everything | 28 | first pass |
+| nana gifts | 278 | first pass |
+| first time grandparents | 166 | first pass |
+| grandparent announcement | 118 | first pass |
+| pregnancy announcement to parents | 107 | first pass |
+| memory book for grandma | 15 | first pass |
+| grandma tell me your story | 66 | first pass |
+| dad tell me your story | 102 | first pass |
+
+## Sweep 217 (2026-12-15 11:01 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| recordable storybook | 61 | first pass |
+| voice recording gift | 79 | first pass |
+| legacy journal | 145 | first pass |
+| family recipe book | 180 | first pass |
+| heirloom gift | 142 | first pass |
+| keepsake box for | 298 | first pass |
+| baby carrier | 313 | baby carrier around the house |
+| stroller accessories | 245 | stroller accessories for baby girl |
+| stroller fan | 283 | pink stroller fan, stroller fan deals |
+| car seat organizer | 306 | car seat organizer clear |
+| diaper bag | 333 | dad diaper bag essentials, diaper bag organizer pouch labeled |
+| bottle warmer | 345 | — |

@@ -1,0 +1,77 @@
+{
+ "run": 217,
+ "rows": [
+  {
+   "seed": "recordable storybook",
+   "count": 61,
+   "new": []
+  },
+  {
+   "seed": "voice recording gift",
+   "count": 79,
+   "new": []
+  },
+  {
+   "seed": "legacy journal",
+   "count": 145,
+   "new": []
+  },
+  {
+   "seed": "family recipe book",
+   "count": 180,
+   "new": []
+  },
+  {
+   "seed": "heirloom gift",
+   "count": 142,
+   "new": []
+  },
+  {
+   "seed": "keepsake box for",
+   "count": 298,
+   "new": []
+  },
+  {
+   "seed": "baby carrier",
+   "count": 313,
+   "new": [
+    "baby carrier around the house"
+   ]
+  },
+  {
+   "seed": "stroller accessories",
+   "count": 245,
+   "new": [
+    "stroller accessories for baby girl"
+   ]
+  },
+  {
+   "seed": "stroller fan",
+   "count": 283,
+   "new": [
+    "pink stroller fan",
+    "stroller fan deals"
+   ]
+  },
+  {
+   "seed": "car seat organizer",
+   "count": 306,
+   "new": [
+    "car seat organizer clear"
+   ]
+  },
+  {
+   "seed": "diaper bag",
+   "count": 333,
+   "new": [
+    "dad diaper bag essentials",
+    "diaper bag organizer pouch labeled"
+   ]
+  },
+  {
+   "seed": "bottle warmer",
+   "count": 345,
+   "new": []
+  }
+ ]
+}

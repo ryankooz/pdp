@@ -6781,3 +6781,37 @@
 | baby memory book | 303 | baby memory book and photo album, baby memory book for mom, baby memory book noahs ark, baby memory book with prompts first year |
 | baby handprint kit | 137 | first pass |
 | big sister gifts | 174 | big sister gifts for women |
+
+## Sweep 400 (2026-12-15 21:31 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| 100th day of school shirt | 180 | first pass |
+| 100th day of school project | 177 | first pass |
+| 100 days of school gifts for students | 7 | first pass |
+| read across america | 202 | first pass |
+| reading month ideas | 65 | first pass |
+| field day shirts | 119 | first pass |
+| field day games | 140 | first pass |
+| end of school year gifts for students | 78 | first pass |
+| mardi gras party supplies | 40 | first pass |
+| teacher appreciation week gifts | 152 | first pass |
+| class party favors | 93 | first pass |
+| big brother gifts | 159 | big brother gifts for 11 year old boy |
+
+## Sweep 401 (2026-12-15 21:34 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sibling gifts new baby | 23 | first pass |
+| first christmas baby | 277 | first christmas baby girl outfit newborn, first christmas baby ornament 2027, first christmas baby photo ornament 2026, first christmas day baby, first christmas my baby |
+| baby's first birthday | 253 | baby's first birthday band, baby's first birthday band toy |
+| pregnancy must haves | 98 | pregnancy must haves for hospital, pregnancy must haves organic |
+| third trimester must haves | 9 | first pass |
+| nesting must haves | 13 | first pass |
+| going home outfit baby | 183 | going home outfit baby boy green, going home outfit baby girl custom |
+| sunset lamp | 331 | sunset lamp astronaut, sunset lamp galaxy, sunset lamp gold, sunset lamp gold base, sunset lamp google, sunset lamp google home compatible, sunset lamp mergbw, sunset lamp room2room |
+| galaxy projector | 341 | galaxy projector boys, galaxy projector christmas disc, galaxy projector dragon, galaxy projector gift for everyone, galaxy projector gift for everyone sensory sound, galaxy projector girls, galaxy projector holiday film discs, galaxy projector light usb, galaxy projector multicolor, galaxy projector of horses, galaxy projector onefire, galaxy projector with app |
+| led strip ideas | 114 | first pass |
+| custom neon sign | 328 | custom neon sign circle, custom neon sign lashes, custom neon sign star, custom neon sign studio, custom neon sign with picture, custom neon sign woodshop, custom wedding neon sign etsy, ibaynawi custom neon signs |
+| aesthetic room decor | 290 | aesthetic room decor cutecore, aesthetic room decor silver, aesthetic room decor small things, aesthetic room decor softball, aesthetic room decor teens, aesthetic room decor trendy, aesthetic room decor wall art and prints |

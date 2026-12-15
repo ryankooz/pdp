@@ -1,0 +1,65 @@
+{
+ "run": 210,
+ "rows": [
+  {
+   "seed": "screen free",
+   "count": 310,
+   "new": []
+  },
+  {
+   "seed": "screen free activities for",
+   "count": 101,
+   "new": []
+  },
+  {
+   "seed": "no screen",
+   "count": 283,
+   "new": []
+  },
+  {
+   "seed": "digital detox",
+   "count": 238,
+   "new": []
+  },
+  {
+   "seed": "dumb phone",
+   "count": 279,
+   "new": []
+  },
+  {
+   "seed": "flip phone for",
+   "count": 231,
+   "new": []
+  },
+  {
+   "seed": "analog",
+   "count": 356,
+   "new": []
+  },
+  {
+   "seed": "retro phone",
+   "count": 306,
+   "new": []
+  },
+  {
+   "seed": "landline phone for",
+   "count": 246,
+   "new": []
+  },
+  {
+   "seed": "typewriter",
+   "count": 358,
+   "new": []
+  },
+  {
+   "seed": "record player",
+   "count": 329,
+   "new": []
+  },
+  {
+   "seed": "film camera",
+   "count": 349,
+   "new": []
+  }
+ ]
+}

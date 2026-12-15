@@ -1,0 +1,90 @@
+{
+ "run": 211,
+ "rows": [
+  {
+   "seed": "disposable camera",
+   "count": 342,
+   "new": []
+  },
+  {
+   "seed": "polaroid",
+   "count": 309,
+   "new": []
+  },
+  {
+   "seed": "instant camera",
+   "count": 340,
+   "new": []
+  },
+  {
+   "seed": "cassette player",
+   "count": 322,
+   "new": []
+  },
+  {
+   "seed": "mp3 player",
+   "count": 330,
+   "new": []
+  },
+  {
+   "seed": "alarm clock without phone",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "nail drill",
+   "count": 356,
+   "new": [
+    "melodysusie nail drill electric",
+    "nail drill emery bits",
+    "nail drill it",
+    "nail drill nail bits",
+    "nail drill nail master",
+    "nail drill nail tech",
+    "nail drill nails",
+    "nail drill natural nails",
+    "nail drill newborn",
+    "nail drill next day delivery",
+    "nail drill no bits",
+    "nail drill no cord",
+    "nail drill not polish"
+   ]
+  },
+  {
+   "seed": "eyebrow razor",
+   "count": 334,
+   "new": []
+  },
+  {
+   "seed": "dermaplaning",
+   "count": 308,
+   "new": [
+    "dermaplaning blade disposal"
+   ]
+  },
+  {
+   "seed": "face roller",
+   "count": 330,
+   "new": [
+    "face roller pouch",
+    "north face roller duffel bag"
+   ]
+  },
+  {
+   "seed": "gua sha",
+   "count": 352,
+   "new": [
+    "gua sha neck cream korean",
+    "gua sha oil for face anti aging",
+    "gua sha with red light therapy"
+   ]
+  },
+  {
+   "seed": "ice roller",
+   "count": 323,
+   "new": [
+    "ice roller icy me"
+   ]
+  }
+ ]
+}

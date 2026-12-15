@@ -3551,3 +3551,37 @@
 | nail kit | 345 | first pass |
 | gel nail kit | 321 | first pass |
 | press on nails | 339 | first pass |
+
+## Sweep 210 (2026-12-15 10:38 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| screen free | 310 | first pass |
+| screen free activities for | 101 | first pass |
+| no screen | 283 | first pass |
+| digital detox | 238 | first pass |
+| dumb phone | 279 | first pass |
+| flip phone for | 231 | first pass |
+| analog | 356 | first pass |
+| retro phone | 306 | first pass |
+| landline phone for | 246 | first pass |
+| typewriter | 358 | first pass |
+| record player | 329 | first pass |
+| film camera | 349 | first pass |
+
+## Sweep 211 (2026-12-15 10:41 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| disposable camera | 342 | first pass |
+| polaroid | 309 | first pass |
+| instant camera | 340 | first pass |
+| cassette player | 322 | first pass |
+| mp3 player | 330 | first pass |
+| alarm clock without phone | 9 | first pass |
+| nail drill | 356 | melodysusie nail drill electric, nail drill emery bits, nail drill it, nail drill nail bits, nail drill nail master, nail drill nail tech, nail drill nails, nail drill natural nails, nail drill newborn, nail drill next day delivery, nail drill no bits, nail drill no cord |
+| eyebrow razor | 334 | first pass |
+| dermaplaning | 308 | dermaplaning blade disposal |
+| face roller | 330 | face roller pouch, north face roller duffel bag |
+| gua sha | 352 | gua sha neck cream korean, gua sha oil for face anti aging, gua sha with red light therapy |
+| ice roller | 323 | ice roller icy me |

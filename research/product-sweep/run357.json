@@ -1,0 +1,69 @@
+{
+ "run": 357,
+ "rows": [
+  {
+   "seed": "gifts for assisted living",
+   "count": 97,
+   "new": []
+  },
+  {
+   "seed": "gifts for someone with arthritis",
+   "count": 48,
+   "new": []
+  },
+  {
+   "seed": "gifts for someone with dementia",
+   "count": 76,
+   "new": []
+  },
+  {
+   "seed": "gifts for someone recovering from surgery",
+   "count": 124,
+   "new": []
+  },
+  {
+   "seed": "gifts for someone going through chemo",
+   "count": 78,
+   "new": []
+  },
+  {
+   "seed": "gifts for someone who lost a pet",
+   "count": 92,
+   "new": []
+  },
+  {
+   "seed": "gifts for empty nesters",
+   "count": 28,
+   "new": []
+  },
+  {
+   "seed": "gifts for retirees who have everything",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "gifts for new retirees",
+   "count": 20,
+   "new": []
+  },
+  {
+   "seed": "easter gifts for toddlers",
+   "count": 155,
+   "new": []
+  },
+  {
+   "seed": "st patricks day decor",
+   "count": 190,
+   "new": []
+  },
+  {
+   "seed": "st patricks day shirts",
+   "count": 234,
+   "new": [
+    "st patricks day shirt boys size 6",
+    "st patricks day shirt men polo",
+    "st patricks day shirt plus size womens"
+   ]
+  }
+ ]
+}

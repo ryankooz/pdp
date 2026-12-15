@@ -6033,3 +6033,37 @@
 | gifts for elderly dad | 83 | — |
 | gifts for grandparents who have everything | 59 | first pass |
 | gifts for great grandma | 189 | gifts for great grandma christmas picture frame, gifts for great grandma funny, gifts for great grandma that has everything, gifts for great grandpa golf |
+
+## Sweep 356 (2026-12-15 19:00 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| four generations gift | 7 | first pass |
+| great grandma to be | 215 | first pass |
+| promoted to great grandma | 122 | first pass |
+| great grandpa gifts | 100 | first pass |
+| family generations frame | 9 | first pass |
+| assisted living room decor | 14 | first pass |
+| nursing home room decor | 21 | first pass |
+| moving to assisted living gift | 6 | first pass |
+| door sign for assisted living | 8 | first pass |
+| memory board for elderly | 11 | first pass |
+| large print calendar | 201 | first pass |
+| gifts for 100 year old | 80 | first pass |
+
+## Sweep 357 (2026-12-15 19:04 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for assisted living | 97 | first pass |
+| gifts for someone with arthritis | 48 | first pass |
+| gifts for someone with dementia | 76 | first pass |
+| gifts for someone recovering from surgery | 124 | first pass |
+| gifts for someone going through chemo | 78 | first pass |
+| gifts for someone who lost a pet | 92 | first pass |
+| gifts for empty nesters | 28 | first pass |
+| gifts for retirees who have everything | 16 | first pass |
+| gifts for new retirees | 20 | first pass |
+| easter gifts for toddlers | 155 | first pass |
+| st patricks day decor | 190 | first pass |
+| st patricks day shirts | 234 | st patricks day shirt boys size 6, st patricks day shirt men polo, st patricks day shirt plus size womens |

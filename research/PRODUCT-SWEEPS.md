@@ -6594,3 +6594,20 @@
 | magnetic drawing board | 306 | first pass |
 | lacing cards for toddlers | 23 | first pass |
 | man cave ideas | 191 | first pass |
+
+## Sweep 389 (2026-12-15 20:53 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| garage gym must haves | 7 | first pass |
+| golf simulator | 355 | golf simulator and net, golf simulator bumpers, golf simulator mat for tv, golf simulator newburgh ny, golf simulator with net, indoor golf simulator projector |
+| fire pit accessories | 179 | fire pit accessories grill, fire pit accessories outside |
+| griddle accessories | 272 | griddle accessories bottles, griddle accessories cheese melting dome, griddle accessories kit with case, griddle accessories of blackstone grease gate blocker, griddle accessories organizer |
+| outdoor kitchen ideas | 192 | first pass |
+| tailgate gadgets | 26 | first pass |
+| fishing gadgets | 228 | fishing gadgets for women, fishing gadgets salt water, fishing gadgets that work, fishing tackle go outdoors |
+| hunting gadgets | 223 | hunting gadgets boys |
+| woodworking gadgets | 209 | woodworking tools crossword clue 5 letters |
+| mechanic gadgets | 83 | mechanic gadgets unique |
+| handyman gadgets | 15 | first pass |
+| lawn care gadgets | 99 | first pass |

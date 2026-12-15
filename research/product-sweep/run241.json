@@ -1,0 +1,90 @@
+{
+ "run": 241,
+ "rows": [
+  {
+   "seed": "dog hair everywhere",
+   "count": 86,
+   "new": []
+  },
+  {
+   "seed": "dog muddy paws",
+   "count": 152,
+   "new": []
+  },
+  {
+   "seed": "dog scratching door",
+   "count": 136,
+   "new": []
+  },
+  {
+   "seed": "puppy biting",
+   "count": 213,
+   "new": []
+  },
+  {
+   "seed": "scooter accessories",
+   "count": 244,
+   "new": []
+  },
+  {
+   "seed": "skateboard",
+   "count": 339,
+   "new": [
+    "skateboard t newburgh ny",
+    "wall skateboard decor"
+   ]
+  },
+  {
+   "seed": "roller skates",
+   "count": 345,
+   "new": [
+    "roller skates double wheel",
+    "roller skates repair kit"
+   ]
+  },
+  {
+   "seed": "ice skates",
+   "count": 339,
+   "new": [
+    "ice skates size 9"
+   ]
+  },
+  {
+   "seed": "sled",
+   "count": 377,
+   "new": [
+    "sled shed madden 27"
+   ]
+  },
+  {
+   "seed": "snowman kit",
+   "count": 287,
+   "new": [
+    "snowman kit building",
+    "snowman kit dry clay",
+    "snowman kit in box",
+    "snowman kit in jar"
+   ]
+  },
+  {
+   "seed": "hot cocoa bar",
+   "count": 317,
+   "new": [
+    "hot cocoa bar box tray",
+    "hot cocoa bar cookies",
+    "hot cocoa bar round tablecloth"
+   ]
+  },
+  {
+   "seed": "winter decor",
+   "count": 368,
+   "new": [
+    "winter decor birthday",
+    "winter decor for school",
+    "winter decor outside metal",
+    "winter decor towels",
+    "winter decor tray"
+   ]
+  }
+ ]
+}

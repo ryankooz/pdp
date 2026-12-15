@@ -1,0 +1,65 @@
+{
+ "run": 240,
+ "rows": [
+  {
+   "seed": "multi pet household",
+   "count": 22,
+   "new": []
+  },
+  {
+   "seed": "dog and cat",
+   "count": 375,
+   "new": []
+  },
+  {
+   "seed": "dog eats cat food",
+   "count": 140,
+   "new": []
+  },
+  {
+   "seed": "dog eating cat poop",
+   "count": 154,
+   "new": []
+  },
+  {
+   "seed": "keep dog out of litter box",
+   "count": 51,
+   "new": []
+  },
+  {
+   "seed": "cat scratching door",
+   "count": 155,
+   "new": []
+  },
+  {
+   "seed": "cat waking me up",
+   "count": 153,
+   "new": []
+  },
+  {
+   "seed": "cat meowing at night",
+   "count": 159,
+   "new": []
+  },
+  {
+   "seed": "cat on counter",
+   "count": 143,
+   "new": []
+  },
+  {
+   "seed": "cat chewing cords",
+   "count": 99,
+   "new": []
+  },
+  {
+   "seed": "dog pulling on leash",
+   "count": 152,
+   "new": []
+  },
+  {
+   "seed": "dog car sick",
+   "count": 147,
+   "new": []
+  }
+ ]
+}

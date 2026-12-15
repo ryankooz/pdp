@@ -4061,3 +4061,37 @@
 | swing set accessories | 164 | — |
 | trampoline accessories | 230 | first pass |
 | bike accessories | 350 | bike accessories e-bikes, bike accessories pedal, bike accessories pokemon, bike accessories speaker, bike accessories spoke |
+
+## Sweep 240 (2026-12-15 12:18 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| multi pet household | 22 | first pass |
+| dog and cat | 375 | first pass |
+| dog eats cat food | 140 | first pass |
+| dog eating cat poop | 154 | first pass |
+| keep dog out of litter box | 51 | first pass |
+| cat scratching door | 155 | first pass |
+| cat waking me up | 153 | first pass |
+| cat meowing at night | 159 | first pass |
+| cat on counter | 143 | first pass |
+| cat chewing cords | 99 | first pass |
+| dog pulling on leash | 152 | first pass |
+| dog car sick | 147 | first pass |
+
+## Sweep 241 (2026-12-15 12:22 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dog hair everywhere | 86 | first pass |
+| dog muddy paws | 152 | first pass |
+| dog scratching door | 136 | first pass |
+| puppy biting | 213 | first pass |
+| scooter accessories | 244 | first pass |
+| skateboard | 339 | skateboard t newburgh ny, wall skateboard decor |
+| roller skates | 345 | roller skates double wheel, roller skates repair kit |
+| ice skates | 339 | ice skates size 9 |
+| sled | 377 | sled shed madden 27 |
+| snowman kit | 287 | snowman kit building, snowman kit dry clay, snowman kit in box, snowman kit in jar |
+| hot cocoa bar | 317 | hot cocoa bar box tray, hot cocoa bar cookies, hot cocoa bar round tablecloth |
+| winter decor | 368 | winter decor birthday, winter decor for school, winter decor outside metal, winter decor towels, winter decor tray |

@@ -5387,3 +5387,37 @@
 | how to keep car smelling good | 63 | first pass |
 | how to stop car windows fogging | 72 | first pass |
 | how to keep phone cool | 173 | first pass |
+
+## Sweep 318 (2026-12-15 16:48 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| crystal growing kit | 231 | first pass |
+| volcano kit for kids | 26 | first pass |
+| kids chemistry set | 77 | first pass |
+| perfume making kit for kids | 16 | first pass |
+| kids microscope | 303 | first pass |
+| fossil dig kit | 144 | first pass |
+| gem dig kit | 125 | first pass |
+| kids science experiments kit | 32 | first pass |
+| potion kit for kids | 76 | first pass |
+| kids slime kit | 70 | first pass |
+| kids terrarium kit | 59 | first pass |
+| stem kits for kids | 192 | first pass |
+
+## Sweep 319 (2026-12-15 16:51 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to stop neck pain from phone | 155 | first pass |
+| how to fix posture at desk | 64 | first pass |
+| how to make desk setup aesthetic | 3 | first pass |
+| how to make work from home easier | 58 | first pass |
+| how to stay warm at desk | 35 | first pass |
+| how to stop mice in house | 157 | — |
+| how to keep spiders out | 178 | first pass |
+| how to keep bugs out of camper | 50 | first pass |
+| how to stop squirrels bird feeder | 81 | first pass |
+| how to make shower feel like spa | 6 | first pass |
+| how to organize under sink | 66 | first pass |
+| how to organize fridge | 151 | first pass |

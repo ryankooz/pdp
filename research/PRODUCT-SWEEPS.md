@@ -1426,3 +1426,54 @@
 | gifts for puzzle lovers | 58 | first pass |
 | gifts for lego lovers | 53 | first pass |
 | gifts for disc golfers | 32 | first pass |
+
+## Sweep 85 (2026-12-15 03:40 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to stop dog from | 199 | first pass |
+| how to keep cat from | 192 | first pass |
+| how to stop snoring partner | 47 | first pass |
+| how to keep house warm | 137 | first pass |
+| how to keep feet warm | 156 | first pass |
+| how to stop condensation | 178 | first pass |
+| how to keep bugs out | 177 | first pass |
+| how to get rid of fruit flies | 192 | first pass |
+| how to stop mice | 187 | first pass |
+| how to keep deer out of garden | 109 | first pass |
+| how to keep squirrels away | 178 | first pass |
+| how to stop neighbors noise | 56 | first pass |
+
+## Sweep 86 (2026-12-15 03:43 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to sleep better | 192 | first pass |
+| how to stop phone addiction | 169 | first pass |
+| how to organize small kitchen | 66 | first pass |
+| how to keep car warm | 136 | first pass |
+| how to stop windows fogging | 133 | first pass |
+| how to keep plants alive | 160 | first pass |
+| how to keep food warm | 177 | first pass |
+| how to keep drinks cold | 104 | first pass |
+| keep dog off couch | 95 | first pass |
+| keep cat off counter | 89 | first pass |
+| stop dog barking | 207 | first pass |
+| stop dog pulling leash | 46 | first pass |
+
+## Sweep 87 (2026-12-15 03:46 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| stop cat scratching furniture | 85 | first pass |
+| stop puppy biting | 181 | first pass |
+| dog anxiety thunder | 37 | first pass |
+| dog separation anxiety | 199 | first pass |
+| cat hiding | 250 | first pass |
+| pet fur everywhere | 47 | first pass |
+| gifts for boaters | 114 | first pass |
+| gifts for rv owners | 43 | first pass |
+| gifts for grill masters | 14 | first pass |
+| gifts for bbq lovers | 29 | first pass |
+| gifts for wine lovers | 149 | first pass |
+| gifts for whiskey lovers | 65 | first pass |

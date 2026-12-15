@@ -1,0 +1,65 @@
+{
+ "run": 87,
+ "rows": [
+  {
+   "seed": "stop cat scratching furniture",
+   "count": 85,
+   "new": []
+  },
+  {
+   "seed": "stop puppy biting",
+   "count": 181,
+   "new": []
+  },
+  {
+   "seed": "dog anxiety thunder",
+   "count": 37,
+   "new": []
+  },
+  {
+   "seed": "dog separation anxiety",
+   "count": 199,
+   "new": []
+  },
+  {
+   "seed": "cat hiding",
+   "count": 250,
+   "new": []
+  },
+  {
+   "seed": "pet fur everywhere",
+   "count": 47,
+   "new": []
+  },
+  {
+   "seed": "gifts for boaters",
+   "count": 114,
+   "new": []
+  },
+  {
+   "seed": "gifts for rv owners",
+   "count": 43,
+   "new": []
+  },
+  {
+   "seed": "gifts for grill masters",
+   "count": 14,
+   "new": []
+  },
+  {
+   "seed": "gifts for bbq lovers",
+   "count": 29,
+   "new": []
+  },
+  {
+   "seed": "gifts for wine lovers",
+   "count": 149,
+   "new": []
+  },
+  {
+   "seed": "gifts for whiskey lovers",
+   "count": 65,
+   "new": []
+  }
+ ]
+}

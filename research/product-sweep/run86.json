@@ -1,0 +1,65 @@
+{
+ "run": 86,
+ "rows": [
+  {
+   "seed": "how to sleep better",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "how to stop phone addiction",
+   "count": 169,
+   "new": []
+  },
+  {
+   "seed": "how to organize small kitchen",
+   "count": 66,
+   "new": []
+  },
+  {
+   "seed": "how to keep car warm",
+   "count": 136,
+   "new": []
+  },
+  {
+   "seed": "how to stop windows fogging",
+   "count": 133,
+   "new": []
+  },
+  {
+   "seed": "how to keep plants alive",
+   "count": 160,
+   "new": []
+  },
+  {
+   "seed": "how to keep food warm",
+   "count": 177,
+   "new": []
+  },
+  {
+   "seed": "how to keep drinks cold",
+   "count": 104,
+   "new": []
+  },
+  {
+   "seed": "keep dog off couch",
+   "count": 95,
+   "new": []
+  },
+  {
+   "seed": "keep cat off counter",
+   "count": 89,
+   "new": []
+  },
+  {
+   "seed": "stop dog barking",
+   "count": 207,
+   "new": []
+  },
+  {
+   "seed": "stop dog pulling leash",
+   "count": 46,
+   "new": []
+  }
+ ]
+}

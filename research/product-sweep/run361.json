@@ -1,0 +1,74 @@
+{
+ "run": 361,
+ "rows": [
+  {
+   "seed": "beach chair",
+   "count": 349,
+   "new": [
+    "beach chair and table",
+    "beach chair bags for travel",
+    "beach chair compact",
+    "beach chair fan",
+    "beach chair girls",
+    "beach chair kids backpack",
+    "beach chair photo frame",
+    "beach chair straps to hold towel"
+   ]
+  },
+  {
+   "seed": "summer must haves",
+   "count": 140,
+   "new": []
+  },
+  {
+   "seed": "my dog keeps",
+   "count": 202,
+   "new": []
+  },
+  {
+   "seed": "my cat keeps",
+   "count": 200,
+   "new": []
+  },
+  {
+   "seed": "my toddler keeps",
+   "count": 189,
+   "new": []
+  },
+  {
+   "seed": "my baby keeps",
+   "count": 201,
+   "new": []
+  },
+  {
+   "seed": "my husband keeps",
+   "count": 197,
+   "new": []
+  },
+  {
+   "seed": "my car keeps",
+   "count": 181,
+   "new": []
+  },
+  {
+   "seed": "my plants keep",
+   "count": 109,
+   "new": []
+  },
+  {
+   "seed": "my house keeps",
+   "count": 115,
+   "new": []
+  },
+  {
+   "seed": "my hair keeps",
+   "count": 163,
+   "new": []
+  },
+  {
+   "seed": "my feet are always",
+   "count": 171,
+   "new": []
+  }
+ ]
+}

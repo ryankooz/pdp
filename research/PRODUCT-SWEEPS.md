@@ -6101,3 +6101,37 @@
 | porch decor spring | 56 | first pass |
 | garden gifts for women | 190 | garden gifts for women knee, gardening gifts for women at tous, gardening gifts for women bonsai, gardening gifts for women fun |
 | outdoor gifts for dad | 33 | first pass |
+
+## Sweep 360 (2026-12-15 19:14 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| fantasy football loser punishment | 28 | first pass |
+| fantasy football belt | 86 | first pass |
+| fantasy football draft board | 185 | first pass |
+| fantasy football draft party | 90 | first pass |
+| last place trophy | 66 | first pass |
+| perpetual trophy | 142 | first pass |
+| bowling league trophy | 6 | first pass |
+| golf league trophy | 10 | first pass |
+| funny office trophy | 19 | first pass |
+| cornhole trophy | 12 | first pass |
+| chili cookoff trophy | 48 | first pass |
+| championship belt | 275 | first pass |
+
+## Sweep 361 (2026-12-15 19:17 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| beach chair | 349 | beach chair and table, beach chair bags for travel, beach chair compact, beach chair fan, beach chair girls, beach chair kids backpack, beach chair photo frame, beach chair straps to hold towel |
+| summer must haves | 140 | first pass |
+| my dog keeps | 202 | — |
+| my cat keeps | 200 | first pass |
+| my toddler keeps | 189 | first pass |
+| my baby keeps | 201 | first pass |
+| my husband keeps | 197 | first pass |
+| my car keeps | 181 | first pass |
+| my plants keep | 109 | first pass |
+| my house keeps | 115 | first pass |
+| my hair keeps | 163 | — |
+| my feet are always | 171 | first pass |

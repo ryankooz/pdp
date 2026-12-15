@@ -1,0 +1,65 @@
+{
+ "run": 360,
+ "rows": [
+  {
+   "seed": "fantasy football loser punishment",
+   "count": 28,
+   "new": []
+  },
+  {
+   "seed": "fantasy football belt",
+   "count": 86,
+   "new": []
+  },
+  {
+   "seed": "fantasy football draft board",
+   "count": 185,
+   "new": []
+  },
+  {
+   "seed": "fantasy football draft party",
+   "count": 90,
+   "new": []
+  },
+  {
+   "seed": "last place trophy",
+   "count": 66,
+   "new": []
+  },
+  {
+   "seed": "perpetual trophy",
+   "count": 142,
+   "new": []
+  },
+  {
+   "seed": "bowling league trophy",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "golf league trophy",
+   "count": 10,
+   "new": []
+  },
+  {
+   "seed": "funny office trophy",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "cornhole trophy",
+   "count": 12,
+   "new": []
+  },
+  {
+   "seed": "chili cookoff trophy",
+   "count": 48,
+   "new": []
+  },
+  {
+   "seed": "championship belt",
+   "count": 275,
+   "new": []
+  }
+ ]
+}

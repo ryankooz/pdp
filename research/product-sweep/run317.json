@@ -1,0 +1,71 @@
+{
+ "run": 317,
+ "rows": [
+  {
+   "seed": "how to hang pictures without nails",
+   "count": 117,
+   "new": []
+  },
+  {
+   "seed": "how to make bathroom look expensive",
+   "count": 18,
+   "new": []
+  },
+  {
+   "seed": "how to make kitchen look expensive",
+   "count": 23,
+   "new": []
+  },
+  {
+   "seed": "how to make bed look expensive",
+   "count": 30,
+   "new": []
+  },
+  {
+   "seed": "how to host a party",
+   "count": 195,
+   "new": [
+    "how to throw a neon party",
+    "jackbox party host"
+   ]
+  },
+  {
+   "seed": "how to set a table",
+   "count": 199,
+   "new": []
+  },
+  {
+   "seed": "how to make coffee at home",
+   "count": 198,
+   "new": [
+    "how to make at home oil diffuser",
+    "how to make good coffee at home with machine"
+   ]
+  },
+  {
+   "seed": "how to make car organized",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "how to keep car clean with kids",
+   "count": 12,
+   "new": []
+  },
+  {
+   "seed": "how to keep car smelling good",
+   "count": 63,
+   "new": []
+  },
+  {
+   "seed": "how to stop car windows fogging",
+   "count": 72,
+   "new": []
+  },
+  {
+   "seed": "how to keep phone cool",
+   "count": 173,
+   "new": []
+  }
+ ]
+}

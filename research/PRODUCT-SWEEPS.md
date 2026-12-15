@@ -5353,3 +5353,37 @@
 | how to clean air in house | 140 | first pass |
 | how to make house smell good | 149 | first pass |
 | how to make bedroom cozy | 117 | first pass |
+
+## Sweep 316 (2026-12-15 16:41 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mud kitchen | 319 | first pass |
+| water table for toddlers | 197 | first pass |
+| outdoor toys for toddlers | 216 | first pass |
+| backyard games for kids | 188 | first pass |
+| sidewalk chalk paint | 115 | first pass |
+| kids bug catching kit | 44 | first pass |
+| kids camping set | 171 | first pass |
+| outdoor playhouse accessories | 35 | first pass |
+| backyard obstacle course kids | 38 | first pass |
+| sensory table | 327 | first pass |
+| how to decorate small apartment | 95 | first pass |
+| how to hide cords | 193 | first pass |
+
+## Sweep 317 (2026-12-15 16:44 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to hang pictures without nails | 117 | first pass |
+| how to make bathroom look expensive | 18 | first pass |
+| how to make kitchen look expensive | 23 | first pass |
+| how to make bed look expensive | 30 | first pass |
+| how to host a party | 195 | how to throw a neon party, jackbox party host |
+| how to set a table | 199 | first pass |
+| how to make coffee at home | 198 | how to make at home oil diffuser, how to make good coffee at home with machine |
+| how to make car organized | 0 | — |
+| how to keep car clean with kids | 12 | first pass |
+| how to keep car smelling good | 63 | first pass |
+| how to stop car windows fogging | 72 | first pass |
+| how to keep phone cool | 173 | first pass |

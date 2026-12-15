@@ -1,0 +1,65 @@
+{
+ "run": 222,
+ "rows": [
+  {
+   "seed": "gotcha day gifts for dog",
+   "count": 4,
+   "new": []
+  },
+  {
+   "seed": "dog adoption gift",
+   "count": 31,
+   "new": []
+  },
+  {
+   "seed": "new dog owner gift",
+   "count": 27,
+   "new": []
+  },
+  {
+   "seed": "new cat owner gift",
+   "count": 17,
+   "new": []
+  },
+  {
+   "seed": "puppy starter kit",
+   "count": 141,
+   "new": []
+  },
+  {
+   "seed": "kitten starter kit",
+   "count": 96,
+   "new": []
+  },
+  {
+   "seed": "dog birthday",
+   "count": 334,
+   "new": []
+  },
+  {
+   "seed": "dog birthday cake",
+   "count": 281,
+   "new": []
+  },
+  {
+   "seed": "dog birthday party",
+   "count": 267,
+   "new": []
+  },
+  {
+   "seed": "cat birthday",
+   "count": 287,
+   "new": []
+  },
+  {
+   "seed": "pet christmas stocking",
+   "count": 174,
+   "new": []
+  },
+  {
+   "seed": "dog advent calendar",
+   "count": 296,
+   "new": []
+  }
+ ]
+}

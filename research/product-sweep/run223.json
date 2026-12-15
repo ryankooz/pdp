@@ -1,0 +1,82 @@
+{
+ "run": 223,
+ "rows": [
+  {
+   "seed": "dog toy subscription",
+   "count": 113,
+   "new": []
+  },
+  {
+   "seed": "dog treat dispenser",
+   "count": 241,
+   "new": []
+  },
+  {
+   "seed": "dog puzzle toys",
+   "count": 199,
+   "new": []
+  },
+  {
+   "seed": "lick mat",
+   "count": 286,
+   "new": []
+  },
+  {
+   "seed": "snuffle mat",
+   "count": 308,
+   "new": []
+  },
+  {
+   "seed": "cat enrichment",
+   "count": 259,
+   "new": []
+  },
+  {
+   "seed": "bird toys",
+   "count": 296,
+   "new": []
+  },
+  {
+   "seed": "kids puzzles",
+   "count": 329,
+   "new": []
+  },
+  {
+   "seed": "kids board games",
+   "count": 305,
+   "new": [
+    "kids board games fish"
+   ]
+  },
+  {
+   "seed": "card games for adults",
+   "count": 298,
+   "new": [
+    "card games for adults for 2 or more",
+    "card games for adults for 5.00",
+    "card games for adults niche",
+    "card games for adults stocking stuffer"
+   ]
+  },
+  {
+   "seed": "drinking games",
+   "count": 295,
+   "new": [
+    "drinking games gambling",
+    "drinking games gay",
+    "drinking games gift",
+    "drinking games go fish",
+    "drinking games guys"
+   ]
+  },
+  {
+   "seed": "party games",
+   "count": 342,
+   "new": [
+    "party games dice",
+    "party games dnd",
+    "party games draw"
+   ]
+  }
+ ]
+}

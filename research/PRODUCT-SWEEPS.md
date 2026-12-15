@@ -3755,3 +3755,37 @@
 | stem toys | 332 | stem toys girls age 2-3, stem toys microscope science kits girls, stem toys robotic arm, stem toys suction |
 | magnetic tiles | 345 | magnetic tiles building set |
 | marble run | 343 | marble run inside a ball |
+
+## Sweep 222 (2026-12-15 11:18 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gotcha day gifts for dog | 4 | first pass |
+| dog adoption gift | 31 | first pass |
+| new dog owner gift | 27 | first pass |
+| new cat owner gift | 17 | first pass |
+| puppy starter kit | 141 | first pass |
+| kitten starter kit | 96 | first pass |
+| dog birthday | 334 | first pass |
+| dog birthday cake | 281 | first pass |
+| dog birthday party | 267 | first pass |
+| cat birthday | 287 | first pass |
+| pet christmas stocking | 174 | first pass |
+| dog advent calendar | 296 | first pass |
+
+## Sweep 223 (2026-12-15 11:21 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dog toy subscription | 113 | first pass |
+| dog treat dispenser | 241 | first pass |
+| dog puzzle toys | 199 | first pass |
+| lick mat | 286 | first pass |
+| snuffle mat | 308 | first pass |
+| cat enrichment | 259 | first pass |
+| bird toys | 296 | first pass |
+| kids puzzles | 329 | first pass |
+| kids board games | 305 | kids board games fish |
+| card games for adults | 298 | card games for adults for 2 or more, card games for adults for 5.00, card games for adults niche, card games for adults stocking stuffer |
+| drinking games | 295 | drinking games gambling, drinking games gay, drinking games gift, drinking games go fish, drinking games guys |
+| party games | 342 | party games dice, party games dnd, party games draw |

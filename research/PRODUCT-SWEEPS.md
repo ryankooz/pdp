@@ -7359,3 +7359,37 @@
 | gifts for men who work outside | 58 | first pass |
 | sleepover party | 298 | sleepover party decorations for girls blue, sleepover party favors boys, sleepover party pj sets, sleepover party supplies for girls 8-10 |
 | birthday party ideas for | 200 | first pass |
+
+## Sweep 434 (2026-12-15 23:28 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for roofers | 19 | first pass |
+| gifts for landscapers | 137 | first pass |
+| oilfield gifts | 21 | first pass |
+| blue collar gifts | 122 | first pass |
+| gifts for construction workers men | 2 | first pass |
+| gifts for linemen wife | 6 | first pass |
+| lineman wife gifts | 3 | first pass |
+| electrician wife gifts | 0 | — |
+| firefighter wife gifts | 9 | first pass |
+| police wife gifts | 9 | first pass |
+| nurse husband gifts | 5 | first pass |
+| work boots accessories | 8 | first pass |
+
+## Sweep 435 (2026-12-15 23:31 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cooling towel for work | 41 | first pass |
+| neck fan for outdoor work | 7 | first pass |
+| hard hat accessories | 191 | first pass |
+| hard hat stickers | 307 | first pass |
+| lunch box for construction workers | 53 | first pass |
+| insulated lunch box for men | 80 | first pass |
+| thermos for work | 87 | first pass |
+| tool belt gifts | 7 | first pass |
+| work gloves winter | 201 | first pass |
+| safety glasses fog free | 25 | first pass |
+| reflective vest for work | 24 | first pass |
+| birthday party favors for | 243 | birthday party favors for kids 8-12 boys, birthday party favors for kids 8-12 squishy, birthday party favors for preschool |

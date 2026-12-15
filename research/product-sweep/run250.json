@@ -1,0 +1,65 @@
+{
+ "run": 250,
+ "rows": [
+  {
+   "seed": "countdown to vacation",
+   "count": 122,
+   "new": []
+  },
+  {
+   "seed": "vacation announcement",
+   "count": 155,
+   "new": []
+  },
+  {
+   "seed": "surprise trip reveal",
+   "count": 87,
+   "new": []
+  },
+  {
+   "seed": "disney trip surprise",
+   "count": 68,
+   "new": []
+  },
+  {
+   "seed": "cruise gifts",
+   "count": 191,
+   "new": []
+  },
+  {
+   "seed": "cruise door decorations",
+   "count": 295,
+   "new": []
+  },
+  {
+   "seed": "disney must haves",
+   "count": 113,
+   "new": []
+  },
+  {
+   "seed": "disney trip essentials",
+   "count": 86,
+   "new": []
+  },
+  {
+   "seed": "theme park must haves",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "road trip games",
+   "count": 200,
+   "new": []
+  },
+  {
+   "seed": "road trip snacks box",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "travel gifts for women",
+   "count": 219,
+   "new": []
+  }
+ ]
+}

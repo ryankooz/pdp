@@ -4503,3 +4503,37 @@
 | wheelchair accessories | 292 | wheelchair accessories teen |
 | hearing aid accessories | 208 | first pass |
 | reading glasses | 362 | reading glasses deals, reading glasses gifts, reading glasses rope neck holders |
+
+## Sweep 266 (2026-12-15 13:46 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| after hip replacement must haves | 5 | first pass |
+| after knee replacement must haves | 14 | first pass |
+| after surgery must haves | 55 | first pass |
+| recovery must haves | 115 | first pass |
+| post surgery pillow | 200 | first pass |
+| mastectomy pillow | 201 | first pass |
+| c section must haves | 27 | first pass |
+| broken arm must haves | 8 | first pass |
+| broken leg must haves | 11 | first pass |
+| cast cover | 311 | first pass |
+| crutch accessories | 243 | first pass |
+| knee scooter accessories | 46 | first pass |
+
+## Sweep 267 (2026-12-15 13:50 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sling for arm | 213 | first pass |
+| boot cover | 346 | first pass |
+| leg rest | 277 | first pass |
+| wedge pillow | 325 | first pass |
+| ice pack | 330 | first pass |
+| hot cold pack | 229 | first pass |
+| heating pad | 348 | first pass |
+| neck pillow | 345 | first pass |
+| blue light glasses | 356 | anti glare blue light glasses women, blue light glasses chrome, blue light glasses different styles, blue light glasses hexagon |
+| glasses holder | 326 | glasses holder plush lined, glasses holder teen |
+| eyeglass cleaner | 309 | eyeglass cleaner for car, eyeglass cleaner that fits in case, eyeglass cleaner to keep in car |
+| denture case | 255 | denture case with airtag, henry schein denture case |

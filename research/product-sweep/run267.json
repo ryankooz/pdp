@@ -1,0 +1,80 @@
+{
+ "run": 267,
+ "rows": [
+  {
+   "seed": "sling for arm",
+   "count": 213,
+   "new": []
+  },
+  {
+   "seed": "boot cover",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "leg rest",
+   "count": 277,
+   "new": []
+  },
+  {
+   "seed": "wedge pillow",
+   "count": 325,
+   "new": []
+  },
+  {
+   "seed": "ice pack",
+   "count": 330,
+   "new": []
+  },
+  {
+   "seed": "hot cold pack",
+   "count": 229,
+   "new": []
+  },
+  {
+   "seed": "heating pad",
+   "count": 348,
+   "new": []
+  },
+  {
+   "seed": "neck pillow",
+   "count": 345,
+   "new": []
+  },
+  {
+   "seed": "blue light glasses",
+   "count": 356,
+   "new": [
+    "anti glare blue light glasses women",
+    "blue light glasses chrome",
+    "blue light glasses different styles",
+    "blue light glasses hexagon"
+   ]
+  },
+  {
+   "seed": "glasses holder",
+   "count": 326,
+   "new": [
+    "glasses holder plush lined",
+    "glasses holder teen"
+   ]
+  },
+  {
+   "seed": "eyeglass cleaner",
+   "count": 309,
+   "new": [
+    "eyeglass cleaner for car",
+    "eyeglass cleaner that fits in case",
+    "eyeglass cleaner to keep in car"
+   ]
+  },
+  {
+   "seed": "denture case",
+   "count": 255,
+   "new": [
+    "denture case with airtag",
+    "henry schein denture case"
+   ]
+  }
+ ]
+}

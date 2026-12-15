@@ -1,0 +1,65 @@
+{
+ "run": 146,
+ "rows": [
+  {
+   "seed": "reacher grabber",
+   "count": 211,
+   "new": []
+  },
+  {
+   "seed": "jar opener for weak hands",
+   "count": 40,
+   "new": []
+  },
+  {
+   "seed": "waterproof phone case",
+   "count": 288,
+   "new": []
+  },
+  {
+   "seed": "apple watch band",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "airpods case",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "phone strap",
+   "count": 316,
+   "new": []
+  },
+  {
+   "seed": "phone grip",
+   "count": 345,
+   "new": []
+  },
+  {
+   "seed": "magsafe wallet",
+   "count": 310,
+   "new": []
+  },
+  {
+   "seed": "valentines day gifts for him",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "valentines day gifts for her",
+   "count": 212,
+   "new": []
+  },
+  {
+   "seed": "valentines gifts for boyfriend",
+   "count": 190,
+   "new": []
+  },
+  {
+   "seed": "valentines gifts for girlfriend",
+   "count": 201,
+   "new": []
+  }
+ ]
+}

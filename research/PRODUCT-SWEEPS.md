@@ -2446,3 +2446,37 @@
 | ring light | 341 | first pass |
 | mini projector | 338 | first pass |
 | bluetooth speaker shower | 177 | first pass |
+
+## Sweep 145 (2026-12-15 06:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for parents who live far away | 13 | first pass |
+| digital photo frame for grandparents | 22 | first pass |
+| video calling device for seniors | 16 | first pass |
+| simple phone for elderly | 100 | first pass |
+| gps tracker for elderly | 96 | first pass |
+| easy tv remote for seniors | 16 | first pass |
+| large button phone | 157 | first pass |
+| smart home for elderly | 33 | first pass |
+| memory loss clock | 24 | first pass |
+| talking clock for elderly | 20 | first pass |
+| lift chair accessories | 48 | first pass |
+| toilet seat riser | 293 | first pass |
+
+## Sweep 146 (2026-12-15 07:01 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| reacher grabber | 211 | first pass |
+| jar opener for weak hands | 40 | first pass |
+| waterproof phone case | 288 | first pass |
+| apple watch band | 336 | first pass |
+| airpods case | 347 | first pass |
+| phone strap | 316 | first pass |
+| phone grip | 345 | first pass |
+| magsafe wallet | 310 | first pass |
+| valentines day gifts for him | 192 | first pass |
+| valentines day gifts for her | 212 | first pass |
+| valentines gifts for boyfriend | 190 | first pass |
+| valentines gifts for girlfriend | 201 | first pass |

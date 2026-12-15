@@ -5149,3 +5149,37 @@
 | how to stop neighbors noise | 56 | first pass |
 | how to sleep better | 192 | first pass |
 | how to stop phone addiction | 169 | how to stop addiction medicine |
+
+## Sweep 304 (2026-12-15 15:59 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| affirmation jar | 111 | first pass |
+| affirmation cards | 292 | first pass |
+| self love gifts | 45 | first pass |
+| self care gifts for her | 80 | first pass |
+| galentines day ideas | 159 | first pass |
+| best friend gift box | 57 | first pass |
+| just because gifts | 134 | first pass |
+| cheer up gifts | 84 | first pass |
+| encouragement gifts | 110 | first pass |
+| gifts to make someone smile | 24 | first pass |
+| little gifts for friends | 69 | first pass |
+| pick me up gifts | 66 | first pass |
+
+## Sweep 305 (2026-12-15 16:02 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to organize small kitchen | 66 | first pass |
+| how to keep car warm | 135 | — |
+| how to stop windows fogging | 133 | first pass |
+| how to keep plants alive | 160 | first pass |
+| how to keep food warm | 177 | first pass |
+| how to keep drinks cold | 104 | first pass |
+| keep dog off couch | 95 | first pass |
+| keep cat off counter | 89 | first pass |
+| stop dog barking | 207 | kingdom come deliverance how to stop dog barking, stop dog barking bird house, stop dog barking duck |
+| stop dog pulling leash | 46 | first pass |
+| stop cat scratching furniture | 86 | how.to.stop cats scratching.sofa what to put on th |
+| stop puppy biting | 181 | first pass |

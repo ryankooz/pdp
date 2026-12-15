@@ -1,0 +1,71 @@
+{
+ "run": 305,
+ "rows": [
+  {
+   "seed": "how to organize small kitchen",
+   "count": 66,
+   "new": []
+  },
+  {
+   "seed": "how to keep car warm",
+   "count": 135,
+   "new": []
+  },
+  {
+   "seed": "how to stop windows fogging",
+   "count": 133,
+   "new": []
+  },
+  {
+   "seed": "how to keep plants alive",
+   "count": 160,
+   "new": []
+  },
+  {
+   "seed": "how to keep food warm",
+   "count": 177,
+   "new": []
+  },
+  {
+   "seed": "how to keep drinks cold",
+   "count": 104,
+   "new": []
+  },
+  {
+   "seed": "keep dog off couch",
+   "count": 95,
+   "new": []
+  },
+  {
+   "seed": "keep cat off counter",
+   "count": 89,
+   "new": []
+  },
+  {
+   "seed": "stop dog barking",
+   "count": 207,
+   "new": [
+    "kingdom come deliverance how to stop dog barking",
+    "stop dog barking bird house",
+    "stop dog barking duck"
+   ]
+  },
+  {
+   "seed": "stop dog pulling leash",
+   "count": 46,
+   "new": []
+  },
+  {
+   "seed": "stop cat scratching furniture",
+   "count": 86,
+   "new": [
+    "how.to.stop cats scratching.sofa what to put on th"
+   ]
+  },
+  {
+   "seed": "stop puppy biting",
+   "count": 181,
+   "new": []
+  }
+ ]
+}

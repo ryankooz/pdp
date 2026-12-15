@@ -4979,3 +4979,37 @@
 | beard kit | 303 | beard kit blade, beard kit clearance, beard kit goldworld, beard kit hims, beard kit leather, beard kit light scent, beard kit lux, beard kit no coconut oil, beard kit no label, beard kit shaver, beard kit tiny, beard kit with scissors |
 | beard straightener | 272 | beard straightener brush cordless, beard straightening perm |
 | nose hair trimmer | 341 | nose hair trimmer gentle, nose hair trimmer hand, nose hair trimmer in spanish, nose hair trimmer royal, nose hair trimmer slim |
+
+## Sweep 294 (2026-12-15 15:24 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sweet 16 gift ideas | 111 | first pass |
+| sweet 16 gift box | 36 | first pass |
+| 40th birthday gifts for him | 173 | first pass |
+| 60th birthday gifts | 201 | first pass |
+| 70th birthday gifts | 213 | first pass |
+| birthday countdown for adults | 44 | first pass |
+| open when birthday | 123 | first pass |
+| ear hair trimmer | 201 | — |
+| body groomer | 265 | body groomer ceramic blade sensitive skin |
+| back shaver | 254 | back shaver soap |
+| manscaping | 277 | manscaping beard kit, manscaping waterproof |
+| mens skincare set | 214 | mens skincare set for dry skin, mens skincare set lab series, mens skincare set travel |
+
+## Sweep 295 (2026-12-15 15:27 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mens jewelry | 361 | mens jewelry anime, mens jewelry drawer organizer insert, mens jewelry eyes, mens jewelry gold necklace, mens jewelry gold plated, mens jewelry high end, mens jewelry i love you, mens jewelry initial necklace, mens jewelry irish, mens jewelry letters, mens jewelry marines, mens jewelry metal bracelet |
+| mens bracelet | 333 | mens bracelet and necklace, mens bracelet bible verse, mens bracelet daughter, mens bracelet easy clasp, mens bracelet for grandson, mens bracelet hemp, mens bracelet kendra scott, mens bracelet keychain, mens bracelet nordic, mens bracelet photo, mens bracelet thread |
+| mens necklace | 344 | mens necklace and bracelet set silver, mens necklace black chain, mens necklace black pendant, mens necklace heart, mens necklace italy, mens necklace jewelry box small, mens necklace mexican, mens necklace number 2, mens necklace organizer small, mens necklace organizer travel, mens necklace pendant viking, mens necklace stone |
+| mens ring | 352 | mens ring camo, mens ring fantasy, mens ring i love you 3000, mens ring lapis lazuli, mens ring large, mens ring multipack, mens ring nerd, mens ring purple stone, mens ring stainless steel |
+| mens watch box | 237 | mens watch box for gift, mens watch box for large watches, mens watch box necklace sunglasses, mens watch box organizer brown leather |
+| cufflinks | 358 | cufflinks d, cufflinks daddy, cufflinks eagle, cufflinks high quality, cufflinks honey bear, cufflinks horror, cufflinks in box, cufflinks inc socks, cufflinks letter a, cufflinks m size men white shirt, cufflinks man, cufflinks n |
+| tie clip | 363 | tie clip anime, tie clip d, tie clip deer, tie clip e, tie clip engravable, tie clip fishing, tie clip gun metal, tie clip hardware, tie clip king, tie clip l, tie clip magnet, tie clip military |
+| wallet card holder | 258 | wallet card holder big, wallet card holder for men rfid, wallet card holder with key chain, wallet card holder women phone case, zifold magnetic wallet card holder |
+| money clip | 338 | money clip customized, money clip diy hardware, money clip hunting, money clip insert bar slim wallet clamp, money clip like a rubber band, money clip n initial, money clip slim leather wallet, money clip tool |
+| keychain for men | 304 | keychain for men blue long, keychain for men lanyard chevy, keychain for men letter j, keychain for men pack, keychain for men star wars |
+| bedroom gadgets | 219 | bedroom ideas for teen girls |
+| bathroom gadgets | 229 | bathroom accessories store near me, bathroom gadgets clearance sale |

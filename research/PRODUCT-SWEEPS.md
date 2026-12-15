@@ -4435,3 +4435,37 @@
 | gifts for 90 year old man | 71 | first pass |
 | large print | 331 | large print jigsaw puzzles, large print outdoor thermometer waterproof |
 | magnifying glass for reading | 253 | first pass |
+
+## Sweep 262 (2026-12-15 13:33 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for grandma in nursing home | 13 | first pass |
+| gifts for someone in assisted living | 31 | first pass |
+| gifts for elderly with dementia | 26 | first pass |
+| gifts for elderly man | 155 | first pass |
+| gifts for elderly woman | 211 | first pass |
+| gifts for elderly who have everything | 29 | first pass |
+| gifts for someone with alzheimer's | 28 | first pass |
+| twiddle muff | 90 | first pass |
+| memory games for seniors | 178 | first pass |
+| puzzles for seniors | 238 | first pass |
+| large piece puzzles | 189 | first pass |
+| simple tv remote | 90 | first pass |
+
+## Sweep 263 (2026-12-15 13:36 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| easy to use | 335 | first pass |
+| for seniors | 221 | first pass |
+| elderly must haves | 50 | first pass |
+| big button phone | 196 | big button phone for seniors, corded landline phone one-touch |
+| medication reminder | 231 | medication reminder clocks for seniors |
+| pill dispenser | 302 | pill dispenser am noon pm, pill dispenser am pm small, pill dispenser bottle large, pill dispenser twice daily |
+| grabber tool | 285 | — |
+| sock aid | 287 | first pass |
+| shoe horn long handle | 118 | shoe horn long handle boot |
+| shower chair | 326 | shower chair rubber tips replacement |
+| bed rail for elderly | 179 | first pass |
+| lift chair | 354 | lift chair after a fall, lift chair devices for falls, lift chair portable, lift chair protector covers, lift chair with wheels |

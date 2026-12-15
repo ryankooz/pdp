@@ -1,0 +1,84 @@
+{
+ "run": 263,
+ "rows": [
+  {
+   "seed": "easy to use",
+   "count": 335,
+   "new": []
+  },
+  {
+   "seed": "for seniors",
+   "count": 221,
+   "new": []
+  },
+  {
+   "seed": "elderly must haves",
+   "count": 50,
+   "new": []
+  },
+  {
+   "seed": "big button phone",
+   "count": 196,
+   "new": [
+    "big button phone for seniors, corded landline phone one-touch"
+   ]
+  },
+  {
+   "seed": "medication reminder",
+   "count": 231,
+   "new": [
+    "medication reminder clocks for seniors"
+   ]
+  },
+  {
+   "seed": "pill dispenser",
+   "count": 302,
+   "new": [
+    "pill dispenser am noon pm",
+    "pill dispenser am pm small",
+    "pill dispenser bottle large",
+    "pill dispenser twice daily"
+   ]
+  },
+  {
+   "seed": "grabber tool",
+   "count": 285,
+   "new": []
+  },
+  {
+   "seed": "sock aid",
+   "count": 287,
+   "new": []
+  },
+  {
+   "seed": "shoe horn long handle",
+   "count": 118,
+   "new": [
+    "shoe horn long handle boot"
+   ]
+  },
+  {
+   "seed": "shower chair",
+   "count": 326,
+   "new": [
+    "shower chair rubber tips replacement"
+   ]
+  },
+  {
+   "seed": "bed rail for elderly",
+   "count": 179,
+   "new": []
+  },
+  {
+   "seed": "lift chair",
+   "count": 354,
+   "new": [
+    "lift chair after a fall",
+    "lift chair devices for falls",
+    "lift chair portable",
+    "lift chair protector covers",
+    "lift chair with wheels"
+   ]
+  }
+ ]
+}

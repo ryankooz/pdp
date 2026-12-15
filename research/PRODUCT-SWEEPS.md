@@ -4299,3 +4299,37 @@
 | guided journal | 273 | first pass |
 | prayer journal | 344 | prayer journal priscilla shirer, prayer journal removable pages, prayer journal stickers for women, prayer journal supplies for women, prayer journal with name |
 | gratitude journal | 346 | gratitude journal for women with prompts, gratitude journal without prompts |
+
+## Sweep 254 (2026-12-15 13:06 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| christian gifts for women | 298 | first pass |
+| christian gifts for men | 220 | first pass |
+| bible study kit | 275 | first pass |
+| bible journaling kit | 167 | first pass |
+| bible cover | 364 | first pass |
+| bible tabs | 335 | first pass |
+| scripture cards | 249 | first pass |
+| faith gifts | 224 | first pass |
+| baptism gifts for adults | 141 | first pass |
+| confirmation gifts | 190 | first pass |
+| church anniversary | 244 | first pass |
+| women's ministry gifts | 14 | first pass |
+
+## Sweep 255 (2026-12-15 13:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mens ministry gifts | 12 | first pass |
+| pastor appreciation | 297 | first pass |
+| easter gifts christian | 41 | first pass |
+| christian home decor | 172 | first pass |
+| christian wall art | 290 | first pass |
+| prayer box | 259 | first pass |
+| prayer candle | 312 | first pass |
+| cross necklace | 326 | first pass |
+| 5 year journal | 259 | 5 year journal for girls |
+| recipe book blank | 197 | recipe book blank gift with stand |
+| family tree gift | 101 | first pass |
+| heritage gift | 170 | first pass |

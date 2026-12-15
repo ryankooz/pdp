@@ -5761,3 +5761,37 @@
 | cow print gifts | 86 | first pass |
 | highland cow gifts | 265 | highland cow gift set for woman, highland cow gift set kids, highland cow gifts jar, highland cow gifts pj, highland cow gifts sunflowers, highland cow gifts toys, highland cow gifts wall art, highland cow gifts wearable blanket hoodie, highland cow gifts wearable blanket hoodie soft highland cow blanket, highland cow gifts wind chimes, highland cow gifts wine glass, highland cow gifts winter |
 | sunflower gifts | 208 | sunflower gifts for sister, sunflower gifts nana, sunflower gifts ring |
+
+## Sweep 340 (2026-12-15 18:05 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sloth gifts | 117 | first pass |
+| red panda gifts | 46 | first pass |
+| otter gifts | 120 | first pass |
+| shark gifts for kids | 32 | first pass |
+| dinosaur gifts for girls | 52 | first pass |
+| horse gifts for girls | 112 | first pass |
+| bunny gifts | 193 | first pass |
+| narwhal gifts | 16 | first pass |
+| penguin gifts | 197 | first pass |
+| cat gifts for girls | 92 | first pass |
+| dog gifts for kids | 84 | first pass |
+| octopus gifts | 94 | first pass |
+
+## Sweep 341 (2026-12-15 18:08 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| butterfly gifts | 217 | butterfly gifts for women home decor, butterfly gifts pens |
+| moon and stars decor | 116 | moon and stars decor for mom |
+| celestial decor | 238 | celestial decor bedding, celestial decor dorm, celestial decor garland, celestial decor stickers |
+| witchy gifts | 206 | small witchy gifts, witchy gifts bags |
+| crystal gifts | 229 | crystal gifts for sister, crystal gifts purple and pink |
+| tarot gifts | 73 | first pass |
+| astrology gifts | 122 | astrology gift set for men, astrology gifts for teen girls |
+| zodiac necklace | 214 | first pass |
+| evil eye gifts | 103 | first pass |
+| lucky charm gifts | 39 | first pass |
+| lavender gifts | 206 | lavender gift set small, lavender gift set under 10 |
+| matcha gifts | 191 | matcha gift set made in usa, matcha gift set with holder, matcha gift set with matcha, matcha gifts for boys |

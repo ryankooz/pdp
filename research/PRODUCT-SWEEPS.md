@@ -2276,3 +2276,37 @@
 | bed warmer | 297 | first pass |
 | hot water bottle | 343 | first pass |
 | slippers | 347 | first pass |
+
+## Sweep 135 (2026-12-15 06:25 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| best gift for someone who | 166 | first pass |
+| gift for someone who loves | 256 | first pass |
+| gift for someone who is always | 109 | first pass |
+| gift for someone who works from home | 47 | first pass |
+| gift for someone who travels a lot | 85 | first pass |
+| gift for someone who likes to cook | 121 | first pass |
+| gift for someone who likes to read | 69 | first pass |
+| gift for someone who is sick | 60 | first pass |
+| gift for someone who just moved | 74 | first pass |
+| gift for someone who is stressed | 32 | first pass |
+| gift for someone who is lonely | 4 | first pass |
+| gift for someone who is going through a hard time | 10 | first pass |
+
+## Sweep 136 (2026-12-15 06:28 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gift for someone who is pregnant | 64 | first pass |
+| gift for someone who just had a baby | 44 | first pass |
+| gift for someone who is retiring | 66 | first pass |
+| gift for someone who has a new dog | 9 | first pass |
+| gift for someone who is moving away | 78 | first pass |
+| gift for someone who loves the beach | 34 | first pass |
+| gift for someone who loves coffee | 40 | first pass |
+| gift for someone who loves plants | 37 | first pass |
+| weighted blanket | 340 | first pass |
+| sunrise alarm clock | 339 | first pass |
+| light therapy lamp | 308 | first pass |
+| white noise machine | 335 | first pass |

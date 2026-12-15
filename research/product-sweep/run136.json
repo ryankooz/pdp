@@ -1,0 +1,65 @@
+{
+ "run": 136,
+ "rows": [
+  {
+   "seed": "gift for someone who is pregnant",
+   "count": 64,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who just had a baby",
+   "count": 44,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who is retiring",
+   "count": 66,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who has a new dog",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who is moving away",
+   "count": 78,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who loves the beach",
+   "count": 34,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who loves coffee",
+   "count": 40,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who loves plants",
+   "count": 37,
+   "new": []
+  },
+  {
+   "seed": "weighted blanket",
+   "count": 340,
+   "new": []
+  },
+  {
+   "seed": "sunrise alarm clock",
+   "count": 339,
+   "new": []
+  },
+  {
+   "seed": "light therapy lamp",
+   "count": 308,
+   "new": []
+  },
+  {
+   "seed": "white noise machine",
+   "count": 335,
+   "new": []
+  }
+ ]
+}

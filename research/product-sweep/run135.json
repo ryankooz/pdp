@@ -1,0 +1,65 @@
+{
+ "run": 135,
+ "rows": [
+  {
+   "seed": "best gift for someone who",
+   "count": 166,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who loves",
+   "count": 256,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who is always",
+   "count": 109,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who works from home",
+   "count": 47,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who travels a lot",
+   "count": 85,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who likes to cook",
+   "count": 121,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who likes to read",
+   "count": 69,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who is sick",
+   "count": 60,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who just moved",
+   "count": 74,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who is stressed",
+   "count": 32,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who is lonely",
+   "count": 4,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who is going through a hard time",
+   "count": 10,
+   "new": []
+  }
+ ]
+}

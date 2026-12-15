@@ -1,0 +1,65 @@
+{
+ "run": 79,
+ "rows": [
+  {
+   "seed": "mens jewelry",
+   "count": 362,
+   "new": []
+  },
+  {
+   "seed": "mens bracelet",
+   "count": 334,
+   "new": []
+  },
+  {
+   "seed": "mens necklace",
+   "count": 344,
+   "new": []
+  },
+  {
+   "seed": "mens ring",
+   "count": 351,
+   "new": []
+  },
+  {
+   "seed": "mens watch box",
+   "count": 238,
+   "new": []
+  },
+  {
+   "seed": "cufflinks",
+   "count": 354,
+   "new": []
+  },
+  {
+   "seed": "tie clip",
+   "count": 361,
+   "new": []
+  },
+  {
+   "seed": "wallet card holder",
+   "count": 261,
+   "new": []
+  },
+  {
+   "seed": "money clip",
+   "count": 338,
+   "new": []
+  },
+  {
+   "seed": "keychain for men",
+   "count": 302,
+   "new": []
+  },
+  {
+   "seed": "gifts for cyclists",
+   "count": 187,
+   "new": []
+  },
+  {
+   "seed": "gifts for swimmers",
+   "count": 152,
+   "new": []
+  }
+ ]
+}

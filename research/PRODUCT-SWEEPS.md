@@ -1324,3 +1324,20 @@
 | back shaver | 254 | first pass |
 | manscaping | 276 | first pass |
 | mens skincare set | 213 | first pass |
+
+## Sweep 79 (2026-12-15 03:20 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mens jewelry | 362 | first pass |
+| mens bracelet | 334 | first pass |
+| mens necklace | 344 | first pass |
+| mens ring | 351 | first pass |
+| mens watch box | 238 | first pass |
+| cufflinks | 354 | first pass |
+| tie clip | 361 | first pass |
+| wallet card holder | 261 | first pass |
+| money clip | 338 | first pass |
+| keychain for men | 302 | first pass |
+| gifts for cyclists | 187 | first pass |
+| gifts for swimmers | 152 | first pass |

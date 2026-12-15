@@ -5727,3 +5727,37 @@
 | waterproof | 307 | waterproof blanket for bed, waterproof fanny packs for women, waterproof plywood, waterproof winter jacket |
 | anti slip | 313 | anti slip ankle socks for women, anti slip exterior stair treads, anti slip iphone 18 pro max case, anti slip laptop, anti slip outdoor mat snow ice, anti slip toddler socks |
 | no drill | 289 | no drill expandable cabinet organizer, no drill extendable curtain rod brackets, no drill magnetic knife holder, no drill natural woven shades, no drill pull out drawers |
+
+## Sweep 338 (2026-12-15 17:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| maid of honor proposal | 198 | first pass |
+| best man gifts | 190 | first pass |
+| best man proposal | 95 | first pass |
+| ring bearer proposal | 104 | first pass |
+| officiant gift | 98 | first pass |
+| wedding planner gift | 47 | first pass |
+| gifts for bride from bridesmaids | 68 | first pass |
+| over the door | 283 | over the door hook for wreath |
+| wall mounted | 295 | can crusher wall mounted, wall mounted electrical outlet, wall mounted infrared outdoor heater, wall mounted jewelry cabinet organizer, wall mounted jungle gym for kids, wall mounted record holder |
+| clip on | 303 | clip on funnel for kitchen aid mixer, clip on jewelry sets for women, clip on sunglasses for men |
+| stackable | 327 | stackable ammo utility boxes, stackable bakeware set, stackable coffee mugs with stand, stackable egg containers for fridge, stackable formula dispenser to go, stackable water bottle organizer |
+| foldable | 308 | foldable house to live in with bathroom, foldable jewelry storage bag, foldable keychain tote bag, foldable laptop table, foldable measuring spoon, foldable nail desk with dust collector, foldable shower chair |
+
+## Sweep 339 (2026-12-15 18:01 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| axolotl gifts | 118 | axolotl gifts for girls 6 year old, axolotl gifts purple |
+| capybara gifts | 211 | capybara gift set box, capybara gifts capybara pillow cute chair cushion cartoon, capybara gifts car, capybara gifts christmas, capybara gifts clos, capybara gifts clothes, capybara gifts coloring, capybara gifts couple, capybara gifts crochet, capybara gifts cute, capybara gifts toddler, capybara gifts tote |
+| frog gifts | 172 | frog gift set for kids, frog gifts adult women, frog gifts toddler |
+| mushroom decor | 289 | mushroom decor cheap, mushroom decor craft, mushroom decor for car, mushroom decor for reptile tank |
+| cottagecore decor | 214 | first pass |
+| coquette bow | 307 | coquette bow bathroom, coquette bow cake wall plate cover, coquette bow party favors, coquette bow pens, coquette bow press-on nails, coquette bow scrapbook stickers, coquette bow things |
+| bow decor | 274 | bow decor for car |
+| cherry decor | 237 | cherries decor kitchen, cherry decorative pillow |
+| strawberry gifts | 166 | first pass |
+| cow print gifts | 86 | first pass |
+| highland cow gifts | 265 | highland cow gift set for woman, highland cow gift set kids, highland cow gifts jar, highland cow gifts pj, highland cow gifts sunflowers, highland cow gifts toys, highland cow gifts wall art, highland cow gifts wearable blanket hoodie, highland cow gifts wearable blanket hoodie soft highland cow blanket, highland cow gifts wind chimes, highland cow gifts wine glass, highland cow gifts winter |
+| sunflower gifts | 208 | sunflower gifts for sister, sunflower gifts nana, sunflower gifts ring |

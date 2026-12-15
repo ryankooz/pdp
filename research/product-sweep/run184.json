@@ -1,0 +1,65 @@
+{
+ "run": 184,
+ "rows": [
+  {
+   "seed": "save money on electricity",
+   "count": 103,
+   "new": []
+  },
+  {
+   "seed": "save money on heating",
+   "count": 65,
+   "new": []
+  },
+  {
+   "seed": "save money on groceries",
+   "count": 144,
+   "new": []
+  },
+  {
+   "seed": "lower water bill",
+   "count": 70,
+   "new": []
+  },
+  {
+   "seed": "save money on gas",
+   "count": 127,
+   "new": []
+  },
+  {
+   "seed": "reduce energy bill",
+   "count": 60,
+   "new": []
+  },
+  {
+   "seed": "frugal living",
+   "count": 211,
+   "new": []
+  },
+  {
+   "seed": "budget friendly gifts",
+   "count": 156,
+   "new": []
+  },
+  {
+   "seed": "cheap date ideas",
+   "count": 200,
+   "new": []
+  },
+  {
+   "seed": "money saving gadgets",
+   "count": 10,
+   "new": []
+  },
+  {
+   "seed": "no spend challenge",
+   "count": 117,
+   "new": []
+  },
+  {
+   "seed": "make coffee at home save money",
+   "count": 8,
+   "new": []
+  }
+ ]
+}

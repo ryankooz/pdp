@@ -3109,3 +3109,37 @@
 | laser level | 322 | first pass |
 | cordless drill accessories | 104 | first pass |
 | workbench | 338 | first pass |
+
+## Sweep 184 (2026-12-15 09:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| save money on electricity | 103 | first pass |
+| save money on heating | 65 | first pass |
+| save money on groceries | 144 | first pass |
+| lower water bill | 70 | first pass |
+| save money on gas | 127 | first pass |
+| reduce energy bill | 60 | first pass |
+| frugal living | 211 | first pass |
+| budget friendly gifts | 156 | first pass |
+| cheap date ideas | 200 | first pass |
+| money saving gadgets | 10 | first pass |
+| no spend challenge | 117 | first pass |
+| make coffee at home save money | 8 | first pass |
+
+## Sweep 185 (2026-12-15 09:12 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| meal prep to save money | 19 | first pass |
+| cancel subscriptions | 223 | first pass |
+| diy instead of buying | 7 | first pass |
+| energy saving gadgets | 127 | first pass |
+| solar lights outdoor | 351 | first pass |
+| thermal curtains | 320 | first pass |
+| space heater energy efficient | 129 | first pass |
+| shop vac | 319 | shop vac foam sleeve |
+| pressure washer accessories | 229 | first pass |
+| leaf blower | 350 | leaf blowers at walmart |
+| snow blower | 344 | first pass |
+| heated driveway | 212 | first pass |

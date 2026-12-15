@@ -1,0 +1,69 @@
+{
+ "run": 185,
+ "rows": [
+  {
+   "seed": "meal prep to save money",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "cancel subscriptions",
+   "count": 223,
+   "new": []
+  },
+  {
+   "seed": "diy instead of buying",
+   "count": 7,
+   "new": []
+  },
+  {
+   "seed": "energy saving gadgets",
+   "count": 127,
+   "new": []
+  },
+  {
+   "seed": "solar lights outdoor",
+   "count": 351,
+   "new": []
+  },
+  {
+   "seed": "thermal curtains",
+   "count": 320,
+   "new": []
+  },
+  {
+   "seed": "space heater energy efficient",
+   "count": 129,
+   "new": []
+  },
+  {
+   "seed": "shop vac",
+   "count": 319,
+   "new": [
+    "shop vac foam sleeve"
+   ]
+  },
+  {
+   "seed": "pressure washer accessories",
+   "count": 229,
+   "new": []
+  },
+  {
+   "seed": "leaf blower",
+   "count": 350,
+   "new": [
+    "leaf blowers at walmart"
+   ]
+  },
+  {
+   "seed": "snow blower",
+   "count": 344,
+   "new": []
+  },
+  {
+   "seed": "heated driveway",
+   "count": 212,
+   "new": []
+  }
+ ]
+}

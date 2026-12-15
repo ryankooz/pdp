@@ -2684,3 +2684,37 @@
 | pet portrait | 263 | first pass |
 | dog tag | 352 | first pass |
 | cat collar | 321 | cat collar pendant, cat collars breakaway |
+
+## Sweep 159 (2026-12-15 07:44 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sunset lamp | 326 | first pass |
+| galaxy projector | 340 | first pass |
+| led strip ideas | 114 | first pass |
+| custom neon sign | 326 | first pass |
+| aesthetic room decor | 289 | first pass |
+| cloud lamp | 227 | first pass |
+| mushroom lamp | 323 | first pass |
+| electric fireplace | 328 | first pass |
+| fake candles | 193 | first pass |
+| flameless candles with remote | 313 | first pass |
+| fiber optic lamp | 255 | first pass |
+| ocean wave projector | 183 | first pass |
+
+## Sweep 160 (2026-12-15 07:47 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| smart bulbs | 326 | first pass |
+| motion sensor lights | 308 | first pass |
+| under cabinet lighting | 325 | first pass |
+| closet light | 331 | first pass |
+| stair lights | 300 | first pass |
+| outdoor string lights | 336 | first pass |
+| dog bandana | 337 | first pass |
+| dog sweater | 346 | — |
+| dog boots | 314 | first pass |
+| dog coat | 339 | first pass |
+| dog raincoat | 313 | first pass |
+| cat tree | 314 | first pass |

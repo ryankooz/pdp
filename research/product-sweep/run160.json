@@ -1,0 +1,65 @@
+{
+ "run": 160,
+ "rows": [
+  {
+   "seed": "smart bulbs",
+   "count": 326,
+   "new": []
+  },
+  {
+   "seed": "motion sensor lights",
+   "count": 308,
+   "new": []
+  },
+  {
+   "seed": "under cabinet lighting",
+   "count": 325,
+   "new": []
+  },
+  {
+   "seed": "closet light",
+   "count": 331,
+   "new": []
+  },
+  {
+   "seed": "stair lights",
+   "count": 300,
+   "new": []
+  },
+  {
+   "seed": "outdoor string lights",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "dog bandana",
+   "count": 337,
+   "new": []
+  },
+  {
+   "seed": "dog sweater",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "dog boots",
+   "count": 314,
+   "new": []
+  },
+  {
+   "seed": "dog coat",
+   "count": 339,
+   "new": []
+  },
+  {
+   "seed": "dog raincoat",
+   "count": 313,
+   "new": []
+  },
+  {
+   "seed": "cat tree",
+   "count": 314,
+   "new": []
+  }
+ ]
+}

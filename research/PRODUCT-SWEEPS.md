@@ -1120,3 +1120,71 @@
 | family tree gift | 101 | first pass |
 | heritage gift | 170 | first pass |
 | dna gift | 102 | first pass |
+
+## Sweep 67 (2026-12-15 02:41 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| name meaning gift | 164 | first pass |
+| zodiac gift | 128 | first pass |
+| birth flower gift | 122 | first pass |
+| birth month gift | 46 | first pass |
+| anxiety gifts | 99 | first pass |
+| stress relief gifts | 131 | first pass |
+| meditation gifts | 69 | first pass |
+| mindfulness gifts | 124 | first pass |
+| journaling supplies | 337 | first pass |
+| sticker book adults | 86 | first pass |
+| coloring books for adults | 375 | first pass |
+| puzzle books for adults | 314 | first pass |
+
+## Sweep 68 (2026-12-15 02:44 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| brain games for seniors | 183 | first pass |
+| activities for seniors | 210 | first pass |
+| gifts for nursing home residents | 88 | first pass |
+| gifts for 80 year old woman | 141 | first pass |
+| gifts for 90 year old man | 71 | first pass |
+| large print | 331 | first pass |
+| magnifying glass for reading | 253 | first pass |
+| big button phone | 195 | first pass |
+| medication reminder | 231 | first pass |
+| pill dispenser | 303 | first pass |
+| grabber tool | 286 | first pass |
+| sock aid | 287 | first pass |
+
+## Sweep 69 (2026-12-15 02:47 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| shoe horn long handle | 118 | first pass |
+| shower chair | 327 | first pass |
+| bed rail for elderly | 179 | first pass |
+| lift chair | 354 | first pass |
+| walker accessories | 269 | first pass |
+| cane accessories | 165 | first pass |
+| wheelchair accessories | 292 | first pass |
+| hearing aid accessories | 208 | first pass |
+| reading glasses | 364 | first pass |
+| blue light glasses | 356 | first pass |
+| glasses holder | 332 | first pass |
+| eyeglass cleaner | 308 | first pass |
+
+## Sweep 70 (2026-12-15 02:50 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| denture case | 255 | first pass |
+| hand warmer for arthritis | 57 | first pass |
+| compression gloves | 329 | first pass |
+| jar opener | 340 | first pass |
+| button hook | 253 | first pass |
+| easy on shoes | 215 | first pass |
+| velcro shoes for seniors | 140 | first pass |
+| non slip socks | 318 | first pass |
+| slippers for elderly | 202 | first pass |
+| weighted utensils | 181 | first pass |
+| adaptive clothing | 278 | first pass |
+| magnetic buttons | 231 | first pass |

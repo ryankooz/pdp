@@ -1,0 +1,65 @@
+{
+ "run": 70,
+ "rows": [
+  {
+   "seed": "denture case",
+   "count": 255,
+   "new": []
+  },
+  {
+   "seed": "hand warmer for arthritis",
+   "count": 57,
+   "new": []
+  },
+  {
+   "seed": "compression gloves",
+   "count": 329,
+   "new": []
+  },
+  {
+   "seed": "jar opener",
+   "count": 340,
+   "new": []
+  },
+  {
+   "seed": "button hook",
+   "count": 253,
+   "new": []
+  },
+  {
+   "seed": "easy on shoes",
+   "count": 215,
+   "new": []
+  },
+  {
+   "seed": "velcro shoes for seniors",
+   "count": 140,
+   "new": []
+  },
+  {
+   "seed": "non slip socks",
+   "count": 318,
+   "new": []
+  },
+  {
+   "seed": "slippers for elderly",
+   "count": 202,
+   "new": []
+  },
+  {
+   "seed": "weighted utensils",
+   "count": 181,
+   "new": []
+  },
+  {
+   "seed": "adaptive clothing",
+   "count": 278,
+   "new": []
+  },
+  {
+   "seed": "magnetic buttons",
+   "count": 231,
+   "new": []
+  }
+ ]
+}

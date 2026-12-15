@@ -1,0 +1,65 @@
+{
+ "run": 67,
+ "rows": [
+  {
+   "seed": "name meaning gift",
+   "count": 164,
+   "new": []
+  },
+  {
+   "seed": "zodiac gift",
+   "count": 128,
+   "new": []
+  },
+  {
+   "seed": "birth flower gift",
+   "count": 122,
+   "new": []
+  },
+  {
+   "seed": "birth month gift",
+   "count": 46,
+   "new": []
+  },
+  {
+   "seed": "anxiety gifts",
+   "count": 99,
+   "new": []
+  },
+  {
+   "seed": "stress relief gifts",
+   "count": 131,
+   "new": []
+  },
+  {
+   "seed": "meditation gifts",
+   "count": 69,
+   "new": []
+  },
+  {
+   "seed": "mindfulness gifts",
+   "count": 124,
+   "new": []
+  },
+  {
+   "seed": "journaling supplies",
+   "count": 337,
+   "new": []
+  },
+  {
+   "seed": "sticker book adults",
+   "count": 86,
+   "new": []
+  },
+  {
+   "seed": "coloring books for adults",
+   "count": 375,
+   "new": []
+  },
+  {
+   "seed": "puzzle books for adults",
+   "count": 314,
+   "new": []
+  }
+ ]
+}

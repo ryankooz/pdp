@@ -1,0 +1,65 @@
+{
+ "run": 69,
+ "rows": [
+  {
+   "seed": "shoe horn long handle",
+   "count": 118,
+   "new": []
+  },
+  {
+   "seed": "shower chair",
+   "count": 327,
+   "new": []
+  },
+  {
+   "seed": "bed rail for elderly",
+   "count": 179,
+   "new": []
+  },
+  {
+   "seed": "lift chair",
+   "count": 354,
+   "new": []
+  },
+  {
+   "seed": "walker accessories",
+   "count": 269,
+   "new": []
+  },
+  {
+   "seed": "cane accessories",
+   "count": 165,
+   "new": []
+  },
+  {
+   "seed": "wheelchair accessories",
+   "count": 292,
+   "new": []
+  },
+  {
+   "seed": "hearing aid accessories",
+   "count": 208,
+   "new": []
+  },
+  {
+   "seed": "reading glasses",
+   "count": 364,
+   "new": []
+  },
+  {
+   "seed": "blue light glasses",
+   "count": 356,
+   "new": []
+  },
+  {
+   "seed": "glasses holder",
+   "count": 332,
+   "new": []
+  },
+  {
+   "seed": "eyeglass cleaner",
+   "count": 308,
+   "new": []
+  }
+ ]
+}

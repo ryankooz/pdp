@@ -5931,3 +5931,37 @@
 | genius inventions | 107 | first pass |
 | products that solve problems | 36 | first pass |
 | things you didnt know you needed | 10 | first pass |
+
+## Sweep 350 (2026-12-15 18:40 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| movie night basket | 197 | first pass |
+| car wash gift basket | 18 | first pass |
+| golf gift basket | 76 | first pass |
+| fishing gift basket | 35 | first pass |
+| camping gift basket | 35 | first pass |
+| beach gift basket | 76 | first pass |
+| summer gift basket | 79 | first pass |
+| new home gift basket | 74 | first pass |
+| pool party basket | 37 | first pass |
+| sports gift basket | 44 | first pass |
+| first apartment gift basket | 34 | first pass |
+| teacher gift basket | 155 | first pass |
+
+## Sweep 351 (2026-12-15 18:43 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| underrated amazon products | 9 | first pass |
+| problem solving products | 90 | first pass |
+| home products that make life easier | 6 | first pass |
+| smart home gadgets cheap | 67 | first pass |
+| gifts under 50 that look expensive | 8 | first pass |
+| luxury gifts under 100 | 75 | first pass |
+| useful gifts for women | 269 | useful gifts for women age 30, useful gifts for women beauty, useful gifts for women's hair |
+| useful gifts for men | 261 | good gifts for men for christmas, useful gifts for men and woman, useful gifts for men boss, useful gifts for men computer, useful gifts for men garage |
+| valentines gifts for him unique | 139 | first pass |
+| valentines gifts for her unique | 122 | first pass |
+| valentines gifts for mom | 108 | first pass |
+| valentines gifts for coworkers | 155 | first pass |

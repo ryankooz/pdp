@@ -1,0 +1,75 @@
+{
+ "run": 351,
+ "rows": [
+  {
+   "seed": "underrated amazon products",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "problem solving products",
+   "count": 90,
+   "new": []
+  },
+  {
+   "seed": "home products that make life easier",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "smart home gadgets cheap",
+   "count": 67,
+   "new": []
+  },
+  {
+   "seed": "gifts under 50 that look expensive",
+   "count": 8,
+   "new": []
+  },
+  {
+   "seed": "luxury gifts under 100",
+   "count": 75,
+   "new": []
+  },
+  {
+   "seed": "useful gifts for women",
+   "count": 269,
+   "new": [
+    "useful gifts for women age 30",
+    "useful gifts for women beauty",
+    "useful gifts for women's hair"
+   ]
+  },
+  {
+   "seed": "useful gifts for men",
+   "count": 261,
+   "new": [
+    "good gifts for men for christmas",
+    "useful gifts for men and woman",
+    "useful gifts for men boss",
+    "useful gifts for men computer",
+    "useful gifts for men garage"
+   ]
+  },
+  {
+   "seed": "valentines gifts for him unique",
+   "count": 139,
+   "new": []
+  },
+  {
+   "seed": "valentines gifts for her unique",
+   "count": 122,
+   "new": []
+  },
+  {
+   "seed": "valentines gifts for mom",
+   "count": 108,
+   "new": []
+  },
+  {
+   "seed": "valentines gifts for coworkers",
+   "count": 155,
+   "new": []
+  }
+ ]
+}

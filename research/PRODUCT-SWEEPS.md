@@ -6747,3 +6747,37 @@
 | father of the bride gifts | 141 | father of the bride gifts frame, father of the bride gifts gold |
 | wedding welcome bags | 191 | — |
 | wedding favors for guests | 172 | wedding favors for guests bulk 100 pride and prejudice vibe, wedding favors for guests catholic, wedding favors for guests mint to be, wedding favors for guests sweets |
+
+## Sweep 398 (2026-12-15 21:24 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| first home gifts | 199 | first pass |
+| first home ornament | 213 | first pass |
+| new home gifts for couple | 36 | first pass |
+| housewarming basket | 108 | first pass |
+| new homeowner gifts | 62 | first pass |
+| closing day gifts | 30 | first pass |
+| first apartment gifts | 105 | first pass |
+| first apartment essentials | 192 | first pass |
+| housewarming gifts for men | 84 | first pass |
+| house shaped ornament | 21 | first pass |
+| our first home sign | 48 | first pass |
+| new house keychain | 25 | first pass |
+
+## Sweep 399 (2026-12-15 21:27 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| newlywed gifts | 219 | newlywed gifts for men |
+| pregnancy announcement ideas | 200 | first pass |
+| gender reveal ideas | 202 | first pass |
+| pregnancy gifts for first time moms | 72 | first pass |
+| push present | 214 | push present for sister new mom |
+| baby milestone | 329 | baby milestone animal, baby milestone fram, baby milestone journals pregnancy to 18 years old, baby milestone keepsake prints, baby milestone signs and blanket |
+| new dad survival kit | 43 | first pass |
+| baby shower gifts for dad | 51 | first pass |
+| breastfeeding must haves | 28 | first pass |
+| baby memory book | 303 | baby memory book and photo album, baby memory book for mom, baby memory book noahs ark, baby memory book with prompts first year |
+| baby handprint kit | 137 | first pass |
+| big sister gifts | 174 | big sister gifts for women |

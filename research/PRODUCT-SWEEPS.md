@@ -2990,3 +2990,37 @@
 | snow cone machine | 274 | first pass |
 | chocolate fountain | 309 | first pass |
 | fondue set | 309 | first pass |
+
+## Sweep 177 (2026-12-15 08:44 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| kids summer toys | 78 | first pass |
+| water toys for kids | 183 | first pass |
+| backyard toys for kids | 180 | first pass |
+| bubble machine | 346 | first pass |
+| sidewalk chalk | 343 | first pass |
+| kites for kids | 215 | first pass |
+| kids pool | 304 | first pass |
+| electric water gun | 273 | first pass |
+| kids fishing pole | 308 | first pass |
+| bug catching kit | 168 | first pass |
+| nature explorer kit | 38 | first pass |
+| kids binoculars | 289 | first pass |
+
+## Sweep 178 (2026-12-15 08:47 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| kids walkie talkies | 286 | first pass |
+| rock painting kit | 192 | first pass |
+| kids gardening kit | 155 | first pass |
+| kids camping gear | 124 | first pass |
+| hot pot | 380 | hot pot brooklyn, hot pot memphis |
+| rice cooker | 361 | first pass |
+| egg cooker | 332 | first pass |
+| gifts for men who have everything | 158 | first pass |
+| mens gadgets | 253 | first pass |
+| edc gear | 209 | first pass |
+| multitool | 343 | first pass |
+| pocket knife alternative | 16 | first pass |

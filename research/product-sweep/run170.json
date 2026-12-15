@@ -1,0 +1,65 @@
+{
+ "run": 170,
+ "rows": [
+  {
+   "seed": "clip in hair extensions",
+   "count": 358,
+   "new": []
+  },
+  {
+   "seed": "hair wax stick",
+   "count": 328,
+   "new": []
+  },
+  {
+   "seed": "travel makeup bag",
+   "count": 325,
+   "new": []
+  },
+  {
+   "seed": "jewelry travel case",
+   "count": 313,
+   "new": []
+  },
+  {
+   "seed": "lip oil",
+   "count": 325,
+   "new": []
+  },
+  {
+   "seed": "pizza oven",
+   "count": 344,
+   "new": []
+  },
+  {
+   "seed": "cast iron",
+   "count": 328,
+   "new": []
+  },
+  {
+   "seed": "grill accessories",
+   "count": 297,
+   "new": []
+  },
+  {
+   "seed": "smoker accessories",
+   "count": 301,
+   "new": []
+  },
+  {
+   "seed": "meat thermometer",
+   "count": 353,
+   "new": []
+  },
+  {
+   "seed": "cocktail smoker",
+   "count": 294,
+   "new": []
+  },
+  {
+   "seed": "whiskey stones",
+   "count": 261,
+   "new": []
+  }
+ ]
+}

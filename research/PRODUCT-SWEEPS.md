@@ -2854,3 +2854,37 @@
 | food storage | 347 | first pass |
 | vacuum sealer | 350 | first pass |
 | sous vide | 377 | sous vide prime rib roast |
+
+## Sweep 169 (2026-12-15 08:18 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| scalp massager shampoo brush | 96 | first pass |
+| makeup mirror with lights | 309 | first pass |
+| nail drill kit | 211 | first pass |
+| gel nail kit at home | 116 | first pass |
+| lash lift kit | 315 | first pass |
+| hair straightener brush | 328 | first pass |
+| hair towel wrap | 319 | first pass |
+| body scrubber | 333 | first pass |
+| electric foot file | 243 | first pass |
+| manicure set | 333 | first pass |
+| brow stamp | 263 | first pass |
+| self tanner mitt | 155 | first pass |
+
+## Sweep 170 (2026-12-15 08:21 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| clip in hair extensions | 358 | first pass |
+| hair wax stick | 328 | first pass |
+| travel makeup bag | 325 | first pass |
+| jewelry travel case | 313 | first pass |
+| lip oil | 325 | first pass |
+| pizza oven | 344 | first pass |
+| cast iron | 328 | first pass |
+| grill accessories | 297 | first pass |
+| smoker accessories | 301 | first pass |
+| meat thermometer | 353 | first pass |
+| cocktail smoker | 294 | first pass |
+| whiskey stones | 261 | first pass |

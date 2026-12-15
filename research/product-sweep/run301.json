@@ -1,0 +1,133 @@
+{
+ "run": 301,
+ "rows": [
+  {
+   "seed": "car interior cleaner",
+   "count": 297,
+   "new": [
+    "car interior cleaner and air freshener",
+    "car interior cleaner conditioner",
+    "car interior cleaner crumbs",
+    "car interior cleaner detailer",
+    "car interior cleaner kit armor all",
+    "car interior cleaner kit window",
+    "car interior cleaner squishy"
+   ]
+  },
+  {
+   "seed": "headlight restoration",
+   "count": 321,
+   "new": [
+    "drill powered headlight restoration system",
+    "headlight restoration armor all",
+    "headlight restoration clear coat wipes",
+    "headlight restoration finish",
+    "headlight restoration lamp",
+    "headlight restoration polisher",
+    "headlight restoration prep liquid",
+    "headlight restoration wipes turtle wax"
+   ]
+  },
+  {
+   "seed": "scratch remover car",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "pet hair car",
+   "count": 136,
+   "new": [
+    "pet hair care kit"
+   ]
+  },
+  {
+   "seed": "car seat stain",
+   "count": 132,
+   "new": [
+    "car seat stain remover kit"
+   ]
+  },
+  {
+   "seed": "sticky residue remover",
+   "count": 160,
+   "new": [
+    "sticker residue remover for car glass",
+    "sticker residue remover for clothes"
+   ]
+  },
+  {
+   "seed": "rust remover",
+   "count": 297,
+   "new": [
+    "rust remover and chain cleaner",
+    "rust remover and lubricant",
+    "rust remover car kit",
+    "rust remover gel for automotive",
+    "rust remover hot tub",
+    "rust remover metal polish",
+    "rust remover spray for tools",
+    "rust remover spray paint"
+   ]
+  },
+  {
+   "seed": "silver polish",
+   "count": 337,
+   "new": [
+    "liquid silver polish for jewelry",
+    "silver polish bottle",
+    "silver polish brasso",
+    "silver polish gentle",
+    "silver polish glitter",
+    "silver polish gloves for silverware",
+    "silver polish gloves mitts",
+    "silver polish gloves spray",
+    "silver polish music",
+    "silver polish spray for jewelry",
+    "silver polish wadding",
+    "silver polisher buffer"
+   ]
+  },
+  {
+   "seed": "jewelry cleaner",
+   "count": 353,
+   "new": [
+    "jewelry cleaner dazzle drops",
+    "jewelry cleaner for tarnished jewelry",
+    "jewelry cleaner gift",
+    "jewelry cleaner hourglass",
+    "jewelry cleaner organic",
+    "jewelry cleaner orn",
+    "jewelry cleaner pad",
+    "jewelry cleaner white gold",
+    "jewelry cleaner wipes for all jewelry"
+   ]
+  },
+  {
+   "seed": "sneaker cleaner",
+   "count": 295,
+   "new": [
+    "sneaker cleaner and waterproof kit",
+    "sneaker cleaner cloth",
+    "sneaker cleaner grandmas secret",
+    "sneaker cleaner individually wrapped",
+    "sneaker cleaner kit for men",
+    "sneaker cleaner kit jason markk",
+    "sneaker cleaner kit with case",
+    "sneaker cleaner oads",
+    "sneaker cleaner stick",
+    "sneaker cleaner white shoes wipes",
+    "sneakerasers instant sneaker cleaner"
+   ]
+  },
+  {
+   "seed": "white shoes cleaner",
+   "count": 185,
+   "new": []
+  },
+  {
+   "seed": "how to stop dog from",
+   "count": 199,
+   "new": []
+  }
+ ]
+}

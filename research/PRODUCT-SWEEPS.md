@@ -5081,3 +5081,37 @@
 | grout cleaner | 322 | grout cleaner bathroom tile, grout cleaner brush for shower tile, grout cleaner brush for tile floors, grout cleaner clr, grout cleaner goo, grout cleaner machine steamer, grout cleaner pens for tile, grout cleaner rmr, grout cleaner shower tile, grout cleaner with handle |
 | drain clog remover | 334 | drain clog remover bulb, drain clog remover commercial, drain clog remover packets, drain clog remover tool toilet, drain clog remover walk in shower |
 | garbage disposal cleaner | 286 | garbage disposal cleaner and deodorizer septic safe, garbage disposal cleaner bags, garbage disposal cleaner deodorizer tablets - 24 pack, new, garbage disposal cleaner drops lemon, garbage disposal cleaner green gobbler, garbage disposal cleaner liquid kitchen, garbage disposal cleaner pearls |
+
+## Sweep 300 (2026-12-15 15:45 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| employee appreciation gifts bulk | 157 | first pass |
+| gifts for clients christmas | 99 | first pass |
+| customer appreciation gifts | 77 | first pass |
+| mortgage lender gifts | 24 | first pass |
+| salon client gifts | 21 | first pass |
+| gifts for staff | 271 | first pass |
+| coworker gifts bulk | 105 | first pass |
+| team gifts | 273 | first pass |
+| dishwasher cleaner | 322 | dishwasher cleaner bacteria, dishwasher cleaner for clogs, dishwasher cleaner samsung, dishwasher cleaner strong, dishwasher cleaner tablets natural |
+| microwave cleaner | 257 | microwave cleaner for inside sponge, microwave cleaner stain remover, microwave cleaner steamer dragon, microwave cleaner tabs, steam microwave cleaner |
+| stove top cleaner | 250 | glass stove top cleaner for electric stove, glass stove top cleaner paste, stove top cleaner soft scrub |
+| glass cleaner streak free | 103 | first pass |
+
+## Sweep 301 (2026-12-15 15:48 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| car interior cleaner | 297 | car interior cleaner and air freshener, car interior cleaner conditioner, car interior cleaner crumbs, car interior cleaner detailer, car interior cleaner kit armor all, car interior cleaner kit window, car interior cleaner squishy |
+| headlight restoration | 321 | drill powered headlight restoration system, headlight restoration armor all, headlight restoration clear coat wipes, headlight restoration finish, headlight restoration lamp, headlight restoration polisher, headlight restoration prep liquid, headlight restoration wipes turtle wax |
+| scratch remover car | 192 | first pass |
+| pet hair car | 136 | pet hair care kit |
+| car seat stain | 132 | car seat stain remover kit |
+| sticky residue remover | 160 | sticker residue remover for car glass, sticker residue remover for clothes |
+| rust remover | 297 | rust remover and chain cleaner, rust remover and lubricant, rust remover car kit, rust remover gel for automotive, rust remover hot tub, rust remover metal polish, rust remover spray for tools, rust remover spray paint |
+| silver polish | 337 | liquid silver polish for jewelry, silver polish bottle, silver polish brasso, silver polish gentle, silver polish glitter, silver polish gloves for silverware, silver polish gloves mitts, silver polish gloves spray, silver polish music, silver polish spray for jewelry, silver polish wadding, silver polisher buffer |
+| jewelry cleaner | 353 | jewelry cleaner dazzle drops, jewelry cleaner for tarnished jewelry, jewelry cleaner gift, jewelry cleaner hourglass, jewelry cleaner organic, jewelry cleaner orn, jewelry cleaner pad, jewelry cleaner white gold, jewelry cleaner wipes for all jewelry |
+| sneaker cleaner | 295 | sneaker cleaner and waterproof kit, sneaker cleaner cloth, sneaker cleaner grandmas secret, sneaker cleaner individually wrapped, sneaker cleaner kit for men, sneaker cleaner kit jason markk, sneaker cleaner kit with case, sneaker cleaner oads, sneaker cleaner stick, sneaker cleaner white shoes wipes, sneakerasers instant sneaker cleaner |
+| white shoes cleaner | 185 | first pass |
+| how to stop dog from | 199 | first pass |

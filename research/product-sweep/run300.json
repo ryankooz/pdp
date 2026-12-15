@@ -1,0 +1,81 @@
+{
+ "run": 300,
+ "rows": [
+  {
+   "seed": "employee appreciation gifts bulk",
+   "count": 157,
+   "new": []
+  },
+  {
+   "seed": "gifts for clients christmas",
+   "count": 99,
+   "new": []
+  },
+  {
+   "seed": "customer appreciation gifts",
+   "count": 77,
+   "new": []
+  },
+  {
+   "seed": "mortgage lender gifts",
+   "count": 24,
+   "new": []
+  },
+  {
+   "seed": "salon client gifts",
+   "count": 21,
+   "new": []
+  },
+  {
+   "seed": "gifts for staff",
+   "count": 271,
+   "new": []
+  },
+  {
+   "seed": "coworker gifts bulk",
+   "count": 105,
+   "new": []
+  },
+  {
+   "seed": "team gifts",
+   "count": 273,
+   "new": []
+  },
+  {
+   "seed": "dishwasher cleaner",
+   "count": 322,
+   "new": [
+    "dishwasher cleaner bacteria",
+    "dishwasher cleaner for clogs",
+    "dishwasher cleaner samsung",
+    "dishwasher cleaner strong",
+    "dishwasher cleaner tablets natural"
+   ]
+  },
+  {
+   "seed": "microwave cleaner",
+   "count": 257,
+   "new": [
+    "microwave cleaner for inside sponge",
+    "microwave cleaner stain remover",
+    "microwave cleaner steamer dragon",
+    "microwave cleaner tabs",
+    "steam microwave cleaner"
+   ]
+  },
+  {
+   "seed": "stove top cleaner",
+   "count": 250,
+   "new": [
+    "glass stove top cleaner for electric stove",
+    "glass stove top cleaner paste",
+    "stove top cleaner soft scrub"
+   ]
+  },
+  {
+   "seed": "glass cleaner streak free",
+   "count": 103,
+   "new": []
+  }
+ ]
+}

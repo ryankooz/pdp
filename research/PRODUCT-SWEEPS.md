@@ -3789,3 +3789,37 @@
 | card games for adults | 298 | card games for adults for 2 or more, card games for adults for 5.00, card games for adults niche, card games for adults stocking stuffer |
 | drinking games | 295 | drinking games gambling, drinking games gay, drinking games gift, drinking games go fish, drinking games guys |
 | party games | 342 | party games dice, party games dnd, party games draw |
+
+## Sweep 224 (2026-12-15 11:25 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| things to do when bored at home | 162 | first pass |
+| hobbies for women | 198 | first pass |
+| hobbies for men | 189 | first pass |
+| hobbies to try | 196 | first pass |
+| new hobby ideas | 33 | first pass |
+| diy kit for adults | 127 | first pass |
+| craft kits for adults | 309 | first pass |
+| painting kit for adults | 176 | first pass |
+| pottery kit | 246 | first pass |
+| air dry clay kit | 300 | first pass |
+| candle making kit | 322 | first pass |
+| soap making kit | 299 | first pass |
+
+## Sweep 225 (2026-12-15 11:28 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| resin kit | 313 | first pass |
+| punch needle kit | 357 | first pass |
+| needle felting kit | 322 | first pass |
+| latch hook kit | 342 | first pass |
+| miniature kit | 351 | first pass |
+| book nook kit | 310 | first pass |
+| outdoor games | 320 | outdoor games indoor, outdoor games small, outdoor games small space, outdoor games with a net |
+| yard games | 286 | yard games mids |
+| cornhole | 319 | cornhole indoor adult, cornhole inserts, cornhole level |
+| giant jenga | 290 | — |
+| pickleball paddle | 348 | pickleball paddle ball grabber, pickleball paddle kobo |
+| pickleball set | 296 | first pass |

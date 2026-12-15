@@ -1,0 +1,65 @@
+{
+ "run": 224,
+ "rows": [
+  {
+   "seed": "things to do when bored at home",
+   "count": 162,
+   "new": []
+  },
+  {
+   "seed": "hobbies for women",
+   "count": 198,
+   "new": []
+  },
+  {
+   "seed": "hobbies for men",
+   "count": 189,
+   "new": []
+  },
+  {
+   "seed": "hobbies to try",
+   "count": 196,
+   "new": []
+  },
+  {
+   "seed": "new hobby ideas",
+   "count": 33,
+   "new": []
+  },
+  {
+   "seed": "diy kit for adults",
+   "count": 127,
+   "new": []
+  },
+  {
+   "seed": "craft kits for adults",
+   "count": 309,
+   "new": []
+  },
+  {
+   "seed": "painting kit for adults",
+   "count": 176,
+   "new": []
+  },
+  {
+   "seed": "pottery kit",
+   "count": 246,
+   "new": []
+  },
+  {
+   "seed": "air dry clay kit",
+   "count": 300,
+   "new": []
+  },
+  {
+   "seed": "candle making kit",
+   "count": 322,
+   "new": []
+  },
+  {
+   "seed": "soap making kit",
+   "count": 299,
+   "new": []
+  }
+ ]
+}

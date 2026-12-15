@@ -1,0 +1,79 @@
+{
+ "run": 225,
+ "rows": [
+  {
+   "seed": "resin kit",
+   "count": 313,
+   "new": []
+  },
+  {
+   "seed": "punch needle kit",
+   "count": 357,
+   "new": []
+  },
+  {
+   "seed": "needle felting kit",
+   "count": 322,
+   "new": []
+  },
+  {
+   "seed": "latch hook kit",
+   "count": 342,
+   "new": []
+  },
+  {
+   "seed": "miniature kit",
+   "count": 351,
+   "new": []
+  },
+  {
+   "seed": "book nook kit",
+   "count": 310,
+   "new": []
+  },
+  {
+   "seed": "outdoor games",
+   "count": 320,
+   "new": [
+    "outdoor games indoor",
+    "outdoor games small",
+    "outdoor games small space",
+    "outdoor games with a net"
+   ]
+  },
+  {
+   "seed": "yard games",
+   "count": 286,
+   "new": [
+    "yard games mids"
+   ]
+  },
+  {
+   "seed": "cornhole",
+   "count": 319,
+   "new": [
+    "cornhole indoor adult",
+    "cornhole inserts",
+    "cornhole level"
+   ]
+  },
+  {
+   "seed": "giant jenga",
+   "count": 290,
+   "new": []
+  },
+  {
+   "seed": "pickleball paddle",
+   "count": 348,
+   "new": [
+    "pickleball paddle ball grabber",
+    "pickleball paddle kobo"
+   ]
+  },
+  {
+   "seed": "pickleball set",
+   "count": 296,
+   "new": []
+  }
+ ]
+}

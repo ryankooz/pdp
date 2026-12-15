@@ -2786,3 +2786,37 @@
 | ice maker | 333 | first pass |
 | cold brew maker | 262 | first pass |
 | milk frother | 337 | first pass |
+
+## Sweep 165 (2026-12-15 08:04 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| super bowl party ideas | 128 | first pass |
+| super bowl party supplies | 58 | first pass |
+| game day decor | 58 | first pass |
+| january home reset | 1 | first pass |
+| new year organization | 19 | first pass |
+| winter blues | 266 | first pass |
+| cozy winter activities | 78 | first pass |
+| winter date ideas | 190 | first pass |
+| snow day activities for kids | 128 | first pass |
+| indoor activities for adults | 191 | first pass |
+| valentines classroom gifts | 46 | first pass |
+| presidents day sale | 196 | first pass |
+
+## Sweep 166 (2026-12-15 08:08 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| tax refund purchases | 118 | first pass |
+| spring break ideas | 194 | first pass |
+| march madness party | 84 | first pass |
+| mardi gras decor | 208 | first pass |
+| lunar new year decor | 212 | first pass |
+| leap year | 237 | first pass |
+| winter wedding | 338 | first pass |
+| ski gifts | 185 | first pass |
+| matcha set | 350 | first pass |
+| tea infuser | 331 | first pass |
+| spice organizer | 313 | first pass |
+| knife sharpener | 347 | knife sharpener reviews |

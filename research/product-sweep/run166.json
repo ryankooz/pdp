@@ -1,0 +1,67 @@
+{
+ "run": 166,
+ "rows": [
+  {
+   "seed": "tax refund purchases",
+   "count": 118,
+   "new": []
+  },
+  {
+   "seed": "spring break ideas",
+   "count": 194,
+   "new": []
+  },
+  {
+   "seed": "march madness party",
+   "count": 84,
+   "new": []
+  },
+  {
+   "seed": "mardi gras decor",
+   "count": 208,
+   "new": []
+  },
+  {
+   "seed": "lunar new year decor",
+   "count": 212,
+   "new": []
+  },
+  {
+   "seed": "leap year",
+   "count": 237,
+   "new": []
+  },
+  {
+   "seed": "winter wedding",
+   "count": 338,
+   "new": []
+  },
+  {
+   "seed": "ski gifts",
+   "count": 185,
+   "new": []
+  },
+  {
+   "seed": "matcha set",
+   "count": 350,
+   "new": []
+  },
+  {
+   "seed": "tea infuser",
+   "count": 331,
+   "new": []
+  },
+  {
+   "seed": "spice organizer",
+   "count": 313,
+   "new": []
+  },
+  {
+   "seed": "knife sharpener",
+   "count": 347,
+   "new": [
+    "knife sharpener reviews"
+   ]
+  }
+ ]
+}

@@ -6407,3 +6407,37 @@
 | best selling products 2026 | 79 | first pass |
 | new inventions 2026 | 32 | — |
 | new gadgets 2026 | 121 | — |
+
+## Sweep 378 (2026-12-15 20:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| 90s kid gifts | 24 | first pass |
+| 80s gifts | 154 | first pass |
+| nostalgic gifts for adults | 26 | first pass |
+| childhood toys for adults | 16 | first pass |
+| 90s nostalgia | 317 | first pass |
+| 80s nostalgia | 215 | first pass |
+| millennial gifts | 124 | first pass |
+| gen x gifts | 44 | first pass |
+| retro toys | 259 | first pass |
+| vintage toys for adults | 26 | first pass |
+| old school gifts | 123 | first pass |
+| back in my day gifts | 6 | first pass |
+
+## Sweep 379 (2026-12-15 20:19 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| 2026 must haves | 172 | womens fall 2026 must haves |
+| 2027 trends | 205 | 2027 design trends interior, 2027 jewellery trends, 2027 ka trend, 2027 sunglasses trends female, 2027 trendy planner weekly and monthly |
+| trending hobbies 2026 | 12 | first pass |
+| trending pets products | 15 | first pass |
+| trending beauty tools | 71 | first pass |
+| trending fitness products | 29 | first pass |
+| trending car accessories | 72 | first pass |
+| trending travel products | 7 | first pass |
+| how to prevent | 232 | how to prevent and treat cancer with natural medicine, how to prevent monster attacks, how to prevent nicole from dying gta 6 |
+| how to protect | 230 | how to protect a torn calf muscle, how to protect accounts from ai, how to protect against ai cyber attacks, how to protect blueberry bushes in winter, how to protect my bank account from ai, how to protect potted plants in winter, how to protect your home, how to protect your life savings from nursing homes |
+| how to make last longer | 88 | how to make for hard boiled eggs, how to make herbs last longer, how to make herbs last longer in fridge, how to make your hair stay fresh for longer |
+| how to keep from | 192 | first pass |

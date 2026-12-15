@@ -261,3 +261,15 @@ The framework the user pasted on Dec 14, kept as a reference. Pick a desire firs
 | Cotton candy or snow cone machine for kids' parties | Fun (13), parent pride | **Summer: launch May** | "cotton candy machine at home / and kit / accessories set", "snow cone machine and flavors / for kids" | **Watch only.** Fun video, but sugar and syrups are food items, and machines get returned. |
 | Kids nature explorer kit (binoculars, compass, magnifier, flashlight, bug catcher, field guide, backpack) | Parent guilt about screens (12), kid curiosity (8) | **Spring/summer: launch Mar–Apr**; Easter basket | "kids binoculars and compass / and flashlight / and magnifying glass / and walkie talkie / camo", "nature explorer kit for kids 3-5 / 8-12 / toddler", "bug catching kit complete set / and vacuum" | A screen-free, outdoor adventure angle. Bundles several cheap items into $35–50. Good Easter-basket filler. |
 | Kids fishing pole + tackle box combo (with backpack) | Parent pride (14), dad and grandpa nostalgia (9) | **Father's Day and summer: launch May** | "kids fishing pole and tackle box set / and tackle box combo / backpack / ages 3-5 / ages 5-8" | "Grandpa's first fishing trip with the grandkids" ad angle. Light, collapsible poles. $30–45. |
+
+## Meta Ad Library proof check (Dec 15, 08:51 UTC): the library loaded this time
+
+"bridesmaid proposal box" (US, active): 14 ads captured.
+- **Pretty Robes** (prettyrobes.com/collections/bridesmaid-proposal-boxes): 4 image ads, all started **Dec 4, 2026**. The hook is emotional, about the friendship: "She's been there through the heartbreaks, the late-night calls, and every little milestone…"
+- **Homebodii**: a video ad started **Dec 10, 2026**. "Make the 'will you be my bridesmaid?' moment unforgettable."
+- **Beyond Engravables** (Etsy): started Nov 25, 2026. A personalized white magnetic box with raised acrylic names.
+- **Evermore Box** (Etsy): carousel, started Sep 15, 2026. "Luxury Bridesmaid Proposal Boxes."
+- Alibaba is advertising wholesale proposal-box packaging, a sign that sellers are stocking up.
+- What it means: several stores started new ads in the last 2 weeks, which matches the December engagement peak. **This confirms the bridesmaid box pick and its timing.** The ad count is still small, so the market isn't crowded on Meta yet.
+
+Checked right after: "groomsmen proposal box", "long distance touch bracelets" and "automatic pill dispenser" each returned 0. That's either no active ads or the block came back; it's unclear. The container restarted during the check.

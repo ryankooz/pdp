@@ -3024,3 +3024,20 @@
 | edc gear | 209 | first pass |
 | multitool | 343 | first pass |
 | pocket knife alternative | 16 | first pass |
+
+## Sweep 179 (2026-12-15 08:51 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| stanley alternative | 132 | first pass |
+| dyson alternative | 193 | first pass |
+| ninja creami alternative | 87 | first pass |
+| yeti alternative | 141 | first pass |
+| owala alternative | 41 | first pass |
+| belt bag alternative | 76 | first pass |
+| ugg alternative | 145 | first pass |
+| airwrap alternative | 135 | first pass |
+| roomba alternative | 44 | first pass |
+| kitchenaid alternative | 74 | first pass |
+| nespresso alternative | 170 | first pass |
+| ring doorbell alternative | 75 | first pass |

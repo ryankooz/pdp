@@ -1,0 +1,65 @@
+{
+ "run": 179,
+ "rows": [
+  {
+   "seed": "stanley alternative",
+   "count": 132,
+   "new": []
+  },
+  {
+   "seed": "dyson alternative",
+   "count": 193,
+   "new": []
+  },
+  {
+   "seed": "ninja creami alternative",
+   "count": 87,
+   "new": []
+  },
+  {
+   "seed": "yeti alternative",
+   "count": 141,
+   "new": []
+  },
+  {
+   "seed": "owala alternative",
+   "count": 41,
+   "new": []
+  },
+  {
+   "seed": "belt bag alternative",
+   "count": 76,
+   "new": []
+  },
+  {
+   "seed": "ugg alternative",
+   "count": 145,
+   "new": []
+  },
+  {
+   "seed": "airwrap alternative",
+   "count": 135,
+   "new": []
+  },
+  {
+   "seed": "roomba alternative",
+   "count": 44,
+   "new": []
+  },
+  {
+   "seed": "kitchenaid alternative",
+   "count": 74,
+   "new": []
+  },
+  {
+   "seed": "nespresso alternative",
+   "count": 170,
+   "new": []
+  },
+  {
+   "seed": "ring doorbell alternative",
+   "count": 75,
+   "new": []
+  }
+ ]
+}

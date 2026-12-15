@@ -5115,3 +5115,37 @@
 | sneaker cleaner | 295 | sneaker cleaner and waterproof kit, sneaker cleaner cloth, sneaker cleaner grandmas secret, sneaker cleaner individually wrapped, sneaker cleaner kit for men, sneaker cleaner kit jason markk, sneaker cleaner kit with case, sneaker cleaner oads, sneaker cleaner stick, sneaker cleaner white shoes wipes, sneakerasers instant sneaker cleaner |
 | white shoes cleaner | 185 | first pass |
 | how to stop dog from | 199 | first pass |
+
+## Sweep 302 (2026-12-15 15:51 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| emotional support pickle | 195 | first pass |
+| emotional support gifts | 56 | first pass |
+| crochet emotional support | 238 | first pass |
+| positive potato | 314 | first pass |
+| pocket hug | 327 | first pass |
+| desk buddy | 287 | first pass |
+| worry pet | 129 | first pass |
+| office desk toys | 164 | first pass |
+| funny office gifts | 182 | first pass |
+| motivational plush | 24 | first pass |
+| employee appreciation day | 199 | first pass |
+| how to keep cat from | 192 | first pass |
+
+## Sweep 303 (2026-12-15 15:55 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to stop snoring partner | 47 | first pass |
+| how to keep house warm | 137 | first pass |
+| how to keep feet warm | 156 | first pass |
+| how to stop condensation | 178 | first pass |
+| how to keep bugs out | 177 | first pass |
+| how to get rid of fruit flies | 192 | first pass |
+| how to stop mice | 187 | first pass |
+| how to keep deer out of garden | 109 | first pass |
+| how to keep squirrels away | 178 | first pass |
+| how to stop neighbors noise | 56 | first pass |
+| how to sleep better | 192 | first pass |
+| how to stop phone addiction | 169 | how to stop addiction medicine |

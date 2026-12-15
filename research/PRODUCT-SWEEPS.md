@@ -2106,3 +2106,54 @@
 | dog poop bag holder | 313 | first pass |
 | cat water fountain | 340 | first pass |
 | cat litter mat | 327 | first pass |
+
+## Sweep 125 (2026-12-15 05:52 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for women over 60 | 113 | first pass |
+| gifts for women over 50 | 154 | first pass |
+| must haves for women over 50 | 5 | first pass |
+| gadgets for women over 50 | 55 | first pass |
+| gifts for men over 60 | 65 | first pass |
+| gifts for 70 year old woman | 135 | first pass |
+| gifts for 90 year old | 145 | first pass |
+| gifts for elderly mom | 86 | first pass |
+| gifts for elderly dad | 84 | first pass |
+| gifts for grandparents who have everything | 59 | first pass |
+| gifts for great grandma | 185 | first pass |
+| gifts for assisted living | 97 | first pass |
+
+## Sweep 126 (2026-12-15 05:55 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for someone with arthritis | 48 | first pass |
+| gifts for someone with dementia | 76 | first pass |
+| gifts for someone recovering from surgery | 124 | first pass |
+| gifts for someone going through chemo | 78 | first pass |
+| gifts for someone who lost a pet | 92 | first pass |
+| gifts for empty nesters | 28 | first pass |
+| gifts for retirees who have everything | 16 | first pass |
+| gifts for new retirees | 20 | first pass |
+| cat window perch | 297 | first pass |
+| bird feeder | 338 | first pass |
+| hummingbird feeder | 341 | first pass |
+| squirrel proof | 298 | first pass |
+
+## Sweep 127 (2026-12-15 05:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| garden kneeler | 248 | first pass |
+| garden tools for women | 154 | first pass |
+| raised garden bed | 333 | first pass |
+| compost bin | 354 | first pass |
+| herb garden kit | 195 | first pass |
+| mushroom grow kit | 216 | first pass |
+| terrarium kit | 286 | first pass |
+| bonsai kit | 229 | first pass |
+| paint by numbers adults | 242 | first pass |
+| diamond painting | 320 | first pass |
+| puzzle board | 331 | first pass |
+| reading light | 337 | first pass |

@@ -1,0 +1,65 @@
+{
+ "run": 125,
+ "rows": [
+  {
+   "seed": "gifts for women over 60",
+   "count": 113,
+   "new": []
+  },
+  {
+   "seed": "gifts for women over 50",
+   "count": 154,
+   "new": []
+  },
+  {
+   "seed": "must haves for women over 50",
+   "count": 5,
+   "new": []
+  },
+  {
+   "seed": "gadgets for women over 50",
+   "count": 55,
+   "new": []
+  },
+  {
+   "seed": "gifts for men over 60",
+   "count": 65,
+   "new": []
+  },
+  {
+   "seed": "gifts for 70 year old woman",
+   "count": 135,
+   "new": []
+  },
+  {
+   "seed": "gifts for 90 year old",
+   "count": 145,
+   "new": []
+  },
+  {
+   "seed": "gifts for elderly mom",
+   "count": 86,
+   "new": []
+  },
+  {
+   "seed": "gifts for elderly dad",
+   "count": 84,
+   "new": []
+  },
+  {
+   "seed": "gifts for grandparents who have everything",
+   "count": 59,
+   "new": []
+  },
+  {
+   "seed": "gifts for great grandma",
+   "count": 185,
+   "new": []
+  },
+  {
+   "seed": "gifts for assisted living",
+   "count": 97,
+   "new": []
+  }
+ ]
+}

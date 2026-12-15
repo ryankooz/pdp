@@ -5829,3 +5829,37 @@
 | gifts for gym lovers men | 29 | first pass |
 | gifts for coffee lovers men | 19 | gifts for coffee lovers men pods |
 | gifts for men who like to cook | 114 | — |
+
+## Sweep 344 (2026-12-15 18:19 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| marathon gifts | 179 | first pass |
+| race medal display | 178 | first pass |
+| half marathon gifts | 48 | first pass |
+| gifts for tennis players | 98 | first pass |
+| gifts for cheerleaders | 98 | first pass |
+| gifts for gymnasts | 135 | first pass |
+| gifts for dads who have everything | 108 | gifts for dads who have everything 75 yo |
+| gifts for retired men | 157 | gifts for retired men christmas, gifts for retired men to keep them busy |
+| gifts for husband who has everything | 52 | first pass |
+| gifts for boy moms | 70 | — |
+| gifts for girl moms | 71 | first pass |
+| gifts for twin moms | 23 | gifts for twin moms to be |
+
+## Sweep 345 (2026-12-15 18:22 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for new grandma | 173 | gifts for new grandma sweater |
+| gifts for step mom | 92 | gifts for step mom funny, gifts for step mom who loves to read |
+| gifts for mother in law | 275 | gifts for mother in law cardinal, gifts for mother in law cats, gifts for mother in law christmas massager, gifts for mother in law for xmas, gifts for mother in law grandkids names, gifts for mother in law scarf, gifts for mother in law stocking, gifts for mother in law trump, gifts for mother in law you don't know well |
+| gifts for aunt | 273 | gifts for aunt, gifts for aunt adult, gifts for aunt candle, gifts for aunt in 40s, gifts for aunt like a mom, gifts for aunt s boyfriend, gifts for aunt skull, gifts for aunt tt, gifts for aunt with cancer |
+| gifts for godmother | 116 | — |
+| gifts for nurses week | 79 | first pass |
+| gifts for nicu nurses | 21 | first pass |
+| gifts for labor and delivery nurses | 33 | first pass |
+| gifts for dental assistants | 22 | gifts for dental assistants and hygienist |
+| gifts for vets | 136 | first pass |
+| gifts for hairdressers | 113 | gifts for hairdressers female bling, gifts for hairdressers female candle |
+| gifts for estheticians | 39 | unique gifts for an esthetician |

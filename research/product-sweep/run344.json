@@ -1,0 +1,72 @@
+{
+ "run": 344,
+ "rows": [
+  {
+   "seed": "marathon gifts",
+   "count": 179,
+   "new": []
+  },
+  {
+   "seed": "race medal display",
+   "count": 178,
+   "new": []
+  },
+  {
+   "seed": "half marathon gifts",
+   "count": 48,
+   "new": []
+  },
+  {
+   "seed": "gifts for tennis players",
+   "count": 98,
+   "new": []
+  },
+  {
+   "seed": "gifts for cheerleaders",
+   "count": 98,
+   "new": []
+  },
+  {
+   "seed": "gifts for gymnasts",
+   "count": 135,
+   "new": []
+  },
+  {
+   "seed": "gifts for dads who have everything",
+   "count": 108,
+   "new": [
+    "gifts for dads who have everything 75 yo"
+   ]
+  },
+  {
+   "seed": "gifts for retired men",
+   "count": 157,
+   "new": [
+    "gifts for retired men christmas",
+    "gifts for retired men to keep them busy"
+   ]
+  },
+  {
+   "seed": "gifts for husband who has everything",
+   "count": 52,
+   "new": []
+  },
+  {
+   "seed": "gifts for boy moms",
+   "count": 70,
+   "new": []
+  },
+  {
+   "seed": "gifts for girl moms",
+   "count": 71,
+   "new": []
+  },
+  {
+   "seed": "gifts for twin moms",
+   "count": 23,
+   "new": [
+    "gifts for twin moms to be"
+   ]
+  }
+ ]
+}

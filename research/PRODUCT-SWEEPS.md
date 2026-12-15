@@ -508,3 +508,20 @@
 | bird feeder | 338 | first pass |
 | hummingbird feeder | 341 | first pass |
 | squirrel proof | 298 | first pass |
+
+## Sweep 31 (2026-12-15 00:43 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| garden kneeler | 248 | first pass |
+| garden tools for women | 154 | first pass |
+| raised garden bed | 333 | first pass |
+| compost bin | 354 | first pass |
+| herb garden kit | 195 | first pass |
+| mushroom grow kit | 216 | first pass |
+| terrarium kit | 286 | first pass |
+| bonsai kit | 229 | first pass |
+| paint by numbers adults | 242 | first pass |
+| diamond painting | 320 | first pass |
+| puzzle board | 331 | first pass |
+| reading light | 337 | first pass |

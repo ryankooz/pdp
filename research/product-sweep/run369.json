@@ -1,0 +1,78 @@
+{
+ "run": 369,
+ "rows": [
+  {
+   "seed": "gift for someone who is stressed",
+   "count": 32,
+   "new": [
+    "gift for someone very stressed"
+   ]
+  },
+  {
+   "seed": "gift for someone who is lonely",
+   "count": 4,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who is going through a hard time",
+   "count": 10,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who is pregnant",
+   "count": 64,
+   "new": [
+    "best birthday gift for someone who is pregnant"
+   ]
+  },
+  {
+   "seed": "gift for someone who just had a baby",
+   "count": 44,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who is retiring",
+   "count": 66,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who has a new dog",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who is moving away",
+   "count": 78,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who loves the beach",
+   "count": 34,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who loves coffee",
+   "count": 40,
+   "new": []
+  },
+  {
+   "seed": "gift for someone who loves plants",
+   "count": 37,
+   "new": []
+  },
+  {
+   "seed": "personalized cutting board",
+   "count": 295,
+   "new": [
+    "personalized cutting board abuela",
+    "personalized cutting board beach theme",
+    "personalized cutting board bread",
+    "personalized cutting board circle",
+    "personalized cutting board established",
+    "personalized cutting board king of the grill",
+    "personalized cutting board name",
+    "personalized cutting board simple"
+   ]
+  }
+ ]
+}

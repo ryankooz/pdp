@@ -6237,3 +6237,37 @@
 | gift for someone who works from home | 47 | first pass |
 | gift for someone who travels a lot | 85 | first pass |
 | gift for someone who likes to cook | 122 | gift for someone who likes to cook soup |
+
+## Sweep 368 (2026-12-15 19:42 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gift for someone who loves baking | 77 | first pass |
+| gift for someone who loves gardening | 29 | first pass |
+| gift for someone who loves reading | 68 | first pass |
+| gift for someone who loves cats | 29 | first pass |
+| gift for someone who loves dogs | 30 | first pass |
+| gift for someone who loves travel | 53 | first pass |
+| gift for someone who loves music | 74 | first pass |
+| gift for someone who loves art | 37 | first pass |
+| gift for someone who loves camping | 27 | first pass |
+| gift for someone who likes to read | 69 | first pass |
+| gift for someone who is sick | 60 | first pass |
+| gift for someone who just moved | 74 | first pass |
+
+## Sweep 369 (2026-12-15 19:45 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gift for someone who is stressed | 32 | gift for someone very stressed |
+| gift for someone who is lonely | 4 | first pass |
+| gift for someone who is going through a hard time | 10 | first pass |
+| gift for someone who is pregnant | 64 | best birthday gift for someone who is pregnant |
+| gift for someone who just had a baby | 44 | first pass |
+| gift for someone who is retiring | 66 | first pass |
+| gift for someone who has a new dog | 9 | first pass |
+| gift for someone who is moving away | 78 | first pass |
+| gift for someone who loves the beach | 34 | first pass |
+| gift for someone who loves coffee | 40 | first pass |
+| gift for someone who loves plants | 37 | first pass |
+| personalized cutting board | 295 | personalized cutting board abuela, personalized cutting board beach theme, personalized cutting board bread, personalized cutting board circle, personalized cutting board established, personalized cutting board king of the grill, personalized cutting board name, personalized cutting board simple |

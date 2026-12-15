@@ -5013,3 +5013,37 @@
 | keychain for men | 304 | keychain for men blue long, keychain for men lanyard chevy, keychain for men letter j, keychain for men pack, keychain for men star wars |
 | bedroom gadgets | 219 | bedroom ideas for teen girls |
 | bathroom gadgets | 229 | bathroom accessories store near me, bathroom gadgets clearance sale |
+
+## Sweep 296 (2026-12-15 15:31 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| amazon must haves 2027 | 0 | — |
+| viral gadgets | 130 | first pass |
+| gadgets for women | 246 | first pass |
+| home must haves | 218 | first pass |
+| apartment must haves | 128 | first pass |
+| organization must haves | 63 | first pass |
+| gadgets under 50 | 182 | first pass |
+| shower gadgets | 192 | shower accessories perth, shower gadgets dryer, shower gadgets for hair |
+| shower head filter | 331 | shower head filter attachment college, shower head filter baby pro, shower head filter college, shower head filter everglow, shower head filter hard pressure, shower head filter sparkpod, shower head filter water |
+| shower caddy | 321 | shower caddy adjustable hanging, shower caddy college dorm, shower caddy door, shower caddy dorm room, shower caddy extended, shower caddy gift set, shower caddy tall |
+| toilet gadgets | 207 | first pass |
+| toilet night light | 184 | motion night light for toilet |
+
+## Sweep 297 (2026-12-15 15:34 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| bidet attachment | 296 | bidet attachment adjustable pressure control, bidet attachment line, bidet attachment mounting discs, bidet attachment toilet seat electric |
+| squatty potty | 343 | squatty potty adjustable height, squatty potty funny, squatty potty liquid wipes toilet paper foam, squatty potty original 7 inch white |
+| towel warmer | 334 | keenray towel warmer scent disc, towel warmer cwdoiroi, towel warmer girly, towel warmer infuser, towel warmer looks like fireplace, towel warmer medium size |
+| robe | 373 | rob love island, rob lowe documentary, robe dash cam, robe de chambre pour homme, robe ete femme, robe hanger for door, robe invite mariage, robe jeans pour femme, robe leopard, robe noel, robe of withered boughs, robe one size |
+| heated towel rack | 275 | heated towel rack over the door, heated towel rack stand up, heated towel rack wide |
+| laundry gadgets | 122 | laundry gadgets hand gloves, laundry gadgets machine |
+| laundry basket | 327 | collapsible laundry baskets plastic, laundry basket adult, laundry basket easy to carry downstairs, laundry basket elegant, laundry basket goth, laundry basket inside cabinet, laundry basket jute rope, laundry baskets plastic, quilted laundry basket dogs, small laundry basket |
+| drying rack clothes | 342 | drying rack clothes fan, drying rack clothes foldable gull wings, drying rack clothes foldable space-saving, drying rack clothes for hangers, drying rack clothes freestanding, drying rack clothing cedar, drying rack clothing easy, drying rack clothing leifheit, drying rack clothing oversized |
+| lint remover | 328 | copper lint remover, lint remover ball, lint remover battery, lint remover carpet, lint remover digital, lint remover disposable, lint remover dog hair, lint remover dryer hose, lint remover dryer sheets, lint remover dyson, lint remover electrostatic, lint remover evercare |
+| steamer for clothes | 349 | steamer for clothes at home, steamer for clothes big water tank, steamer for clothes global voltage, steamer for clothes handheld cordless, steamer for clothes newbealer, steamer for clothes not for travel, steamer for clothes on a hanger, steamer for clothes press, steamer for clothes previously bought, steamer for clothes standing professional, steamer for clothes the best, steamer for clothes wide head |
+| iron alternative | 173 | first pass |
+| wrinkle release spray | 300 | wrinkle release spray asian, wrinkle release spray cashmere scent, wrinkle release spray in dryer |

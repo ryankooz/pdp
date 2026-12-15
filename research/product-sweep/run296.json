@@ -1,0 +1,87 @@
+{
+ "run": 296,
+ "rows": [
+  {
+   "seed": "amazon must haves 2027",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "viral gadgets",
+   "count": 130,
+   "new": []
+  },
+  {
+   "seed": "gadgets for women",
+   "count": 246,
+   "new": []
+  },
+  {
+   "seed": "home must haves",
+   "count": 218,
+   "new": []
+  },
+  {
+   "seed": "apartment must haves",
+   "count": 128,
+   "new": []
+  },
+  {
+   "seed": "organization must haves",
+   "count": 63,
+   "new": []
+  },
+  {
+   "seed": "gadgets under 50",
+   "count": 182,
+   "new": []
+  },
+  {
+   "seed": "shower gadgets",
+   "count": 192,
+   "new": [
+    "shower accessories perth",
+    "shower gadgets dryer",
+    "shower gadgets for hair"
+   ]
+  },
+  {
+   "seed": "shower head filter",
+   "count": 331,
+   "new": [
+    "shower head filter attachment college",
+    "shower head filter baby pro",
+    "shower head filter college",
+    "shower head filter everglow",
+    "shower head filter hard pressure",
+    "shower head filter sparkpod",
+    "shower head filter water"
+   ]
+  },
+  {
+   "seed": "shower caddy",
+   "count": 321,
+   "new": [
+    "shower caddy adjustable hanging",
+    "shower caddy college dorm",
+    "shower caddy door",
+    "shower caddy dorm room",
+    "shower caddy extended",
+    "shower caddy gift set",
+    "shower caddy tall"
+   ]
+  },
+  {
+   "seed": "toilet gadgets",
+   "count": 207,
+   "new": []
+  },
+  {
+   "seed": "toilet night light",
+   "count": 184,
+   "new": [
+    "motion night light for toilet"
+   ]
+  }
+ ]
+}

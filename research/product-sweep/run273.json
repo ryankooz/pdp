@@ -1,0 +1,75 @@
+{
+ "run": 273,
+ "rows": [
+  {
+   "seed": "consumable gifts",
+   "count": 151,
+   "new": []
+  },
+  {
+   "seed": "practical gifts",
+   "count": 271,
+   "new": []
+  },
+  {
+   "seed": "gifts under 50",
+   "count": 312,
+   "new": []
+  },
+  {
+   "seed": "gifts under 25",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "last minute gifts",
+   "count": 199,
+   "new": []
+  },
+  {
+   "seed": "gifts that ship fast",
+   "count": 11,
+   "new": []
+  },
+  {
+   "seed": "magnetic buttons",
+   "count": 231,
+   "new": [
+    "magnetic buttons for sweaters",
+    "magnetic buttons sew in",
+    "magnetic buttons with chains"
+   ]
+  },
+  {
+   "seed": "dementia clock",
+   "count": 284,
+   "new": [
+    "dementia clock that automatically sets the date time",
+    "dementia clock with camera hidden"
+   ]
+  },
+  {
+   "seed": "dementia activities",
+   "count": 181,
+   "new": [
+    "dementia activities elderly",
+    "dementia activities for seniors phieley"
+   ]
+  },
+  {
+   "seed": "fidget blanket",
+   "count": 170,
+   "new": []
+  },
+  {
+   "seed": "robotic cat for elderly",
+   "count": 8,
+   "new": []
+  },
+  {
+   "seed": "doll therapy",
+   "count": 118,
+   "new": []
+  }
+ ]
+}

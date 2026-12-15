@@ -4605,3 +4605,37 @@
 | slippers for elderly | 202 | first pass |
 | weighted utensils | 181 | utensils with tines for eating |
 | adaptive clothing | 279 | joe and bella adaptive clothing |
+
+## Sweep 272 (2026-12-15 14:07 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| money gift ideas | 189 | first pass |
+| money cake | 246 | first pass |
+| money box pull out | 38 | first pass |
+| creative ways to give money | 159 | first pass |
+| cash gift ideas | 182 | first pass |
+| birthday money ideas | 82 | first pass |
+| gift card holder | 353 | first pass |
+| gift card box | 350 | first pass |
+| gift card ideas | 195 | first pass |
+| experience gifts | 208 | first pass |
+| experience gifts for kids | 158 | first pass |
+| gifts that are not stuff | 13 | first pass |
+
+## Sweep 273 (2026-12-15 14:10 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| consumable gifts | 151 | first pass |
+| practical gifts | 271 | first pass |
+| gifts under 50 | 312 | first pass |
+| gifts under 25 | 346 | first pass |
+| last minute gifts | 199 | first pass |
+| gifts that ship fast | 11 | first pass |
+| magnetic buttons | 231 | magnetic buttons for sweaters, magnetic buttons sew in, magnetic buttons with chains |
+| dementia clock | 284 | dementia clock that automatically sets the date time, dementia clock with camera hidden |
+| dementia activities | 181 | dementia activities elderly, dementia activities for seniors phieley |
+| fidget blanket | 170 | — |
+| robotic cat for elderly | 8 | first pass |
+| doll therapy | 118 | first pass |

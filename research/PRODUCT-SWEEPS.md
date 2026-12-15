@@ -7291,3 +7291,37 @@
 | sketch book set | 125 | sketchbook set adult, sketchbook set bound, sketchbook set with case, sketchbook set with pens |
 | drawing kit for teens | 116 | drawing kit for teens under 20 |
 | nail kit for kids | 189 | nail kit for kids acrylic, nail kit for kids age 9, nail kit for kids hand, nail kit for kids long, nail kit for kids pink |
+
+## Sweep 430 (2026-12-15 23:14 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| highland cow decor | 255 | first pass |
+| capybara plush | 320 | first pass |
+| frog gifts for frog lovers | 4 | first pass |
+| horse lover gifts for women | 39 | first pass |
+| western gifts for women | 88 | first pass |
+| disco cowgirl decor | 40 | first pass |
+| coastal cowgirl gifts | 11 | first pass |
+| cherry gifts aesthetic | 5 | first pass |
+| bee gifts for women | 40 | first pass |
+| sunflower gifts for women | 112 | first pass |
+| butterfly gifts for women | 87 | first pass |
+| hummingbird gifts | 114 | first pass |
+
+## Sweep 431 (2026-12-15 23:17 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| owl gifts for women | 43 | first pass |
+| dragonfly gifts | 104 | first pass |
+| elephant gifts for women | 139 | first pass |
+| turtle gifts for women | 55 | first pass |
+| dinosaur gifts for adults | 85 | first pass |
+| shark gifts for adults | 37 | first pass |
+| fox gifts for women | 28 | first pass |
+| moon and stars gifts | 33 | first pass |
+| rainbow gifts for women | 22 | first pass |
+| lemon decor gifts | 6 | first pass |
+| makeup kit for kids | 219 | makeup box for kids daraz, makeup kit for kids full kit with case, makeup kit for kids real makeup |
+| spa kit for girls | 73 | spa kit for girls purple |

@@ -2548,3 +2548,37 @@
 | name necklace | 331 | first pass |
 | photo gift | 255 | first pass |
 | custom portrait | 265 | first pass |
+
+## Sweep 151 (2026-12-15 07:18 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for quilters | 117 | first pass |
+| gifts for crafters | 184 | first pass |
+| cricut accessories | 276 | first pass |
+| craft room organization | 162 | first pass |
+| yarn storage | 275 | first pass |
+| sewing room ideas | 127 | first pass |
+| gifts for bakers | 225 | first pass |
+| baking gadgets | 236 | first pass |
+| cookie decorating kit | 294 | first pass |
+| cake decorating kit | 310 | first pass |
+| gifts for wine lovers women | 3 | first pass |
+| gifts for tea lovers | 133 | first pass |
+
+## Sweep 152 (2026-12-15 07:21 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for plant ladies | 15 | first pass |
+| gifts for scrapbookers | 27 | first pass |
+| gifts for painters | 180 | first pass |
+| song plaque | 176 | first pass |
+| star map | 274 | first pass |
+| love letter | 353 | love letters |
+| open when letters | 205 | first pass |
+| date night box | 166 | first pass |
+| couples game | 298 | — |
+| couples journal | 208 | first pass |
+| anniversary box | 217 | first pass |
+| proposal ideas | 201 | first pass |

@@ -1,0 +1,67 @@
+{
+ "run": 191,
+ "rows": [
+  {
+   "seed": "dog hair on car seats",
+   "count": 17,
+   "new": []
+  },
+  {
+   "seed": "cat knocking things off",
+   "count": 126,
+   "new": []
+  },
+  {
+   "seed": "dog escaping yard",
+   "count": 22,
+   "new": []
+  },
+  {
+   "seed": "cat climbing curtains",
+   "count": 39,
+   "new": []
+  },
+  {
+   "seed": "dog licking paws",
+   "count": 199,
+   "new": []
+  },
+  {
+   "seed": "puppy teething",
+   "count": 312,
+   "new": []
+  },
+  {
+   "seed": "dog bored at home",
+   "count": 31,
+   "new": []
+  },
+  {
+   "seed": "cat litter tracking",
+   "count": 149,
+   "new": []
+  },
+  {
+   "seed": "carpet cleaner",
+   "count": 344,
+   "new": [
+    "carpet cleaners near me"
+   ]
+  },
+  {
+   "seed": "window cleaner robot",
+   "count": 279,
+   "new": []
+  },
+  {
+   "seed": "pool cleaner",
+   "count": 338,
+   "new": []
+  },
+  {
+   "seed": "hot tub accessories",
+   "count": 249,
+   "new": []
+  }
+ ]
+}

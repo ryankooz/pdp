@@ -3211,3 +3211,37 @@
 | robot vacuum | 349 | first pass |
 | cordless vacuum | 348 | first pass |
 | steam mop | 345 | first pass |
+
+## Sweep 190 (2026-12-15 09:29 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dog jumping on guests | 113 | first pass |
+| cat scratching furniture | 216 | first pass |
+| cat peeing outside litter box | 168 | first pass |
+| dog digging in yard | 60 | first pass |
+| dog chewing furniture | 70 | first pass |
+| dog barking at door | 146 | first pass |
+| puppy crate training | 201 | first pass |
+| dog afraid of car | 68 | first pass |
+| dog shedding everywhere | 9 | first pass |
+| cat waking me up at night | 110 | first pass |
+| dog eating too fast | 113 | first pass |
+| dog hates baths | 34 | first pass |
+
+## Sweep 191 (2026-12-15 09:33 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dog hair on car seats | 17 | first pass |
+| cat knocking things off | 126 | first pass |
+| dog escaping yard | 22 | first pass |
+| cat climbing curtains | 39 | first pass |
+| dog licking paws | 199 | first pass |
+| puppy teething | 312 | first pass |
+| dog bored at home | 31 | first pass |
+| cat litter tracking | 149 | first pass |
+| carpet cleaner | 344 | carpet cleaners near me |
+| window cleaner robot | 279 | first pass |
+| pool cleaner | 338 | first pass |
+| hot tub accessories | 249 | first pass |

@@ -1,0 +1,65 @@
+{
+ "run": 190,
+ "rows": [
+  {
+   "seed": "dog jumping on guests",
+   "count": 113,
+   "new": []
+  },
+  {
+   "seed": "cat scratching furniture",
+   "count": 216,
+   "new": []
+  },
+  {
+   "seed": "cat peeing outside litter box",
+   "count": 168,
+   "new": []
+  },
+  {
+   "seed": "dog digging in yard",
+   "count": 60,
+   "new": []
+  },
+  {
+   "seed": "dog chewing furniture",
+   "count": 70,
+   "new": []
+  },
+  {
+   "seed": "dog barking at door",
+   "count": 146,
+   "new": []
+  },
+  {
+   "seed": "puppy crate training",
+   "count": 201,
+   "new": []
+  },
+  {
+   "seed": "dog afraid of car",
+   "count": 68,
+   "new": []
+  },
+  {
+   "seed": "dog shedding everywhere",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "cat waking me up at night",
+   "count": 110,
+   "new": []
+  },
+  {
+   "seed": "dog eating too fast",
+   "count": 113,
+   "new": []
+  },
+  {
+   "seed": "dog hates baths",
+   "count": 34,
+   "new": []
+  }
+ ]
+}

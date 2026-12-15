@@ -4877,3 +4877,37 @@
 | gifts for irish | 157 | gifts for irish couple, gifts for irish dance teacher, gifts for irish dancers girls |
 | gifts for italians | 138 | first pass |
 | gifts for mexicans | 126 | gifts for mexican stepdad |
+
+## Sweep 288 (2026-12-15 15:03 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| irish gifts for dad | 13 | first pass |
+| family crest gifts | 44 | first pass |
+| surname history gift | 10 | first pass |
+| heritage gifts | 158 | first pass |
+| ancestry gifts | 134 | first pass |
+| dna test results gift | 0 | — |
+| st patricks day gifts | 189 | first pass |
+| claddagh gifts | 34 | first pass |
+| italian american gifts | 9 | first pass |
+| polish gifts | 161 | first pass |
+| german heritage gifts | 6 | first pass |
+| scottish clan gifts | 20 | first pass |
+
+## Sweep 289 (2026-12-15 15:06 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for filipinos | 110 | gifts for filipinos grandpa |
+| gifts for jewish friends | 18 | first pass |
+| gifts for catholics | 161 | — |
+| gifts for pastors | 187 | gifts for pastors children |
+| gifts for church members | 53 | first pass |
+| products for women over 50 | 90 | first pass |
+| products for men over 50 | 19 | first pass |
+| menopause gifts | 83 | menopausal gifts for women |
+| hot flash fan | 28 | — |
+| cooling towel | 331 | cooling towel for sauna, cooling towel gift, cooling towel headband, cooling towel multi pack, cooling towel roxun, cooling towels maroon, soccer cooling towels |
+| cooling pillow | 352 | cooling pillow cases set of 2, cooling pillow generic, cooling pillow grey, cooling pillow king size gel, cooling pillow lovely rest, cooling pillow not thick, cooling pillow outlast, cooling pillow top mattress cover, cooling pillow with washable cover |
+| cooling blanket | 348 | cooling blanket adult, cooling blanket burgundy, cooling blanket down alternative, cooling blanket for adults, cooling blanket king size clearance, cooling blanket light green, cooling blanket linen, cooling blanket maroon, cooling blanket navy queen, cooling blanket neutral, cooling blanket next day, cooling blanket on clearance |

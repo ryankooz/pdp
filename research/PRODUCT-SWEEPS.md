@@ -2208,3 +2208,37 @@
 | humidifier | 352 | humidifier not misting |
 | dry air | 270 | first pass |
 | static shock | 291 | first pass |
+
+## Sweep 131 (2026-12-15 06:11 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| my dog keeps | 203 | first pass |
+| my cat keeps | 200 | first pass |
+| my toddler keeps | 189 | first pass |
+| my baby keeps | 201 | first pass |
+| my husband keeps | 197 | first pass |
+| my car keeps | 181 | first pass |
+| my plants keep | 109 | first pass |
+| my house keeps | 115 | first pass |
+| my hair keeps | 164 | first pass |
+| my feet are always | 171 | first pass |
+| my hands are always | 173 | first pass |
+| my kids wont | 180 | first pass |
+
+## Sweep 132 (2026-12-15 06:15 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| my dog wont | 191 | first pass |
+| my cat wont | 192 | first pass |
+| why does my dog | 205 | first pass |
+| why does my cat | 203 | first pass |
+| why is my house so | 154 | first pass |
+| why is my room so | 158 | first pass |
+| why are my plants | 199 | first pass |
+| why does my car | 206 | first pass |
+| chapped hands | 205 | first pass |
+| window insulation | 314 | first pass |
+| draft stopper | 310 | — |
+| space heater | 348 | first pass |

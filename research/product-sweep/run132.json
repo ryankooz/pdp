@@ -1,0 +1,65 @@
+{
+ "run": 132,
+ "rows": [
+  {
+   "seed": "my dog wont",
+   "count": 191,
+   "new": []
+  },
+  {
+   "seed": "my cat wont",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "why does my dog",
+   "count": 205,
+   "new": []
+  },
+  {
+   "seed": "why does my cat",
+   "count": 203,
+   "new": []
+  },
+  {
+   "seed": "why is my house so",
+   "count": 154,
+   "new": []
+  },
+  {
+   "seed": "why is my room so",
+   "count": 158,
+   "new": []
+  },
+  {
+   "seed": "why are my plants",
+   "count": 199,
+   "new": []
+  },
+  {
+   "seed": "why does my car",
+   "count": 206,
+   "new": []
+  },
+  {
+   "seed": "chapped hands",
+   "count": 205,
+   "new": []
+  },
+  {
+   "seed": "window insulation",
+   "count": 314,
+   "new": []
+  },
+  {
+   "seed": "draft stopper",
+   "count": 310,
+   "new": []
+  },
+  {
+   "seed": "space heater",
+   "count": 348,
+   "new": []
+  }
+ ]
+}

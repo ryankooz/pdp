@@ -1,0 +1,89 @@
+{
+ "run": 327,
+ "rows": [
+  {
+   "seed": "first cruise must haves",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "disney trip must haves",
+   "count": 65,
+   "new": []
+  },
+  {
+   "seed": "road trip essentials",
+   "count": 247,
+   "new": [
+    "car road trip essentials for adults",
+    "road trip essentials kids 6-7",
+    "road trip essentials phone",
+    "road trip essentials that start with m"
+   ]
+  },
+  {
+   "seed": "road trip with kids essentials",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "beach essentials",
+   "count": 229,
+   "new": [
+    "beach essentials wet bag"
+   ]
+  },
+  {
+   "seed": "pool essentials",
+   "count": 189,
+   "new": []
+  },
+  {
+   "seed": "camping essentials",
+   "count": 348,
+   "new": [
+    "camping essentials book",
+    "camping essentials chair",
+    "camping essentials glamping",
+    "camping essentials heater for tent",
+    "camping essentials mountains",
+    "camping essentials plates",
+    "camping essentials rugs for living room"
+   ]
+  },
+  {
+   "seed": "camping must haves for women",
+   "count": 54,
+   "new": [
+    "camping must haves with toddlers"
+   ]
+  },
+  {
+   "seed": "rv must haves",
+   "count": 116,
+   "new": [
+    "rv must haves for storage and organization",
+    "rv must haves full time living"
+   ]
+  },
+  {
+   "seed": "van life essentials",
+   "count": 35,
+   "new": []
+  },
+  {
+   "seed": "hospital bag essentials",
+   "count": 270,
+   "new": [
+    "hospital bag essentials for mom to be"
+   ]
+  },
+  {
+   "seed": "new apartment essentials",
+   "count": 154,
+   "new": [
+    "new apartment essentials furniture"
+   ]
+  }
+ ]
+}

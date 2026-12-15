@@ -5523,3 +5523,37 @@
 | how to start puzzles | 84 | first pass |
 | how to start a coffee hobby | 3 | first pass |
 | how to start a tea hobby | 4 | first pass |
+
+## Sweep 326 (2026-12-15 17:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mother daughter gifts | 167 | first pass |
+| matching mother daughter bracelets | 39 | first pass |
+| mommy and me matching | 297 | first pass |
+| to my daughter gifts | 26 | first pass |
+| to my son gifts | 27 | first pass |
+| gifts from daughter to mom | 88 | first pass |
+| daddy daughter gifts | 106 | first pass |
+| mother son gifts | 86 | first pass |
+| father son gifts | 126 | first pass |
+| brother gifts from sister | 113 | first pass |
+| best friend matching | 250 | first pass |
+| cruise essentials | 309 | cruise essentials duck, cruise essentials duck tags, cruise essentials one person, cruise essentials outfits women, cruise essentials sets 2026, cruise essentials without power strip |
+
+## Sweep 327 (2026-12-15 17:20 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| first cruise must haves | 9 | first pass |
+| disney trip must haves | 65 | first pass |
+| road trip essentials | 247 | car road trip essentials for adults, road trip essentials kids 6-7, road trip essentials phone, road trip essentials that start with m |
+| road trip with kids essentials | 16 | first pass |
+| beach essentials | 229 | beach essentials wet bag |
+| pool essentials | 189 | first pass |
+| camping essentials | 348 | camping essentials book, camping essentials chair, camping essentials glamping, camping essentials heater for tent, camping essentials mountains, camping essentials plates, camping essentials rugs for living room |
+| camping must haves for women | 54 | camping must haves with toddlers |
+| rv must haves | 116 | rv must haves for storage and organization, rv must haves full time living |
+| van life essentials | 35 | first pass |
+| hospital bag essentials | 270 | hospital bag essentials for mom to be |
+| new apartment essentials | 154 | new apartment essentials furniture |

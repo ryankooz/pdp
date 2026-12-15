@@ -1,0 +1,65 @@
+{
+ "run": 202,
+ "rows": [
+  {
+   "seed": "heated stadium seat",
+   "count": 225,
+   "new": []
+  },
+  {
+   "seed": "stadium blanket",
+   "count": 262,
+   "new": []
+  },
+  {
+   "seed": "bleacher seat",
+   "count": 345,
+   "new": []
+  },
+  {
+   "seed": "sideline chair",
+   "count": 103,
+   "new": []
+  },
+  {
+   "seed": "travel ball mom",
+   "count": 25,
+   "new": []
+  },
+  {
+   "seed": "tournament essentials",
+   "count": 33,
+   "new": []
+  },
+  {
+   "seed": "dugout organizer",
+   "count": 123,
+   "new": []
+  },
+  {
+   "seed": "batting cage",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "basketball hoop for",
+   "count": 307,
+   "new": []
+  },
+  {
+   "seed": "soccer goal for backyard",
+   "count": 104,
+   "new": []
+  },
+  {
+   "seed": "pitching machine",
+   "count": 292,
+   "new": []
+  },
+  {
+   "seed": "football training equipment",
+   "count": 239,
+   "new": []
+  }
+ ]
+}

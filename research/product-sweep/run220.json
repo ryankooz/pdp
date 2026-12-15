@@ -1,0 +1,65 @@
+{
+ "run": 220,
+ "rows": [
+  {
+   "seed": "blended family gifts",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "stepmom gifts",
+   "count": 53,
+   "new": []
+  },
+  {
+   "seed": "stepdad gifts",
+   "count": 75,
+   "new": []
+  },
+  {
+   "seed": "bonus mom gift",
+   "count": 40,
+   "new": []
+  },
+  {
+   "seed": "bonus dad gift",
+   "count": 34,
+   "new": []
+  },
+  {
+   "seed": "adoption day gift",
+   "count": 38,
+   "new": []
+  },
+  {
+   "seed": "gotcha day",
+   "count": 242,
+   "new": []
+  },
+  {
+   "seed": "foster parent gifts",
+   "count": 27,
+   "new": []
+  },
+  {
+   "seed": "foster care bag for kids",
+   "count": 3,
+   "new": []
+  },
+  {
+   "seed": "single mom gifts",
+   "count": 21,
+   "new": []
+  },
+  {
+   "seed": "gifts for single dad",
+   "count": 25,
+   "new": []
+  },
+  {
+   "seed": "co-parenting",
+   "count": 198,
+   "new": []
+  }
+ ]
+}

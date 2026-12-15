@@ -3721,3 +3721,37 @@
 | kids art supplies | 287 | kids art supplies pack, kids art supplies stocking |
 | craft kits for kids | 281 | craft kits for kids winter christmas |
 | slime kit | 354 | first pass |
+
+## Sweep 220 (2026-12-15 11:11 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| blended family gifts | 15 | first pass |
+| stepmom gifts | 53 | first pass |
+| stepdad gifts | 75 | first pass |
+| bonus mom gift | 40 | first pass |
+| bonus dad gift | 34 | first pass |
+| adoption day gift | 38 | first pass |
+| gotcha day | 242 | first pass |
+| foster parent gifts | 27 | first pass |
+| foster care bag for kids | 3 | first pass |
+| single mom gifts | 21 | first pass |
+| gifts for single dad | 25 | first pass |
+| co-parenting | 198 | first pass |
+
+## Sweep 221 (2026-12-15 11:14 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for divorced friend | 15 | first pass |
+| divorce party | 235 | first pass |
+| breakup care package | 19 | first pass |
+| new beginnings gift | 126 | first pass |
+| fresh start gift | 35 | first pass |
+| sober anniversary gift | 25 | first pass |
+| recovery gift | 210 | first pass |
+| sobriety coin | 270 | first pass |
+| science kits | 304 | science kits montessori 6 year old |
+| stem toys | 332 | stem toys girls age 2-3, stem toys microscope science kits girls, stem toys robotic arm, stem toys suction |
+| magnetic tiles | 345 | magnetic tiles building set |
+| marble run | 343 | marble run inside a ball |

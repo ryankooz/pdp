@@ -7223,3 +7223,37 @@
 | how to clean mattress | 200 | first pass |
 | how to clean pillows | 186 | how to clean pillows that can't be washed, how to clean pillows that cannot be washed |
 | how to clean keyboard | 190 | first pass |
+
+## Sweep 426 (2026-12-15 23:00 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| boo basket for her | 73 | first pass |
+| boo basket for boyfriend | 86 | first pass |
+| boo basket stuffers | 249 | first pass |
+| fall basket for her | 17 | first pass |
+| pumpkin carving kit | 243 | first pass |
+| halloween advent calendar | 230 | first pass |
+| halloween decor indoor | 147 | first pass |
+| spooky basket | 210 | first pass |
+| halloween pajamas family | 82 | first pass |
+| halloween treat bags bulk | 29 | first pass |
+| friendsgiving favors | 95 | first pass |
+| thanksgiving gifts for hostess | 25 | first pass |
+
+## Sweep 427 (2026-12-15 23:03 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| fall candle gift set | 14 | first pass |
+| pumpkin spice gift basket | 20 | first pass |
+| fall porch decor | 175 | first pass |
+| harvest decor | 212 | first pass |
+| halloween costume for couples | 201 | first pass |
+| halloween party favors for kids | 57 | first pass |
+| trunk or treat ideas | 201 | first pass |
+| trunk or treat decorations | 221 | first pass |
+| haunted house kit | 124 | first pass |
+| halloween gnome | 189 | first pass |
+| halloween village | 274 | first pass |
+| halloween wreath | 256 | first pass |

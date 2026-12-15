@@ -2888,3 +2888,37 @@
 | meat thermometer | 353 | first pass |
 | cocktail smoker | 294 | first pass |
 | whiskey stones | 261 | first pass |
+
+## Sweep 171 (2026-12-15 08:24 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| wallet for men | 341 | first pass |
+| key organizer | 301 | first pass |
+| rechargeable flashlight | 336 | first pass |
+| watch winder | 332 | first pass |
+| watch box for men | 235 | first pass |
+| cologne organizer | 299 | first pass |
+| valet tray | 326 | first pass |
+| shoe care kit | 242 | first pass |
+| sneaker cleaning kit | 216 | first pass |
+| ear wax camera | 194 | first pass |
+| belt for men | 324 | first pass |
+| hat organizer | 326 | first pass |
+
+## Sweep 172 (2026-12-15 08:27 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| golf ball gifts | 87 | first pass |
+| wine aerator | 297 | first pass |
+| beer gifts | 224 | first pass |
+| bar tools | 308 | first pass |
+| charcuterie board | 378 | charcuterie board class |
+| cheese board | 349 | first pass |
+| serving tray | 334 | first pass |
+| cake stand | 320 | first pass |
+| cookie cutters | 393 | first pass |
+| sourdough starter kit | 350 | first pass |
+| bread proofing basket | 252 | first pass |
+| pasta maker | 331 | first pass |

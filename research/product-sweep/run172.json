@@ -1,0 +1,67 @@
+{
+ "run": 172,
+ "rows": [
+  {
+   "seed": "golf ball gifts",
+   "count": 87,
+   "new": []
+  },
+  {
+   "seed": "wine aerator",
+   "count": 297,
+   "new": []
+  },
+  {
+   "seed": "beer gifts",
+   "count": 224,
+   "new": []
+  },
+  {
+   "seed": "bar tools",
+   "count": 308,
+   "new": []
+  },
+  {
+   "seed": "charcuterie board",
+   "count": 378,
+   "new": [
+    "charcuterie board class"
+   ]
+  },
+  {
+   "seed": "cheese board",
+   "count": 349,
+   "new": []
+  },
+  {
+   "seed": "serving tray",
+   "count": 334,
+   "new": []
+  },
+  {
+   "seed": "cake stand",
+   "count": 320,
+   "new": []
+  },
+  {
+   "seed": "cookie cutters",
+   "count": 393,
+   "new": []
+  },
+  {
+   "seed": "sourdough starter kit",
+   "count": 350,
+   "new": []
+  },
+  {
+   "seed": "bread proofing basket",
+   "count": 252,
+   "new": []
+  },
+  {
+   "seed": "pasta maker",
+   "count": 331,
+   "new": []
+  }
+ ]
+}

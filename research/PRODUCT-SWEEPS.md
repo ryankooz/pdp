@@ -2582,3 +2582,37 @@
 | couples journal | 208 | first pass |
 | anniversary box | 217 | first pass |
 | proposal ideas | 201 | first pass |
+
+## Sweep 153 (2026-12-15 07:24 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mold in shower | 200 | first pass |
+| hard water stains | 226 | first pass |
+| dust in house | 176 | first pass |
+| cat litter smell | 207 | first pass |
+| musty closet | 82 | first pass |
+| pink mold | 234 | first pass |
+| grout cleaning | 263 | first pass |
+| oven cleaning | 254 | first pass |
+| mattress stains | 201 | first pass |
+| sweat stains | 229 | first pass |
+| yellow pillows | 229 | first pass |
+| lint everywhere | 44 | first pass |
+
+## Sweep 154 (2026-12-15 07:28 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| hair in drain | 169 | first pass |
+| toilet ring | 283 | first pass |
+| smelly washing machine | 126 | first pass |
+| smelly dishwasher | 162 | first pass |
+| greasy kitchen cabinets | 63 | first pass |
+| scratched car paint | 125 | first pass |
+| foggy headlights | 158 | first pass |
+| engagement gifts | 270 | first pass |
+| bridesmaid proposal | 320 | first pass |
+| bachelorette party | 345 | first pass |
+| wedding guest | 357 | first pass |
+| mothers day 2027 | 176 | first pass |

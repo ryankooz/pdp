@@ -1,0 +1,65 @@
+{
+ "run": 153,
+ "rows": [
+  {
+   "seed": "mold in shower",
+   "count": 200,
+   "new": []
+  },
+  {
+   "seed": "hard water stains",
+   "count": 226,
+   "new": []
+  },
+  {
+   "seed": "dust in house",
+   "count": 176,
+   "new": []
+  },
+  {
+   "seed": "cat litter smell",
+   "count": 207,
+   "new": []
+  },
+  {
+   "seed": "musty closet",
+   "count": 82,
+   "new": []
+  },
+  {
+   "seed": "pink mold",
+   "count": 234,
+   "new": []
+  },
+  {
+   "seed": "grout cleaning",
+   "count": 263,
+   "new": []
+  },
+  {
+   "seed": "oven cleaning",
+   "count": 254,
+   "new": []
+  },
+  {
+   "seed": "mattress stains",
+   "count": 201,
+   "new": []
+  },
+  {
+   "seed": "sweat stains",
+   "count": 229,
+   "new": []
+  },
+  {
+   "seed": "yellow pillows",
+   "count": 229,
+   "new": []
+  },
+  {
+   "seed": "lint everywhere",
+   "count": 44,
+   "new": []
+  }
+ ]
+}

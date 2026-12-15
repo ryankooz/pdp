@@ -7053,3 +7053,37 @@
 | makeup mirror with lights | 319 | makeup mirror with lights and magnification rechargeable, makeup mirror with lights charger, makeup mirror with lights gift, makeup mirror with lights glam, makeup mirror with lights glo tech, makeup mirror with lights goes in vehicle, makeup mirror with lights gold frame, makeup mirror with lights gor wall, makeup mirror with lights gospire, makeup mirror with lights green, makeup mirror with lights momokuba, makeup mirror with lights rechargeable large |
 | nail drill kit | 212 | nail drill kit electric rechargeable set cordless nail art grinding, nail drill kit for acrylic remover and cuticle, nail drill kit for home, nail drill kit storage |
 | gel nail kit at home | 116 | first pass |
+
+## Sweep 416 (2026-12-15 22:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| personalized dog tag for kids | 12 | first pass |
+| personalized ornament for kids | 27 | first pass |
+| personalized puzzle for kids | 44 | first pass |
+| personalized coloring book | 125 | first pass |
+| personalized lunch box | 183 | first pass |
+| personalized nap mat | 31 | first pass |
+| personalized bath towel kids | 28 | first pass |
+| personalized kids robe | 49 | first pass |
+| personalized kids pajamas | 58 | first pass |
+| personalized kids hat | 96 | first pass |
+| personalized kids jewelry box | 10 | first pass |
+| personalized kids toy box | 12 | first pass |
+
+## Sweep 417 (2026-12-15 22:29 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| lash lift kit | 315 | lash lift kit cleanser, lash lift kit made in korea, lash lift kit silicone pads, lash lift kit with shields, lash lift kit with tent |
+| hair straightener brush | 328 | hair straightener brush add water, hair straightener brush black hair, hair straightener brush blowout, hair straightener brush india, hair straightener brush metal, hair straightener brush rolling, hair straightener brush small wireless, hair straightener brush with clamp, hair straightening brush luna, steam hair straightener brush for curly hair |
+| hair towel wrap | 319 | hair towel wrap and shower cap for women, hair towel wrap boys, hair towel wrap cotton 100%, hair towel wrap navy, hair towel wrap no elastic, hair towel wrap teen girls, hair towel wrap towel material, hair towel wrap tween |
+| body scrubber | 333 | body scrubber automatic, body scrubber cleaner, body scrubber exfoliating, body scrubber goshi, body scrubber loofah brush, body scrubber loofah rubber, body scrubber man, body scrubber oad, body scrubber sensitive skin, body scrubber that holds bar of soap, body scrubber with hook, silicone body scrubber glove |
+| electric foot file | 241 | — |
+| manicure set | 333 | manicure set automatic, manicure set bulk 50, manicure set hsa, manicure set in leather pouch, manicure set kit for girls, manicure set little girl, manicure set men bulk, manicure set stocking, manicure set storage, manicure set up, toddler manicure set for little girls |
+| brow stamp | 265 | brow stamp guide, brow stamp that goes around your head |
+| self tanner mitt | 155 | dollar tree self tanner mitt, self tanner mitt with brush, st tropez self tanner mitt |
+| clip in hair extensions | 357 | clip in hair extensions blonde highlights, clip in hair extensions different colors, clip in hair extensions holder, clip in hair extensions level 6, clip in hair extensions light ash brown, clip in hair extensions medium brown long, clip in hair extensions neon, clip in hair extensions outre, clip in hair extensions pastel, clip in hair extensions real human hair blonde, clip in hair extensions red auburn, clip in hair extensions red curly |
+| hair wax stick | 329 | hair wax stick and gel, hair wax stick and spray bottle, hair wax stick bulk travel size, hair wax stick design me, hair wax stick mielle, hair wax stick remover, hair wax stick rozino, hair wax stick spring sugar, hair wax stick with castor oil |
+| travel makeup bag | 324 | travel makeup bag hanging designer, travel makeup bag magnet, travel makeup bag organized, travel makeup bag small for purse, travel makeup bag teenager |
+| jewelry travel case | 312 | jewelry travel case aqua, jewelry travel case box, jewelry travel case clear, jewelry travel case o, jewelry travel case silver hardware |

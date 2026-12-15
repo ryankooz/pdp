@@ -1,0 +1,65 @@
+{
+ "run": 47,
+ "rows": [
+  {
+   "seed": "snow blower",
+   "count": 344,
+   "new": []
+  },
+  {
+   "seed": "heated driveway",
+   "count": 212,
+   "new": []
+  },
+  {
+   "seed": "outdoor lights",
+   "count": 334,
+   "new": []
+  },
+  {
+   "seed": "string lights",
+   "count": 333,
+   "new": []
+  },
+  {
+   "seed": "solar lights",
+   "count": 332,
+   "new": []
+  },
+  {
+   "seed": "security camera",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "video doorbell",
+   "count": 328,
+   "new": []
+  },
+  {
+   "seed": "smart lock",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "smart plug",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "smart bulb",
+   "count": 340,
+   "new": []
+  },
+  {
+   "seed": "alexa accessories",
+   "count": 84,
+   "new": []
+  },
+  {
+   "seed": "robot vacuum",
+   "count": 349,
+   "new": []
+  }
+ ]
+}

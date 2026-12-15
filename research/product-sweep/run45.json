@@ -1,0 +1,65 @@
+{
+ "run": 45,
+ "rows": [
+  {
+   "seed": "tactical pen",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "flashlight rechargeable",
+   "count": 375,
+   "new": []
+  },
+  {
+   "seed": "headlamp",
+   "count": 355,
+   "new": []
+  },
+  {
+   "seed": "camping lantern",
+   "count": 325,
+   "new": []
+  },
+  {
+   "seed": "solar generator",
+   "count": 354,
+   "new": []
+  },
+  {
+   "seed": "power station",
+   "count": 368,
+   "new": []
+  },
+  {
+   "seed": "car jump starter",
+   "count": 312,
+   "new": []
+  },
+  {
+   "seed": "tire inflator portable",
+   "count": 255,
+   "new": []
+  },
+  {
+   "seed": "dash cam",
+   "count": 349,
+   "new": []
+  },
+  {
+   "seed": "car vacuum",
+   "count": 338,
+   "new": []
+  },
+  {
+   "seed": "car air freshener",
+   "count": 330,
+   "new": []
+  },
+  {
+   "seed": "car seat cover",
+   "count": 347,
+   "new": []
+  }
+ ]
+}

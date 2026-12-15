@@ -729,3 +729,71 @@
 | mini waffle maker | 332 | first pass |
 | popcorn maker | 336 | first pass |
 | cotton candy machine | 327 | first pass |
+
+## Sweep 44 (2026-12-15 01:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| snow cone machine | 274 | first pass |
+| chocolate fountain | 309 | first pass |
+| fondue set | 309 | first pass |
+| hot pot | 380 | first pass |
+| rice cooker | 361 | first pass |
+| egg cooker | 332 | first pass |
+| gifts for men who have everything | 158 | first pass |
+| mens gadgets | 253 | first pass |
+| edc gear | 209 | first pass |
+| multitool | 343 | first pass |
+| pocket knife alternative | 16 | first pass |
+| keychain gadgets | 149 | first pass |
+
+## Sweep 45 (2026-12-15 01:29 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| tactical pen | 336 | first pass |
+| flashlight rechargeable | 375 | first pass |
+| headlamp | 355 | first pass |
+| camping lantern | 325 | first pass |
+| solar generator | 354 | first pass |
+| power station | 368 | first pass |
+| car jump starter | 312 | first pass |
+| tire inflator portable | 255 | first pass |
+| dash cam | 349 | first pass |
+| car vacuum | 338 | first pass |
+| car air freshener | 330 | first pass |
+| car seat cover | 347 | first pass |
+
+## Sweep 46 (2026-12-15 01:32 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| steering wheel cover | 345 | first pass |
+| car sun shade | 332 | first pass |
+| garage organization | 319 | first pass |
+| tool organizer | 326 | first pass |
+| magnetic wristband | 270 | first pass |
+| stud finder | 340 | first pass |
+| laser level | 322 | first pass |
+| cordless drill accessories | 104 | first pass |
+| workbench | 338 | first pass |
+| shop vac | 319 | first pass |
+| pressure washer accessories | 229 | first pass |
+| leaf blower | 349 | first pass |
+
+## Sweep 47 (2026-12-15 01:35 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| snow blower | 344 | first pass |
+| heated driveway | 212 | first pass |
+| outdoor lights | 334 | first pass |
+| string lights | 333 | first pass |
+| solar lights | 332 | first pass |
+| security camera | 346 | first pass |
+| video doorbell | 328 | first pass |
+| smart lock | 324 | first pass |
+| smart plug | 346 | first pass |
+| smart bulb | 340 | first pass |
+| alexa accessories | 84 | first pass |
+| robot vacuum | 349 | first pass |

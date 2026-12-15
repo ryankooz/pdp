@@ -1,0 +1,65 @@
+{
+ "run": 44,
+ "rows": [
+  {
+   "seed": "snow cone machine",
+   "count": 274,
+   "new": []
+  },
+  {
+   "seed": "chocolate fountain",
+   "count": 309,
+   "new": []
+  },
+  {
+   "seed": "fondue set",
+   "count": 309,
+   "new": []
+  },
+  {
+   "seed": "hot pot",
+   "count": 380,
+   "new": []
+  },
+  {
+   "seed": "rice cooker",
+   "count": 361,
+   "new": []
+  },
+  {
+   "seed": "egg cooker",
+   "count": 332,
+   "new": []
+  },
+  {
+   "seed": "gifts for men who have everything",
+   "count": 158,
+   "new": []
+  },
+  {
+   "seed": "mens gadgets",
+   "count": 253,
+   "new": []
+  },
+  {
+   "seed": "edc gear",
+   "count": 209,
+   "new": []
+  },
+  {
+   "seed": "multitool",
+   "count": 343,
+   "new": []
+  },
+  {
+   "seed": "pocket knife alternative",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "keychain gadgets",
+   "count": 149,
+   "new": []
+  }
+ ]
+}

@@ -6169,3 +6169,37 @@
 | why does my car | 206 | first pass |
 | my bed is | 205 | first pass |
 | my apartment is | 182 | first pass |
+
+## Sweep 364 (2026-12-15 19:28 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| study abroad gifts | 21 | first pass |
+| going away to college gifts | 36 | first pass |
+| college send off gifts | 14 | first pass |
+| gap year gifts | 12 | first pass |
+| moving abroad gifts | 58 | first pass |
+| going away gifts for best friend | 22 | first pass |
+| boot camp letters | 42 | first pass |
+| military going away gifts | 30 | first pass |
+| deployment care package | 98 | first pass |
+| navy boot camp graduation gifts | 8 | first pass |
+| air force basic training graduation gifts | 6 | first pass |
+| army basic training graduation gifts | 11 | first pass |
+
+## Sweep 365 (2026-12-15 19:31 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| my kitchen is too small | 21 | first pass |
+| my closet is | 178 | first pass |
+| my baby wont sleep | 184 | first pass |
+| my toddler wont sleep | 137 | first pass |
+| my puppy keeps | 191 | first pass |
+| my kitten keeps | 200 | first pass |
+| my neighbors are loud | 76 | first pass |
+| my shower | 207 | first pass |
+| my car smells | 170 | first pass |
+| my bathroom is | 186 | first pass |
+| my room is | 201 | the room returns |
+| my dog hates | 192 | first pass |

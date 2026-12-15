@@ -1,0 +1,65 @@
+{
+ "run": 364,
+ "rows": [
+  {
+   "seed": "study abroad gifts",
+   "count": 21,
+   "new": []
+  },
+  {
+   "seed": "going away to college gifts",
+   "count": 36,
+   "new": []
+  },
+  {
+   "seed": "college send off gifts",
+   "count": 14,
+   "new": []
+  },
+  {
+   "seed": "gap year gifts",
+   "count": 12,
+   "new": []
+  },
+  {
+   "seed": "moving abroad gifts",
+   "count": 58,
+   "new": []
+  },
+  {
+   "seed": "going away gifts for best friend",
+   "count": 22,
+   "new": []
+  },
+  {
+   "seed": "boot camp letters",
+   "count": 42,
+   "new": []
+  },
+  {
+   "seed": "military going away gifts",
+   "count": 30,
+   "new": []
+  },
+  {
+   "seed": "deployment care package",
+   "count": 98,
+   "new": []
+  },
+  {
+   "seed": "navy boot camp graduation gifts",
+   "count": 8,
+   "new": []
+  },
+  {
+   "seed": "air force basic training graduation gifts",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "army basic training graduation gifts",
+   "count": 11,
+   "new": []
+  }
+ ]
+}

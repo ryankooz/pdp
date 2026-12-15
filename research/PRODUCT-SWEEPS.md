@@ -2922,3 +2922,37 @@
 | sourdough starter kit | 350 | first pass |
 | bread proofing basket | 252 | first pass |
 | pasta maker | 331 | first pass |
+
+## Sweep 173 (2026-12-15 08:31 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to organize garage | 158 | first pass |
+| how to organize kids toys | 92 | first pass |
+| how to organize car | 167 | first pass |
+| how to organize bathroom | 139 | first pass |
+| how to organize jewelry | 142 | first pass |
+| how to organize shoes | 183 | first pass |
+| how to organize cables | 187 | first pass |
+| how to organize makeup | 144 | first pass |
+| how to organize tupperware | 55 | first pass |
+| how to organize closet | 196 | first pass |
+| how to organize desk | 180 | first pass |
+| how to organize medications | 112 | first pass |
+
+## Sweep 174 (2026-12-15 08:34 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to organize papers | 189 | first pass |
+| how to organize purses | 173 | first pass |
+| how to organize hats | 70 | first pass |
+| how to organize lego | 132 | first pass |
+| how to organize books | 175 | first pass |
+| how to organize stuffed animals | 47 | first pass |
+| how to organize kitchen cabinets | 118 | first pass |
+| how to organize a small bedroom | 93 | first pass |
+| dumpling maker | 287 | first pass |
+| waffle maker | 341 | first pass |
+| mini waffle maker | 332 | first pass |
+| popcorn maker | 336 | first pass |

@@ -1,0 +1,65 @@
+{
+ "run": 174,
+ "rows": [
+  {
+   "seed": "how to organize papers",
+   "count": 189,
+   "new": []
+  },
+  {
+   "seed": "how to organize purses",
+   "count": 173,
+   "new": []
+  },
+  {
+   "seed": "how to organize hats",
+   "count": 70,
+   "new": []
+  },
+  {
+   "seed": "how to organize lego",
+   "count": 132,
+   "new": []
+  },
+  {
+   "seed": "how to organize books",
+   "count": 175,
+   "new": []
+  },
+  {
+   "seed": "how to organize stuffed animals",
+   "count": 47,
+   "new": []
+  },
+  {
+   "seed": "how to organize kitchen cabinets",
+   "count": 118,
+   "new": []
+  },
+  {
+   "seed": "how to organize a small bedroom",
+   "count": 93,
+   "new": []
+  },
+  {
+   "seed": "dumpling maker",
+   "count": 287,
+   "new": []
+  },
+  {
+   "seed": "waffle maker",
+   "count": 341,
+   "new": []
+  },
+  {
+   "seed": "mini waffle maker",
+   "count": 332,
+   "new": []
+  },
+  {
+   "seed": "popcorn maker",
+   "count": 336,
+   "new": []
+  }
+ ]
+}

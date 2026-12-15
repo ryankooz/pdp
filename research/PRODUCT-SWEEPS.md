@@ -5659,3 +5659,37 @@
 | home office must haves | 35 | first pass |
 | kitchen gadgets must haves | 15 | first pass |
 | bathroom must haves | 102 | bathroom must haves girl |
+
+## Sweep 334 (2026-12-15 17:44 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| airbnb host essentials | 15 | first pass |
+| airbnb welcome basket | 31 | first pass |
+| guest room essentials | 47 | first pass |
+| guest basket ideas | 53 | first pass |
+| guest bathroom basket | 39 | first pass |
+| welcome basket for guests | 77 | first pass |
+| airbnb decor | 190 | first pass |
+| host gifts | 211 | first pass |
+| houseguest gifts | 130 | first pass |
+| overnight guest kit | 1 | first pass |
+| guest wifi sign | 57 | first pass |
+| airbnb guest book | 69 | first pass |
+
+## Sweep 335 (2026-12-15 17:47 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| airplane must haves | 74 | airplane must haves for 18 month |
+| long flight essentials | 123 | long flight essentials for baby |
+| car must haves for women | 9 | first pass |
+| truck accessories for men | 84 | truck accessories for men chevy colorado, truck accessories for men coasters, truck accessories for men organizer, truck accessories for men speakers, truck accessories for men trash |
+| peel and stick | 309 | peel and stick headboard king, peel and stick island wallpaper, peel and stick organizer, peel and stick pink wallpaper, peel and stick shelf liner |
+| magnetic organizer | 287 | magnetic organizer cups, magnetic organizer cute, magnetic organizer metal, magnetic organizing tools |
+| rechargeable lamp | 333 | rechargeable lamp adapter kit, rechargeable lamp animal, rechargeable lamp glass mushroom, rechargeable lamp lights with remote, rechargeable lamp narrow, rechargeable lamp oriental, rechargeable lamp pretty, rechargeable lamp round base, rechargeable lamp wood |
+| cordless | 302 | cordless mini hair styler, cordless mini heated styling comb, cordless staple gun, cordless turbo air blower reviews, cordless turbo fan, handheld vacuum cordless for cars |
+| self cleaning | 329 | self cleaning glitter box, self cleaning makeup brush cleaner, self cleaning scalp massage brush |
+| collapsible | 302 | collapsible clothing rack, collapsible cooling rack, collapsible outdoor trash cans, collapsible prep tub with cutting board, collapsible towel warmer |
+| weighted | 325 | weighted back extension, weighted infant sleepsack, weighted koala, weighted minky blanket, weighted orca |
+| portable | 285 | portable ekg, portable ice maker machine, portable mini printer |

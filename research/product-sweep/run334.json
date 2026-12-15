@@ -1,0 +1,65 @@
+{
+ "run": 334,
+ "rows": [
+  {
+   "seed": "airbnb host essentials",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "airbnb welcome basket",
+   "count": 31,
+   "new": []
+  },
+  {
+   "seed": "guest room essentials",
+   "count": 47,
+   "new": []
+  },
+  {
+   "seed": "guest basket ideas",
+   "count": 53,
+   "new": []
+  },
+  {
+   "seed": "guest bathroom basket",
+   "count": 39,
+   "new": []
+  },
+  {
+   "seed": "welcome basket for guests",
+   "count": 77,
+   "new": []
+  },
+  {
+   "seed": "airbnb decor",
+   "count": 190,
+   "new": []
+  },
+  {
+   "seed": "host gifts",
+   "count": 211,
+   "new": []
+  },
+  {
+   "seed": "houseguest gifts",
+   "count": 130,
+   "new": []
+  },
+  {
+   "seed": "overnight guest kit",
+   "count": 1,
+   "new": []
+  },
+  {
+   "seed": "guest wifi sign",
+   "count": 57,
+   "new": []
+  },
+  {
+   "seed": "airbnb guest book",
+   "count": 69,
+   "new": []
+  }
+ ]
+}

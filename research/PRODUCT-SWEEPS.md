@@ -440,3 +440,20 @@
 | satisfying gadgets | 33 | first pass |
 | weird useful products | 10 | first pass |
 | optical illusion lamp | 23 | first pass |
+
+## Sweep 27 (2026-12-15 00:19 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| 90s nostalgia gifts | 52 | first pass |
+| retro gadget | 151 | first pass |
+| organizing must haves | 23 | first pass |
+| fidget for adults | 196 | first pass |
+| phone lock box | 187 | first pass |
+| screen free toys | 85 | first pass |
+| scratch off poster | 191 | first pass |
+| habit tracker | 341 | first pass |
+| milestone gift | 111 | first pass |
+| game night | 367 | — |
+| prank gadgets | 59 | gadgets for mobile phones, prank gadgets near me |
+| funny dog toys | 175 | first pass |

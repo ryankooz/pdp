@@ -1,0 +1,68 @@
+{
+ "run": 27,
+ "rows": [
+  {
+   "seed": "90s nostalgia gifts",
+   "count": 52,
+   "new": []
+  },
+  {
+   "seed": "retro gadget",
+   "count": 151,
+   "new": []
+  },
+  {
+   "seed": "organizing must haves",
+   "count": 23,
+   "new": []
+  },
+  {
+   "seed": "fidget for adults",
+   "count": 196,
+   "new": []
+  },
+  {
+   "seed": "phone lock box",
+   "count": 187,
+   "new": []
+  },
+  {
+   "seed": "screen free toys",
+   "count": 85,
+   "new": []
+  },
+  {
+   "seed": "scratch off poster",
+   "count": 191,
+   "new": []
+  },
+  {
+   "seed": "habit tracker",
+   "count": 341,
+   "new": []
+  },
+  {
+   "seed": "milestone gift",
+   "count": 111,
+   "new": []
+  },
+  {
+   "seed": "game night",
+   "count": 367,
+   "new": []
+  },
+  {
+   "seed": "prank gadgets",
+   "count": 59,
+   "new": [
+    "gadgets for mobile phones",
+    "prank gadgets near me"
+   ]
+  },
+  {
+   "seed": "funny dog toys",
+   "count": 175,
+   "new": []
+  }
+ ]
+}

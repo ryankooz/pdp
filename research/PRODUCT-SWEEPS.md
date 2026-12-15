@@ -3891,3 +3891,37 @@
 | telescope | 358 | child telescope ages 5-8, telescope mounts and tripods |
 | metal detector | 375 | metal detector for adults waterproof, metal detector hat |
 | rock tumbler | 327 | rock tumbler machine - single drum 3lb rock polisher single barrel, rock tumbler materials, rock tumbler water only |
+
+## Sweep 230 (2026-12-15 11:45 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| hand warmers rechargeable | 367 | first pass |
+| heated jacket | 345 | first pass |
+| heated blanket | 346 | first pass |
+| heated seat cushion | 293 | first pass |
+| heated hat | 284 | first pass |
+| heated scarf | 342 | first pass |
+| heated mouse pad | 134 | first pass |
+| heated slippers | 317 | first pass |
+| heated mattress pad | 336 | first pass |
+| heated eye mask | 336 | first pass |
+| cold weather gear | 282 | first pass |
+| cold hands | 246 | first pass |
+
+## Sweep 231 (2026-12-15 11:48 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| always cold | 272 | first pass |
+| feet always cold | 172 | first pass |
+| ice scraper | 331 | first pass |
+| gemstone dig kit | 133 | gemstone dig kit 100 |
+| super bowl party | 212 | first pass |
+| game day snacks | 196 | first pass |
+| tailgate essentials | 78 | first pass |
+| st patricks day | 383 | st patrick's day savannah, st patricks day advent calendar, st patricks day books, st patricks day kitchen, st patricks day kitchen rugs, st patricks day lawn decorations, st patricks day lights battery operated, st patricks day teacher shirt |
+| easter decor | 262 | easter decor with lights |
+| easter gifts for adults | 170 | first pass |
+| spring decor | 247 | first pass |
+| spring wreath | 269 | spring wreaths for front door 24 inch |

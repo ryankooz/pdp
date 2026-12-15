@@ -1,0 +1,65 @@
+{
+ "run": 230,
+ "rows": [
+  {
+   "seed": "hand warmers rechargeable",
+   "count": 367,
+   "new": []
+  },
+  {
+   "seed": "heated jacket",
+   "count": 345,
+   "new": []
+  },
+  {
+   "seed": "heated blanket",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "heated seat cushion",
+   "count": 293,
+   "new": []
+  },
+  {
+   "seed": "heated hat",
+   "count": 284,
+   "new": []
+  },
+  {
+   "seed": "heated scarf",
+   "count": 342,
+   "new": []
+  },
+  {
+   "seed": "heated mouse pad",
+   "count": 134,
+   "new": []
+  },
+  {
+   "seed": "heated slippers",
+   "count": 317,
+   "new": []
+  },
+  {
+   "seed": "heated mattress pad",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "heated eye mask",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "cold weather gear",
+   "count": 282,
+   "new": []
+  },
+  {
+   "seed": "cold hands",
+   "count": 246,
+   "new": []
+  }
+ ]
+}

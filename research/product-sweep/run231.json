@@ -1,0 +1,80 @@
+{
+ "run": 231,
+ "rows": [
+  {
+   "seed": "always cold",
+   "count": 272,
+   "new": []
+  },
+  {
+   "seed": "feet always cold",
+   "count": 172,
+   "new": []
+  },
+  {
+   "seed": "ice scraper",
+   "count": 331,
+   "new": []
+  },
+  {
+   "seed": "gemstone dig kit",
+   "count": 133,
+   "new": [
+    "gemstone dig kit 100"
+   ]
+  },
+  {
+   "seed": "super bowl party",
+   "count": 212,
+   "new": []
+  },
+  {
+   "seed": "game day snacks",
+   "count": 196,
+   "new": []
+  },
+  {
+   "seed": "tailgate essentials",
+   "count": 78,
+   "new": []
+  },
+  {
+   "seed": "st patricks day",
+   "count": 383,
+   "new": [
+    "st patrick's day savannah",
+    "st patricks day advent calendar",
+    "st patricks day books",
+    "st patricks day kitchen",
+    "st patricks day kitchen rugs",
+    "st patricks day lawn decorations",
+    "st patricks day lights battery operated",
+    "st patricks day teacher shirt"
+   ]
+  },
+  {
+   "seed": "easter decor",
+   "count": 262,
+   "new": [
+    "easter decor with lights"
+   ]
+  },
+  {
+   "seed": "easter gifts for adults",
+   "count": 170,
+   "new": []
+  },
+  {
+   "seed": "spring decor",
+   "count": 247,
+   "new": []
+  },
+  {
+   "seed": "spring wreath",
+   "count": 269,
+   "new": [
+    "spring wreaths for front door 24 inch"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "run": 111,
+ "rows": [
+  {
+   "seed": "butterfly gifts",
+   "count": 216,
+   "new": []
+  },
+  {
+   "seed": "moon and stars decor",
+   "count": 115,
+   "new": []
+  },
+  {
+   "seed": "celestial decor",
+   "count": 235,
+   "new": []
+  },
+  {
+   "seed": "witchy gifts",
+   "count": 205,
+   "new": []
+  },
+  {
+   "seed": "crystal gifts",
+   "count": 228,
+   "new": []
+  },
+  {
+   "seed": "tarot gifts",
+   "count": 73,
+   "new": []
+  },
+  {
+   "seed": "astrology gifts",
+   "count": 120,
+   "new": []
+  },
+  {
+   "seed": "zodiac necklace",
+   "count": 214,
+   "new": []
+  },
+  {
+   "seed": "evil eye gifts",
+   "count": 103,
+   "new": []
+  },
+  {
+   "seed": "lucky charm gifts",
+   "count": 39,
+   "new": []
+  },
+  {
+   "seed": "lavender gifts",
+   "count": 208,
+   "new": []
+  },
+  {
+   "seed": "matcha gifts",
+   "count": 188,
+   "new": []
+  }
+ ]
+}

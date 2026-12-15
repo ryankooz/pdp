@@ -1,0 +1,65 @@
+{
+ "run": 110,
+ "rows": [
+  {
+   "seed": "axolotl gifts",
+   "count": 117,
+   "new": []
+  },
+  {
+   "seed": "capybara gifts",
+   "count": 201,
+   "new": []
+  },
+  {
+   "seed": "frog gifts",
+   "count": 170,
+   "new": []
+  },
+  {
+   "seed": "mushroom decor",
+   "count": 289,
+   "new": []
+  },
+  {
+   "seed": "cottagecore decor",
+   "count": 214,
+   "new": []
+  },
+  {
+   "seed": "coquette bow",
+   "count": 308,
+   "new": []
+  },
+  {
+   "seed": "bow decor",
+   "count": 274,
+   "new": []
+  },
+  {
+   "seed": "cherry decor",
+   "count": 235,
+   "new": []
+  },
+  {
+   "seed": "strawberry gifts",
+   "count": 166,
+   "new": []
+  },
+  {
+   "seed": "cow print gifts",
+   "count": 86,
+   "new": []
+  },
+  {
+   "seed": "highland cow gifts",
+   "count": 255,
+   "new": []
+  },
+  {
+   "seed": "sunflower gifts",
+   "count": 205,
+   "new": []
+  }
+ ]
+}

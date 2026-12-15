@@ -1851,3 +1851,54 @@
 | stocking stuffers | 332 | stocking stuffers for men 2026, stocking stuffers women reddit |
 | white elephant gifts | 373 | white elephant gifts at 5 below, white elephant gifts from walmart, white elephant gifts that start with e, white elephant gifts that start with the letter r |
 | secret santa gifts | 338 | secret santa gift ideas reddit, secret santa gifts under 25 |
+
+## Sweep 110 (2026-12-15 05:03 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| axolotl gifts | 117 | first pass |
+| capybara gifts | 201 | first pass |
+| frog gifts | 170 | first pass |
+| mushroom decor | 289 | first pass |
+| cottagecore decor | 214 | first pass |
+| coquette bow | 308 | first pass |
+| bow decor | 274 | first pass |
+| cherry decor | 235 | first pass |
+| strawberry gifts | 166 | first pass |
+| cow print gifts | 86 | first pass |
+| highland cow gifts | 255 | first pass |
+| sunflower gifts | 205 | first pass |
+
+## Sweep 111 (2026-12-15 05:06 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| butterfly gifts | 216 | first pass |
+| moon and stars decor | 115 | first pass |
+| celestial decor | 235 | first pass |
+| witchy gifts | 205 | first pass |
+| crystal gifts | 228 | first pass |
+| tarot gifts | 73 | first pass |
+| astrology gifts | 120 | first pass |
+| zodiac necklace | 214 | first pass |
+| evil eye gifts | 103 | first pass |
+| lucky charm gifts | 39 | first pass |
+| lavender gifts | 208 | first pass |
+| matcha gifts | 188 | first pass |
+
+## Sweep 112 (2026-12-15 05:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| coffee lover gifts aesthetic | 0 | — |
+| bookish gifts | 222 | first pass |
+| dark academia decor | 221 | first pass |
+| retro gifts | 218 | first pass |
+| y2k gifts | 78 | first pass |
+| easter basket stuffers | 205 | first pass |
+| spring cleaning | 213 | first pass |
+| new year resolution | 239 | first pass |
+| dry january | 210 | first pass |
+| lent | 373 | lenny kravitz drummer, lenticular clouds |
+| tax season | 260 | — |
+| spring break essentials | 16 | first pass |

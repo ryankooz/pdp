@@ -1,0 +1,65 @@
+{
+ "run": 65,
+ "rows": [
+  {
+   "seed": "gift basket for women",
+   "count": 369,
+   "new": []
+  },
+  {
+   "seed": "gift box",
+   "count": 357,
+   "new": []
+  },
+  {
+   "seed": "mystery box",
+   "count": 364,
+   "new": []
+  },
+  {
+   "seed": "subscription box",
+   "count": 233,
+   "new": []
+  },
+  {
+   "seed": "advent calendar 2027",
+   "count": 298,
+   "new": []
+  },
+  {
+   "seed": "countdown calendar",
+   "count": 313,
+   "new": []
+  },
+  {
+   "seed": "memory box",
+   "count": 328,
+   "new": []
+  },
+  {
+   "seed": "keepsake box",
+   "count": 319,
+   "new": []
+  },
+  {
+   "seed": "shadow box",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "time capsule",
+   "count": 329,
+   "new": []
+  },
+  {
+   "seed": "baby keepsake",
+   "count": 265,
+   "new": []
+  },
+  {
+   "seed": "handprint kit",
+   "count": 214,
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "run": 64,
+ "rows": [
+  {
+   "seed": "gifts for widow",
+   "count": 87,
+   "new": []
+  },
+  {
+   "seed": "gifts for someone grieving",
+   "count": 125,
+   "new": []
+  },
+  {
+   "seed": "gifts for someone moving away",
+   "count": 112,
+   "new": []
+  },
+  {
+   "seed": "gifts for someone going to college",
+   "count": 61,
+   "new": []
+  },
+  {
+   "seed": "gifts for military deployment",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "gifts for long distance boyfriend",
+   "count": 133,
+   "new": []
+  },
+  {
+   "seed": "care package ideas",
+   "count": 85,
+   "new": []
+  },
+  {
+   "seed": "care package for college students",
+   "count": 68,
+   "new": []
+  },
+  {
+   "seed": "care package for sick friend",
+   "count": 43,
+   "new": []
+  },
+  {
+   "seed": "self care box",
+   "count": 234,
+   "new": []
+  },
+  {
+   "seed": "spa gift basket",
+   "count": 233,
+   "new": []
+  },
+  {
+   "seed": "gift basket for men",
+   "count": 333,
+   "new": []
+  }
+ ]
+}

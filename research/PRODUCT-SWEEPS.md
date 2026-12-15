@@ -1052,3 +1052,71 @@
 | incense | 334 | first pass |
 | salt lamp | 348 | first pass |
 | lava lamp | 351 | first pass |
+
+## Sweep 63 (2026-12-15 02:28 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| neon sign | 365 | first pass |
+| led strip lights | 328 | first pass |
+| gifts for nurses | 291 | first pass |
+| gifts for teachers end of year | 82 | first pass |
+| gifts for coaches | 189 | first pass |
+| gifts for mailman | 49 | first pass |
+| gifts for caregivers | 101 | first pass |
+| gifts for hospice nurse | 14 | first pass |
+| gifts for cancer patients | 172 | first pass |
+| gifts for someone in hospital | 99 | first pass |
+| gifts after surgery | 169 | first pass |
+| gifts for new moms postpartum | 59 | first pass |
+
+## Sweep 64 (2026-12-15 02:31 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for widow | 87 | first pass |
+| gifts for someone grieving | 125 | first pass |
+| gifts for someone moving away | 112 | first pass |
+| gifts for someone going to college | 61 | first pass |
+| gifts for military deployment | 9 | first pass |
+| gifts for long distance boyfriend | 133 | first pass |
+| care package ideas | 85 | first pass |
+| care package for college students | 68 | first pass |
+| care package for sick friend | 43 | first pass |
+| self care box | 234 | first pass |
+| spa gift basket | 233 | first pass |
+| gift basket for men | 333 | first pass |
+
+## Sweep 65 (2026-12-15 02:34 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gift basket for women | 369 | first pass |
+| gift box | 357 | first pass |
+| mystery box | 364 | first pass |
+| subscription box | 233 | first pass |
+| advent calendar 2027 | 298 | first pass |
+| countdown calendar | 313 | first pass |
+| memory box | 328 | first pass |
+| keepsake box | 319 | first pass |
+| shadow box | 346 | first pass |
+| time capsule | 329 | first pass |
+| baby keepsake | 265 | first pass |
+| handprint kit | 214 | first pass |
+
+## Sweep 66 (2026-12-15 02:37 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| paw print kit | 225 | first pass |
+| photo album | 347 | first pass |
+| scrapbook kit | 322 | first pass |
+| journal for women | 355 | first pass |
+| guided journal | 273 | first pass |
+| prayer journal | 343 | first pass |
+| gratitude journal | 346 | first pass |
+| 5 year journal | 259 | first pass |
+| recipe book blank | 196 | first pass |
+| family tree gift | 101 | first pass |
+| heritage gift | 170 | first pass |
+| dna gift | 102 | first pass |

@@ -1,0 +1,75 @@
+{
+ "run": 342,
+ "rows": [
+  {
+   "seed": "matcha whisk set",
+   "count": 317,
+   "new": []
+  },
+  {
+   "seed": "coffee lover gifts",
+   "count": 125,
+   "new": []
+  },
+  {
+   "seed": "boba gifts",
+   "count": 105,
+   "new": []
+  },
+  {
+   "seed": "latte art kit",
+   "count": 40,
+   "new": []
+  },
+  {
+   "seed": "coffee bar accessories",
+   "count": 304,
+   "new": []
+  },
+  {
+   "seed": "espresso accessories",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "pour over coffee set",
+   "count": 225,
+   "new": []
+  },
+  {
+   "seed": "iced coffee cup",
+   "count": 330,
+   "new": []
+  },
+  {
+   "seed": "coffee lover gifts aesthetic",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "bookish gifts",
+   "count": 224,
+   "new": [
+    "bookish gifts and accessories",
+    "bookish gifts audiobook",
+    "bookish gifts box for women",
+    "bookish gifts bull",
+    "bookish gifts hockey",
+    "bookish gifts lego",
+    "bookish gifts pins"
+   ]
+  },
+  {
+   "seed": "dark academia decor",
+   "count": 220,
+   "new": [
+    "dark academia decor but nerdy"
+   ]
+  },
+  {
+   "seed": "retro gifts",
+   "count": 218,
+   "new": []
+  }
+ ]
+}

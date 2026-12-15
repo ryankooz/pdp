@@ -5795,3 +5795,37 @@
 | lucky charm gifts | 39 | first pass |
 | lavender gifts | 206 | lavender gift set small, lavender gift set under 10 |
 | matcha gifts | 191 | matcha gift set made in usa, matcha gift set with holder, matcha gift set with matcha, matcha gifts for boys |
+
+## Sweep 342 (2026-12-15 18:12 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| matcha whisk set | 317 | first pass |
+| coffee lover gifts | 125 | first pass |
+| boba gifts | 105 | first pass |
+| latte art kit | 40 | first pass |
+| coffee bar accessories | 304 | first pass |
+| espresso accessories | 324 | first pass |
+| pour over coffee set | 225 | first pass |
+| iced coffee cup | 330 | first pass |
+| coffee lover gifts aesthetic | 0 | — |
+| bookish gifts | 224 | bookish gifts and accessories, bookish gifts audiobook, bookish gifts box for women, bookish gifts bull, bookish gifts hockey, bookish gifts lego, bookish gifts pins |
+| dark academia decor | 220 | dark academia decor but nerdy |
+| retro gifts | 218 | first pass |
+
+## Sweep 343 (2026-12-15 18:15 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| y2k gifts | 78 | first pass |
+| gifts for bourbon lovers | 57 | gifts for bourbon lovers men unique |
+| gifts for car guys | 142 | gifts for car guys that have everything |
+| gifts for outdoorsmen | 188 | gifts for outdoorsy girlfriend |
+| gifts for fishermen | 193 | gifts for fishermen boy |
+| gifts for gardeners men | 20 | first pass |
+| gifts for cigar lovers | 42 | first pass |
+| gifts for poker players | 24 | first pass |
+| gifts for runners | 262 | gifts for runners and bicyclist, gifts for runners fun, gifts for runners mile tracker, gifts for runners women under 25 |
+| gifts for gym lovers men | 29 | first pass |
+| gifts for coffee lovers men | 19 | gifts for coffee lovers men pods |
+| gifts for men who like to cook | 114 | — |

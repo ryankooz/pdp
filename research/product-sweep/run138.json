@@ -1,0 +1,69 @@
+{
+ "run": 138,
+ "rows": [
+  {
+   "seed": "personalized dog collar",
+   "count": 291,
+   "new": []
+  },
+  {
+   "seed": "custom house portrait",
+   "count": 48,
+   "new": []
+  },
+  {
+   "seed": "personalized recipe",
+   "count": 244,
+   "new": []
+  },
+  {
+   "seed": "family name sign",
+   "count": 117,
+   "new": []
+  },
+  {
+   "seed": "personalized jewelry box",
+   "count": 235,
+   "new": []
+  },
+  {
+   "seed": "custom photo blanket",
+   "count": 219,
+   "new": []
+  },
+  {
+   "seed": "personalized coffee mug",
+   "count": 306,
+   "new": []
+  },
+  {
+   "seed": "custom name necklace",
+   "count": 318,
+   "new": []
+  },
+  {
+   "seed": "sleep mask",
+   "count": 343,
+   "new": []
+  },
+  {
+   "seed": "blackout curtains travel",
+   "count": 54,
+   "new": []
+  },
+  {
+   "seed": "travel pillow",
+   "count": 337,
+   "new": [
+    "travel pillow for plane"
+   ]
+  },
+  {
+   "seed": "packing cubes",
+   "count": 345,
+   "new": [
+    "packing cubes kmart"
+   ]
+  }
+ ]
+}

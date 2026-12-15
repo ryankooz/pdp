@@ -2310,3 +2310,37 @@
 | sunrise alarm clock | 339 | first pass |
 | light therapy lamp | 308 | first pass |
 | white noise machine | 335 | first pass |
+
+## Sweep 137 (2026-12-15 06:31 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| personalized cutting board | 296 | first pass |
+| custom pet portrait | 258 | first pass |
+| custom map print | 59 | first pass |
+| personalized blanket | 351 | first pass |
+| custom bobblehead | 248 | first pass |
+| personalized puzzle | 293 | first pass |
+| custom face socks | 145 | first pass |
+| personalized ornament | 353 | first pass |
+| personalized book for kids | 165 | first pass |
+| custom song | 268 | first pass |
+| personalized wine glass | 286 | first pass |
+| custom doormat | 226 | first pass |
+
+## Sweep 138 (2026-12-15 06:35 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| personalized dog collar | 291 | first pass |
+| custom house portrait | 48 | first pass |
+| personalized recipe | 244 | first pass |
+| family name sign | 117 | first pass |
+| personalized jewelry box | 235 | first pass |
+| custom photo blanket | 219 | first pass |
+| personalized coffee mug | 306 | first pass |
+| custom name necklace | 318 | first pass |
+| sleep mask | 343 | first pass |
+| blackout curtains travel | 54 | first pass |
+| travel pillow | 337 | travel pillow for plane |
+| packing cubes | 345 | packing cubes kmart |

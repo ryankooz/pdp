@@ -2752,3 +2752,37 @@
 | dog bed calming | 152 | first pass |
 | kitchen gadgets 2027 | 6 | first pass |
 | air fryer accessories | 268 | first pass |
+
+## Sweep 163 (2026-12-15 07:57 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| kayak accessories | 229 | first pass |
+| paddle board accessories | 190 | first pass |
+| camping gadgets for women | 26 | first pass |
+| hiking gear for beginners | 50 | first pass |
+| beach wagon | 273 | first pass |
+| pickleball accessories | 214 | first pass |
+| tennis gifts | 222 | first pass |
+| disc golf gifts | 72 | first pass |
+| hammock camping | 224 | first pass |
+| ebike accessories | 301 | first pass |
+| running gear for beginners | 128 | first pass |
+| swim accessories | 213 | first pass |
+
+## Sweep 164 (2026-12-15 08:01 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gym accessories for women | 121 | first pass |
+| yoga accessories | 223 | first pass |
+| pilates at home | 224 | first pass |
+| walking pad accessories | 59 | first pass |
+| home gym ideas small space | 28 | first pass |
+| outdoor games for adults | 180 | first pass |
+| air fryer liners | 354 | first pass |
+| stanley cup accessories | 336 | first pass |
+| water bottle with straw | 309 | first pass |
+| ice maker | 333 | first pass |
+| cold brew maker | 262 | first pass |
+| milk frother | 337 | first pass |

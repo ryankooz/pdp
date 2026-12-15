@@ -1,0 +1,65 @@
+{
+ "run": 163,
+ "rows": [
+  {
+   "seed": "kayak accessories",
+   "count": 229,
+   "new": []
+  },
+  {
+   "seed": "paddle board accessories",
+   "count": 190,
+   "new": []
+  },
+  {
+   "seed": "camping gadgets for women",
+   "count": 26,
+   "new": []
+  },
+  {
+   "seed": "hiking gear for beginners",
+   "count": 50,
+   "new": []
+  },
+  {
+   "seed": "beach wagon",
+   "count": 273,
+   "new": []
+  },
+  {
+   "seed": "pickleball accessories",
+   "count": 214,
+   "new": []
+  },
+  {
+   "seed": "tennis gifts",
+   "count": 222,
+   "new": []
+  },
+  {
+   "seed": "disc golf gifts",
+   "count": 72,
+   "new": []
+  },
+  {
+   "seed": "hammock camping",
+   "count": 224,
+   "new": []
+  },
+  {
+   "seed": "ebike accessories",
+   "count": 301,
+   "new": []
+  },
+  {
+   "seed": "running gear for beginners",
+   "count": 128,
+   "new": []
+  },
+  {
+   "seed": "swim accessories",
+   "count": 213,
+   "new": []
+  }
+ ]
+}

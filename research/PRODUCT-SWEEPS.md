@@ -372,3 +372,71 @@
 | easter basket stuffers | 205 | first pass |
 | spring cleaning | 213 | first pass |
 | new year resolution | 239 | first pass |
+
+## Sweep 23 (2026-12-14 23:57 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dry january | 210 | first pass |
+| lent | 373 | first pass |
+| tax season | 261 | first pass |
+| spring break essentials | 16 | first pass |
+| small apartment must haves | 18 | first pass |
+| renter friendly | 307 | first pass |
+| work from home must haves | 27 | first pass |
+| night shift must haves | 11 | first pass |
+| long hair must haves | 3 | first pass |
+| curly hair must haves | 21 | first pass |
+| big dog must haves | 4 | first pass |
+| senior dog must haves | 7 | first pass |
+
+## Sweep 24 (2026-12-15 00:00 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| indoor cat enrichment | 33 | first pass |
+| tall people problems | 93 | first pass |
+| short people problems | 54 | first pass |
+| left handed gifts | 58 | first pass |
+| commuter must haves | 13 | first pass |
+| road trip must haves | 61 | first pass |
+| new driver gifts | 63 | first pass |
+| first apartment checklist | 142 | first pass |
+| dorm must haves | 80 | first pass |
+| college essentials | 273 | first pass |
+| moving out essentials | 61 | first pass |
+| home office ideas | 186 | first pass |
+
+## Sweep 25 (2026-12-15 00:03 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| self care gifts | 274 | first pass |
+| spa day at home | 171 | first pass |
+| bath lover gifts | 14 | first pass |
+| candle lover gifts | 12 | first pass |
+| cozy gifts | 292 | first pass |
+| hygge | 361 | first pass |
+| cold weather must haves | 35 | first pass |
+| winter must haves | 146 | first pass |
+| heated | 313 | first pass |
+| hand warmers | 361 | first pass |
+| gamer gifts | 279 | first pass |
+| gym must haves | 79 | first pass |
+
+## Sweep 26 (2026-12-15 00:07 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| running must haves | 60 | first pass |
+| book lovers gift | 162 | first pass |
+| kindle accessories | 324 | first pass |
+| fishing gifts | 290 | first pass |
+| camping gadgets | 233 | first pass |
+| baking must haves | 48 | first pass |
+| coffee bar | 340 | first pass |
+| tea lover gifts | 73 | first pass |
+| moon lamp | 317 | first pass |
+| satisfying gadgets | 33 | first pass |
+| weird useful products | 10 | first pass |
+| optical illusion lamp | 23 | first pass |

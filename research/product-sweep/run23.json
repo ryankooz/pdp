@@ -1,0 +1,65 @@
+{
+ "run": 23,
+ "rows": [
+  {
+   "seed": "dry january",
+   "count": 210,
+   "new": []
+  },
+  {
+   "seed": "lent",
+   "count": 373,
+   "new": []
+  },
+  {
+   "seed": "tax season",
+   "count": 261,
+   "new": []
+  },
+  {
+   "seed": "spring break essentials",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "small apartment must haves",
+   "count": 18,
+   "new": []
+  },
+  {
+   "seed": "renter friendly",
+   "count": 307,
+   "new": []
+  },
+  {
+   "seed": "work from home must haves",
+   "count": 27,
+   "new": []
+  },
+  {
+   "seed": "night shift must haves",
+   "count": 11,
+   "new": []
+  },
+  {
+   "seed": "long hair must haves",
+   "count": 3,
+   "new": []
+  },
+  {
+   "seed": "curly hair must haves",
+   "count": 21,
+   "new": []
+  },
+  {
+   "seed": "big dog must haves",
+   "count": 4,
+   "new": []
+  },
+  {
+   "seed": "senior dog must haves",
+   "count": 7,
+   "new": []
+  }
+ ]
+}

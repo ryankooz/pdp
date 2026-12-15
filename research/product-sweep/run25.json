@@ -1,0 +1,65 @@
+{
+ "run": 25,
+ "rows": [
+  {
+   "seed": "self care gifts",
+   "count": 274,
+   "new": []
+  },
+  {
+   "seed": "spa day at home",
+   "count": 171,
+   "new": []
+  },
+  {
+   "seed": "bath lover gifts",
+   "count": 14,
+   "new": []
+  },
+  {
+   "seed": "candle lover gifts",
+   "count": 12,
+   "new": []
+  },
+  {
+   "seed": "cozy gifts",
+   "count": 292,
+   "new": []
+  },
+  {
+   "seed": "hygge",
+   "count": 361,
+   "new": []
+  },
+  {
+   "seed": "cold weather must haves",
+   "count": 35,
+   "new": []
+  },
+  {
+   "seed": "winter must haves",
+   "count": 146,
+   "new": []
+  },
+  {
+   "seed": "heated",
+   "count": 313,
+   "new": []
+  },
+  {
+   "seed": "hand warmers",
+   "count": 361,
+   "new": []
+  },
+  {
+   "seed": "gamer gifts",
+   "count": 279,
+   "new": []
+  },
+  {
+   "seed": "gym must haves",
+   "count": 79,
+   "new": []
+  }
+ ]
+}

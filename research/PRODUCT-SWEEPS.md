@@ -7427,3 +7427,37 @@
 | backyard movie night | 213 | backyard movie night chair, backyard movie night inflatable |
 | camping in backyard | 65 | first pass |
 | indoor camping | 227 | indoor camping fort, indoor camping stove butane, indoor camping supplies, indoor camping tent for boys |
+
+## Sweep 438 (2026-12-15 23:41 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| needlepoint kit | 339 | first pass |
+| cross stitch kit for beginners | 195 | first pass |
+| wood burning kit | 296 | first pass |
+| macrame kit | 250 | first pass |
+| stained glass kit | 320 | first pass |
+| rug tufting kit | 81 | first pass |
+| candle making kit for adults | 235 | first pass |
+| perfume making kit | 197 | first pass |
+| resin kit for beginners | 155 | first pass |
+| paint by numbers for adults | 302 | first pass |
+| tiny house kit | 246 | first pass |
+| miniature kit for adults | 44 | first pass |
+
+## Sweep 439 (2026-12-15 23:44 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| lego flowers alternative | 24 | first pass |
+| wooden puzzle 3d for adults | 74 | first pass |
+| model ship kit | 192 | first pass |
+| knitting kit for beginners | 145 | first pass |
+| watercolor kit for beginners | 45 | first pass |
+| calligraphy kit for beginners | 38 | first pass |
+| polymer clay kit | 265 | first pass |
+| fort building kit | 271 | fort building kit age 8, fort building kit kids 3-5, fort building kit kids 5, fort building kit space, fort building kit space age 9 magnetic |
+| play tent for | 260 | inside play tent for boys, play tent for babies |
+| teepee for kids | 205 | first pass |
+| reading nook for kids | 139 | — |
+| kids room ideas | 199 | first pass |

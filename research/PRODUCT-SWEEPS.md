@@ -2412,3 +2412,20 @@
 | compression bag | 267 | first pass |
 | portable charger | 340 | portable charger for iphone duo |
 | phone tripod | 320 | first pass |
+
+## Sweep 143 (2026-12-15 06:51 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to prevent | 231 | first pass |
+| how to protect | 230 | first pass |
+| how to make last longer | 84 | first pass |
+| how to keep from | 192 | first pass |
+| how to stop from | 188 | first pass |
+| how to get rid of | 304 | first pass |
+| how to deal with | 309 | first pass |
+| how to survive | 345 | first pass |
+| how to make it easier to | 184 | first pass |
+| how to make my | 256 | first pass |
+| how to keep my | 213 | first pass |
+| how to stop my | 206 | first pass |

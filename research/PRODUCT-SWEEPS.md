@@ -3449,3 +3449,37 @@
 | smart ring | 347 | first pass |
 | sleep tracker | 321 | first pass |
 | hair growth | 334 | hair growth hims, hair growth maniac, hair growth products for black women, hair growth rosemary oil |
+
+## Sweep 204 (2026-12-15 10:17 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for 9 year old girl who has everything | 80 | first pass |
+| gifts for 11 year old boy | 343 | first pass |
+| gifts for 13 year old girl | 304 | first pass |
+| gifts for teenage girl | 250 | first pass |
+| tween girl gifts | 274 | first pass |
+| gifts for 10 year old boy | 368 | first pass |
+| stem gifts for | 270 | first pass |
+| science kit for | 282 | first pass |
+| craft kit for girls | 111 | first pass |
+| jewelry making kit | 326 | first pass |
+| bracelet making kit | 347 | first pass |
+| sewing kit for kids | 236 | first pass |
+
+## Sweep 205 (2026-12-15 10:21 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| art set for kids | 232 | first pass |
+| sketch book set | 124 | first pass |
+| drawing kit for teens | 115 | first pass |
+| nail kit for kids | 187 | first pass |
+| makeup kit for kids | 218 | first pass |
+| spa kit for girls | 73 | first pass |
+| sleepover party | 298 | first pass |
+| scalp massager | 348 | first pass |
+| hair dryer brush | 337 | first pass |
+| hair straightener | 324 | first pass |
+| curling iron | 337 | first pass |
+| hair clips | 336 | first pass |

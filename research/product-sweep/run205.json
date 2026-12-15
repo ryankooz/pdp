@@ -1,0 +1,65 @@
+{
+ "run": 205,
+ "rows": [
+  {
+   "seed": "art set for kids",
+   "count": 232,
+   "new": []
+  },
+  {
+   "seed": "sketch book set",
+   "count": 124,
+   "new": []
+  },
+  {
+   "seed": "drawing kit for teens",
+   "count": 115,
+   "new": []
+  },
+  {
+   "seed": "nail kit for kids",
+   "count": 187,
+   "new": []
+  },
+  {
+   "seed": "makeup kit for kids",
+   "count": 218,
+   "new": []
+  },
+  {
+   "seed": "spa kit for girls",
+   "count": 73,
+   "new": []
+  },
+  {
+   "seed": "sleepover party",
+   "count": 298,
+   "new": []
+  },
+  {
+   "seed": "scalp massager",
+   "count": 348,
+   "new": []
+  },
+  {
+   "seed": "hair dryer brush",
+   "count": 337,
+   "new": []
+  },
+  {
+   "seed": "hair straightener",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "curling iron",
+   "count": 337,
+   "new": []
+  },
+  {
+   "seed": "hair clips",
+   "count": 336,
+   "new": []
+  }
+ ]
+}

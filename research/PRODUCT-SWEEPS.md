@@ -4945,3 +4945,37 @@
 | lavender eye pillow | 148 | lavender eye pillow cooling |
 | bath pillow | 326 | bath pillow and back rest, bath pillow and table, bath pillow back, bath pillow comfortable, bath pillow hanging, bath pillow hook, bath pillow hot tub, bath pillow jetted tub, bath pillow luxury bathtub pillow black, bath pillow neck and back, bath pillow over side of tub, bath pillow simple |
 | bath caddy | 274 | bath caddy bridge, bath caddy for girls, bath caddy silicone, bath caddy spa |
+
+## Sweep 292 (2026-12-15 15:17 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| car accessories for women | 347 | first pass |
+| first car gifts | 45 | first pass |
+| 16th birthday gifts | 188 | first pass |
+| car seat gap filler | 303 | first pass |
+| car visor organizer | 215 | first pass |
+| car cup holder expander | 182 | first pass |
+| car emergency kit for teen | 17 | first pass |
+| cute car accessories | 272 | first pass |
+| shower steamers | 366 | shower steamers clean, shower steamers destress, shower steamers hinoki, shower steamers holiday, shower steamers individual packets, shower steamers kids cough, shower steamers lilac, shower steamers musee, shower steamers organic natural, shower steamers purple, shower steamers recovery, shower steamers with dish |
+| foot soak tub | 207 | foot soak tub for dogs, foot soak tub with rollers |
+| pedicure kit | 287 | pedicure kit case, pedicure kit gift basket, pedicure kit peppermint, pedicure kit with polish |
+| callus remover | 341 | callus remover applicator brush, callus remover hands weightlifting, callus remover kids, callus remover men, callus remover on toes, callus remover tool file, callus remover with cover, corn callus remover for feet, foot callus remover battery operated |
+
+## Sweep 293 (2026-12-15 15:20 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| heel balm socks | 24 | first pass |
+| moisturizing gloves | 223 | moisturizing gloves overnight women |
+| lip mask | 340 | lip mask bulk 100 pack, lip mask chapstick, lip mask dead skin, lip mask e, lip mask eco, lip mask holiday set, lip mask in orders, lip mask jason wu, lip mask korean overnight, lip mask korean patches, lip mask laneige gingerbread, lip mask peptide |
+| under eye patches | 338 | under eye patches energy, under eye patches individually wrapped 10 pack, under eye patches kids 10-12, under eye patches kitsch, under eye patches maree, under eye patches niacinamide, under eye patches with vitamin c |
+| nose strips | 331 | nose strips breathe, nose strips cotton pads, nose strips creme, nose strips runner, nose strips that help you breathe better, nose strips walgreens brand |
+| pimple patches | 355 | hydrocolloid pimple patches large, korean pimple patches dr melaxin, pimple patches epielle, pimple patches hearts, pimple patches j, pimple patches pink stars, pimple patches sensitive skin, pimple patches tween girls, snoopy pimple patches starface, viral pimple patches |
+| acne patches | 329 | acne patches amazon basics, acne patches blackheads, acne patches clearasil, acne patches dark spots, acne patches invisible under makeup, acne patches omma |
+| razor bump | 297 | razor bump control, razor bump ingrown hair treatment buttock, razor bump roller treatment ingrown hair, razor bump treatment face |
+| ingrown hair | 351 | ingrown hair acne serum, ingrown hair asmr, ingrown hair cleanser, ingrown hair fsa, ingrown hair gloves, ingrown hair mist, ingrown hair oil after waxing, ingrown hair ointment for men, ingrown hair pictures, wizker ingrown hair brush |
+| beard kit | 303 | beard kit blade, beard kit clearance, beard kit goldworld, beard kit hims, beard kit leather, beard kit light scent, beard kit lux, beard kit no coconut oil, beard kit no label, beard kit shaver, beard kit tiny, beard kit with scissors |
+| beard straightener | 272 | beard straightener brush cordless, beard straightening perm |
+| nose hair trimmer | 341 | nose hair trimmer gentle, nose hair trimmer hand, nose hair trimmer in spanish, nose hair trimmer royal, nose hair trimmer slim |

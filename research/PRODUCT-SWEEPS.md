@@ -6271,3 +6271,37 @@
 | gift for someone who loves coffee | 40 | first pass |
 | gift for someone who loves plants | 37 | first pass |
 | personalized cutting board | 295 | personalized cutting board abuela, personalized cutting board beach theme, personalized cutting board bread, personalized cutting board circle, personalized cutting board established, personalized cutting board king of the grill, personalized cutting board name, personalized cutting board simple |
+
+## Sweep 370 (2026-12-15 19:48 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sourdough tools | 221 | first pass |
+| sourdough gifts | 148 | first pass |
+| bread making kit | 216 | first pass |
+| banneton | 324 | first pass |
+| bread lame | 291 | first pass |
+| sourdough jar | 275 | first pass |
+| bread bags reusable | 88 | first pass |
+| pasta making kit | 123 | first pass |
+| baking gifts for her | 27 | first pass |
+| custom pet portrait | 258 | custom pet portrait phone case galaxy s23, custom pet portrait step brothers |
+| custom map print | 58 | — |
+| personalized blanket | 349 | personalized blanket and throws, personalized blanket dog memorial, personalized blanket gifts for girlfriend, personalized blanket hunting, personalized blanket kids boy, personalized blanket loss of husband, personalized blanket love, personalized blanket multiple photos, personalized blanket niece, personalized blanket no pictures, personalized blanket of cats, personalized blanket red |
+
+## Sweep 371 (2026-12-15 19:52 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| custom bobblehead | 250 | custom bobblehead doll from photo, custom bobblehead sports theme, custom bobblehead with bass guitar |
+| personalized puzzle | 294 | personalized puzzle and frame, personalized puzzle cube, personalized puzzle name boy, personalized puzzle piece evry piece matters, personalized puzzle small |
+| custom face socks | 147 | custom face socks adults, custom face socks for toddler, custom face socks gag gift, custom face socks size xl |
+| personalized ornament | 352 | personalized axolotl ornament, personalized ornament ai, personalized ornament craft kit, personalized ornament dinosaur, personalized ornament dog memorial, personalized ornament irish, personalized ornament just name, personalized ornament little boy, personalized ornament married couple, personalized ornament moose, personalized ornament mr and mrs, personalized ornament nails |
+| personalized book for kids | 165 | personalized book for kids 4 |
+| custom song | 269 | custom song cover posters, custom song lyrics gift, custom song lyrics poster, custom song photo plaque |
+| personalized wine glass | 288 | personalized wine glass initial, personalized wine glass letter d, personalized wine glass letter s, personalized wine glass letter z, personalized wine glass thermal, personalized wine glass two, personalized wine glass with butterflies, personalized wine glasses dog, personalized wine glasses mr and mrs |
+| custom doormat | 226 | custom doormat pink |
+| personalized dog collar | 291 | personalized dog collar blue, personalized dog collar engraved id tag, personalized dog collar for large male dog, personalized dog collar medium female, personalized dog collar neoprene, personalized dog collar photo, personalized dog collar silver clasp, personalized dog collar with engraved nameplate |
+| custom house portrait | 48 | first pass |
+| personalized recipe | 242 | custom recipe ark calculator, personalized recipe cards 5 x 7 |
+| family name sign | 117 | family name sign with all names, family name sign wood white, family name sign wooden |

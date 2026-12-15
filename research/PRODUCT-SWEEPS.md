@@ -3279,3 +3279,37 @@
 | red light therapy | 346 | red light therapy planet fitness benefits |
 | massage gun | 346 | first pass |
 | neck massager | 345 | first pass |
+
+## Sweep 194 (2026-12-15 09:44 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to make my room cozy | 80 | first pass |
+| how to make my apartment feel | 142 | first pass |
+| how to decorate a small | 196 | first pass |
+| how to make a gift basket | 175 | first pass |
+| how to surprise my girlfriend | 108 | first pass |
+| how to surprise my boyfriend | 100 | first pass |
+| how to surprise my wife | 91 | first pass |
+| how to surprise my husband | 126 | first pass |
+| date night ideas at home | 150 | first pass |
+| anniversary ideas at home | 127 | first pass |
+| how to make bedroom romantic | 38 | first pass |
+| how to entertain toddler | 100 | first pass |
+
+## Sweep 195 (2026-12-15 09:47 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to keep teenager | 138 | first pass |
+| rainy day activities for | 195 | first pass |
+| snow day activities | 140 | first pass |
+| winter activities for kids indoor | 42 | first pass |
+| things to do in january | 202 | first pass |
+| new year reset | 62 | first pass |
+| how to start the year | 48 | first pass |
+| foot massager | 338 | foot massager reviews |
+| back stretcher | 293 | first pass |
+| posture corrector | 344 | first pass |
+| yoga mat | 325 | first pass |
+| resistance bands | 350 | first pass |

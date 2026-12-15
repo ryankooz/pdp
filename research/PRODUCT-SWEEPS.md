@@ -2718,3 +2718,37 @@
 | dog coat | 339 | first pass |
 | dog raincoat | 313 | first pass |
 | cat tree | 314 | first pass |
+
+## Sweep 161 (2026-12-15 07:51 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| 30th birthday gifts for her | 171 | first pass |
+| 30th birthday gifts for him | 173 | first pass |
+| 40th birthday gifts for women | 208 | first pass |
+| 40th birthday gifts for men | 180 | first pass |
+| 50th birthday gifts for women | 214 | first pass |
+| 50th birthday gifts for men | 160 | first pass |
+| 60th birthday gifts for women | 290 | first pass |
+| 60th birthday gifts for men | 222 | first pass |
+| 70th birthday gifts for mom | 81 | first pass |
+| 80th birthday gifts for grandma | 14 | first pass |
+| sweet 16 gifts | 184 | first pass |
+| 18th birthday gifts | 209 | first pass |
+
+## Sweep 162 (2026-12-15 07:54 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| 21st birthday gifts | 217 | first pass |
+| milestone birthday ideas | 203 | first pass |
+| birthday box for her | 60 | first pass |
+| birthday basket for him | 141 | first pass |
+| birthday gifts for mom from daughter | 107 | first pass |
+| birthday gifts for dad from daughter | 96 | first pass |
+| birthday gifts for wife who has everything | 37 | first pass |
+| birthday gifts for husband who has everything | 53 | first pass |
+| cat bed | 323 | first pass |
+| dog bed calming | 152 | first pass |
+| kitchen gadgets 2027 | 6 | first pass |
+| air fryer accessories | 268 | first pass |

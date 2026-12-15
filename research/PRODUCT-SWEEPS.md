@@ -4911,3 +4911,37 @@
 | cooling towel | 331 | cooling towel for sauna, cooling towel gift, cooling towel headband, cooling towel multi pack, cooling towel roxun, cooling towels maroon, soccer cooling towels |
 | cooling pillow | 352 | cooling pillow cases set of 2, cooling pillow generic, cooling pillow grey, cooling pillow king size gel, cooling pillow lovely rest, cooling pillow not thick, cooling pillow outlast, cooling pillow top mattress cover, cooling pillow with washable cover |
 | cooling blanket | 348 | cooling blanket adult, cooling blanket burgundy, cooling blanket down alternative, cooling blanket for adults, cooling blanket king size clearance, cooling blanket light green, cooling blanket linen, cooling blanket maroon, cooling blanket navy queen, cooling blanket neutral, cooling blanket next day, cooling blanket on clearance |
+
+## Sweep 290 (2026-12-15 15:10 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| leprechaun trap kit | 21 | first pass |
+| leprechaun gifts for kids | 16 | first pass |
+| tooth fairy kit | 115 | first pass |
+| tooth fairy gifts | 168 | first pass |
+| easter bunny visit kit | 0 | — |
+| elf on the shelf alternative | 54 | first pass |
+| 100th day of school gifts | 11 | first pass |
+| first lost tooth | 119 | first pass |
+| kindness elves | 51 | first pass |
+| birthday fairy | 204 | first pass |
+| santa key | 229 | first pass |
+| north pole breakfast | 72 | first pass |
+
+## Sweep 291 (2026-12-15 15:13 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| night sweats sheets | 55 | first pass |
+| portable neck fan | 252 | portable neck fan aliexpress, portable neck fan for cruise, portable neck fan with neck support, portable neck fans hands free |
+| handheld fan | 352 | handheld fan and flashlight, handheld fan asian, handheld fan eyelash, handheld fan for hot flashes, handheld fan h-12244w, handheld fan life 9, handheld fan no battery, handheld fan rechargeable with misting, handheld fan stroller |
+| desk fan quiet | 114 | first pass |
+| cooling vest | 234 | cooling vest for women with ms |
+| ice pack for neck | 188 | ice pack for neck and back of head |
+| heat pack microwavable | 144 | heat pack microwavable cat |
+| rice bag heating pad | 66 | first pass |
+| neck wrap heated | 145 | neck wrap heated cordless |
+| lavender eye pillow | 148 | lavender eye pillow cooling |
+| bath pillow | 326 | bath pillow and back rest, bath pillow and table, bath pillow back, bath pillow comfortable, bath pillow hanging, bath pillow hook, bath pillow hot tub, bath pillow jetted tub, bath pillow luxury bathtub pillow black, bath pillow neck and back, bath pillow over side of tub, bath pillow simple |
+| bath caddy | 274 | bath caddy bridge, bath caddy for girls, bath caddy silicone, bath caddy spa |

@@ -6475,3 +6475,37 @@
 | how to keep my | 213 | how to keep my order private from family members |
 | how to stop my | 206 | how to stop my sister from becoming the villainess |
 | how to help my dog | 185 | first pass |
+
+## Sweep 382 (2026-12-15 20:29 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| farewell gifts for coworkers | 236 | first pass |
+| going away gifts for coworker | 88 | first pass |
+| leaving job gifts | 52 | first pass |
+| new job gifts | 151 | first pass |
+| new job gifts for her | 26 | first pass |
+| promotion gifts | 182 | first pass |
+| congratulations on your new job gifts | 15 | first pass |
+| moving away gifts for friend | 46 | first pass |
+| long distance friendship gifts | 111 | first pass |
+| first day of new job | 162 | first pass |
+| new manager gifts | 14 | first pass |
+| going away party decorations | 130 | first pass |
+
+## Sweep 383 (2026-12-15 20:33 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to help my cat | 164 | first pass |
+| how to help my mom | 62 | first pass |
+| how to help my toddler | 103 | first pass |
+| how to help elderly parents | 50 | first pass |
+| how to make winter | 186 | how to get winter jacket, how to make jason winters tea |
+| how to make a small | 200 | first pass |
+| how to keep warm | 195 | how to keep turkey warm without drying it out |
+| gifts for parents who live far away | 13 | first pass |
+| digital photo frame for grandparents | 22 | first pass |
+| video calling device for seniors | 16 | first pass |
+| simple phone for elderly | 100 | first pass |
+| gps tracker for elderly | 96 | first pass |

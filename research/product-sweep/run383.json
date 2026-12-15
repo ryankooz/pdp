@@ -1,0 +1,70 @@
+{
+ "run": 383,
+ "rows": [
+  {
+   "seed": "how to help my cat",
+   "count": 164,
+   "new": []
+  },
+  {
+   "seed": "how to help my mom",
+   "count": 62,
+   "new": []
+  },
+  {
+   "seed": "how to help my toddler",
+   "count": 103,
+   "new": []
+  },
+  {
+   "seed": "how to help elderly parents",
+   "count": 50,
+   "new": []
+  },
+  {
+   "seed": "how to make winter",
+   "count": 186,
+   "new": [
+    "how to get winter jacket",
+    "how to make jason winters tea"
+   ]
+  },
+  {
+   "seed": "how to make a small",
+   "count": 200,
+   "new": []
+  },
+  {
+   "seed": "how to keep warm",
+   "count": 195,
+   "new": [
+    "how to keep turkey warm without drying it out"
+   ]
+  },
+  {
+   "seed": "gifts for parents who live far away",
+   "count": 13,
+   "new": []
+  },
+  {
+   "seed": "digital photo frame for grandparents",
+   "count": 22,
+   "new": []
+  },
+  {
+   "seed": "video calling device for seniors",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "simple phone for elderly",
+   "count": 100,
+   "new": []
+  },
+  {
+   "seed": "gps tracker for elderly",
+   "count": 96,
+   "new": []
+  }
+ ]
+}

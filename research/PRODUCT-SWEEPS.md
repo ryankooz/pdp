@@ -1647,3 +1647,54 @@
 | gifts for real estate agents | 60 | first pass |
 | gifts for gamers who have everything | 16 | first pass |
 | gifts for anime lovers | 105 | first pass |
+
+## Sweep 98 (2026-12-15 04:23 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to start pottery at home | 119 | first pass |
+| how to start embroidery | 155 | first pass |
+| how to start crocheting | 196 | first pass |
+| how to start journaling | 191 | first pass |
+| how to start painting | 194 | first pass |
+| how to start candle making | 147 | first pass |
+| how to start resin art | 78 | first pass |
+| how to start birdwatching | 54 | first pass |
+| how to start fishing | 193 | first pass |
+| how to start camping | 157 | first pass |
+| how to start hiking | 160 | first pass |
+| how to start pickleball | 82 | first pass |
+
+## Sweep 99 (2026-12-15 04:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to start running | 198 | first pass |
+| how to start lifting at home | 37 | first pass |
+| how to start a reading habit | 37 | first pass |
+| how to start scrapbooking | 27 | first pass |
+| how to start calligraphy | 121 | first pass |
+| how to start woodworking | 91 | first pass |
+| how to start leather working | 34 | first pass |
+| how to start soap making | 174 | first pass |
+| how to start knitting | 174 | first pass |
+| how to start sewing | 195 | first pass |
+| how to start gardening indoors | 8 | first pass |
+| how to start astronomy | 22 | first pass |
+
+## Sweep 100 (2026-12-15 04:30 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to start metal detecting | 76 | first pass |
+| how to start rock tumbling | 36 | first pass |
+| how to start a terrarium hobby | 0 | — |
+| how to start puzzles | 84 | first pass |
+| how to start a coffee hobby | 3 | first pass |
+| how to start a tea hobby | 4 | first pass |
+| gifts for harry potter fans alternative | 0 | — |
+| gifts for taylor swift fans alternative | 0 | — |
+| gifts for camping lovers | 18 | first pass |
+| gifts for beach lovers | 50 | first pass |
+| gifts for cruise lovers | 21 | first pass |
+| gifts for travelers | 263 | first pass |

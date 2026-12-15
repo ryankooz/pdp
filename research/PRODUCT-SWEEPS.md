@@ -4673,3 +4673,37 @@
 | gifts for new parents | 206 | first pass |
 | gifts for twins | 261 | gifts for teens hunger games, gifts for teens in band, gifts for teens in bulk, gifts for teens in college, gifts for teens in hospital, gifts for teens in marching band, gifts for teens in sports, gifts for teens in wheelchairs, gifts for teens inder 10, gifts for teens interested in space, gifts for teens into photography, gifts for teens jinhong |
 | gifts for foster parents | 20 | first pass |
+
+## Sweep 276 (2026-12-15 14:21 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| baby shower gift ideas | 199 | first pass |
+| baby shower gifts for boy | 161 | first pass |
+| baby shower gifts for girl | 169 | first pass |
+| unique baby shower gifts | 182 | first pass |
+| baby shower basket | 229 | first pass |
+| diaper cake | 294 | first pass |
+| baby gift basket | 274 | first pass |
+| newborn essentials | 296 | first pass |
+| newborn gift | 256 | first pass |
+| personalized baby gifts | 243 | first pass |
+| baby name sign | 103 | first pass |
+| baby milestone blanket | 234 | first pass |
+
+## Sweep 277 (2026-12-15 14:24 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| baby milestone cards | 187 | first pass |
+| baby first year | 257 | first pass |
+| baby first christmas | 351 | first pass |
+| baby first birthday | 288 | first pass |
+| first birthday gift | 230 | first pass |
+| smash cake | 289 | first pass |
+| 1 year old birthday party | 189 | first pass |
+| baby book | 354 | first pass |
+| gifts for adoptive parents | 19 | first pass |
+| gifts for stay at home mom | 41 | first pass |
+| gifts for working moms | 64 | first pass |
+| gifts for single moms | 54 | gifts for single mom coworker |

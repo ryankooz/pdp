@@ -6645,3 +6645,37 @@
 | cake decorating kit | 312 | buttercream cake decorating kit, cake decorating kit disco, cake decorating kit fondant, cake decorating kit scrapers, cake decorating kit with storage box |
 | gifts for wine lovers women | 3 | first pass |
 | gifts for tea lovers | 140 | gifts for tea lovers crochet, gifts for tea lovers decaf, gifts for tea lovers disney, gifts for tea lovers guy, gifts for tea lovers harry potter, gifts for tea lovers man, gifts for tea lovers travel |
+
+## Sweep 392 (2026-12-15 21:04 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for crocheters | 125 | first pass |
+| crochet kit for beginners | 333 | first pass |
+| plant lady gifts | 18 | first pass |
+| gifts for book lovers | 285 | first pass |
+| book lover gifts for women | 139 | first pass |
+| reading accessories | 251 | first pass |
+| gifts for runners women | 50 | first pass |
+| yoga gifts for women | 61 | first pass |
+| gifts for plant ladies | 15 | first pass |
+| gifts for scrapbookers | 27 | first pass |
+| gifts for painters | 179 | — |
+| mold in shower | 200 | first pass |
+
+## Sweep 393 (2026-12-15 21:07 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| hard water stains | 225 | — |
+| dust in house | 176 | first pass |
+| cat litter smell | 207 | first pass |
+| musty closet | 82 | first pass |
+| pink mold | 235 | pink mold killer bathroom, pink mold killer for shower |
+| grout cleaning | 260 | grout cleaning pad, grout cleaning stick, grout cleaning tool kit, grout cleaning tool metal |
+| oven cleaning | 254 | oven cleaning brush with scraper |
+| mattress stains | 201 | first pass |
+| sweat stains | 229 | first pass |
+| yellow pillows | 230 | yellow pillows cases queen size set of 2 silk |
+| lint everywhere | 44 | first pass |
+| hair in drain | 169 | first pass |

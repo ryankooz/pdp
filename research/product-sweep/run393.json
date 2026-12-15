@@ -1,0 +1,77 @@
+{
+ "run": 393,
+ "rows": [
+  {
+   "seed": "hard water stains",
+   "count": 225,
+   "new": []
+  },
+  {
+   "seed": "dust in house",
+   "count": 176,
+   "new": []
+  },
+  {
+   "seed": "cat litter smell",
+   "count": 207,
+   "new": []
+  },
+  {
+   "seed": "musty closet",
+   "count": 82,
+   "new": []
+  },
+  {
+   "seed": "pink mold",
+   "count": 235,
+   "new": [
+    "pink mold killer bathroom",
+    "pink mold killer for shower"
+   ]
+  },
+  {
+   "seed": "grout cleaning",
+   "count": 260,
+   "new": [
+    "grout cleaning pad",
+    "grout cleaning stick",
+    "grout cleaning tool kit",
+    "grout cleaning tool metal"
+   ]
+  },
+  {
+   "seed": "oven cleaning",
+   "count": 254,
+   "new": [
+    "oven cleaning brush with scraper"
+   ]
+  },
+  {
+   "seed": "mattress stains",
+   "count": 201,
+   "new": []
+  },
+  {
+   "seed": "sweat stains",
+   "count": 229,
+   "new": []
+  },
+  {
+   "seed": "yellow pillows",
+   "count": 230,
+   "new": [
+    "yellow pillows cases queen size set of 2 silk"
+   ]
+  },
+  {
+   "seed": "lint everywhere",
+   "count": 44,
+   "new": []
+  },
+  {
+   "seed": "hair in drain",
+   "count": 169,
+   "new": []
+  }
+ ]
+}

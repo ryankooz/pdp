@@ -1,0 +1,65 @@
+{
+ "run": 91,
+ "rows": [
+  {
+   "seed": "how to drink more water",
+   "count": 165,
+   "new": []
+  },
+  {
+   "seed": "how to walk more",
+   "count": 115,
+   "new": []
+  },
+  {
+   "seed": "how to stop eating late",
+   "count": 35,
+   "new": []
+  },
+  {
+   "seed": "how to relax after work",
+   "count": 93,
+   "new": []
+  },
+  {
+   "seed": "gifts for beer lovers",
+   "count": 72,
+   "new": []
+  },
+  {
+   "seed": "gifts for plant moms",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "gifts for cat dads",
+   "count": 25,
+   "new": []
+  },
+  {
+   "seed": "gifts for dog dads",
+   "count": 43,
+   "new": []
+  },
+  {
+   "seed": "gifts for new dads",
+   "count": 202,
+   "new": []
+  },
+  {
+   "seed": "gifts for new homeowners",
+   "count": 129,
+   "new": []
+  },
+  {
+   "seed": "gifts for retirees",
+   "count": 70,
+   "new": []
+  },
+  {
+   "seed": "gifts for grandpa",
+   "count": 337,
+   "new": []
+  }
+ ]
+}

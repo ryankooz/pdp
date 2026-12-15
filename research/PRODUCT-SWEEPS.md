@@ -1477,3 +1477,71 @@
 | gifts for bbq lovers | 29 | first pass |
 | gifts for wine lovers | 149 | first pass |
 | gifts for whiskey lovers | 65 | first pass |
+
+## Sweep 88 (2026-12-15 03:50 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to stop hair breakage | 186 | first pass |
+| how to keep hair straight | 184 | first pass |
+| how to stop frizz | 180 | first pass |
+| how to keep lipstick on | 125 | first pass |
+| how to stop makeup creasing | 70 | first pass |
+| how to stop chafing | 198 | first pass |
+| how to stop sweating | 192 | first pass |
+| how to stop shoes from slipping | 110 | first pass |
+| how to stop blisters | 186 | first pass |
+| how to keep glasses from fogging | 78 | first pass |
+| how to stop glasses sliding | 92 | first pass |
+| how to stop jeans from | 143 | first pass |
+
+## Sweep 89 (2026-12-15 03:53 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to keep shirt tucked | 98 | first pass |
+| how to stop bra straps | 67 | first pass |
+| how to stop sheets from | 145 | first pass |
+| how to keep blanket on bed | 56 | first pass |
+| how to keep pillows cold | 21 | first pass |
+| how to stop light coming through | 37 | first pass |
+| how to block light from window | 45 | first pass |
+| how to soundproof | 200 | first pass |
+| how to keep kids busy | 121 | first pass |
+| how to stop toddler | 198 | first pass |
+| how to get baby to sleep | 154 | first pass |
+| how to stop baby crying in car | 46 | first pass |
+
+## Sweep 90 (2026-12-15 03:56 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to keep baby warm | 172 | first pass |
+| how to keep kids in bed | 75 | first pass |
+| how to stop kids fighting | 59 | first pass |
+| how to make car rides easier | 48 | first pass |
+| how to keep phone from | 194 | first pass |
+| how to stop losing keys | 28 | first pass |
+| how to find lost | 200 | first pass |
+| how to stop forgetting | 118 | first pass |
+| how to remember to | 188 | first pass |
+| how to stay organized | 175 | first pass |
+| how to stop procrastinating | 173 | first pass |
+| how to wake up early | 182 | first pass |
+
+## Sweep 91 (2026-12-15 03:59 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to drink more water | 165 | first pass |
+| how to walk more | 115 | first pass |
+| how to stop eating late | 35 | first pass |
+| how to relax after work | 93 | first pass |
+| gifts for beer lovers | 72 | first pass |
+| gifts for plant moms | 16 | first pass |
+| gifts for cat dads | 25 | first pass |
+| gifts for dog dads | 43 | first pass |
+| gifts for new dads | 202 | first pass |
+| gifts for new homeowners | 129 | first pass |
+| gifts for retirees | 70 | first pass |
+| gifts for grandpa | 337 | first pass |

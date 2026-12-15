@@ -3823,3 +3823,37 @@
 | giant jenga | 290 | — |
 | pickleball paddle | 348 | pickleball paddle ball grabber, pickleball paddle kobo |
 | pickleball set | 296 | first pass |
+
+## Sweep 226 (2026-12-15 11:31 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| things to do with friends | 193 | first pass |
+| girls night in ideas | 181 | first pass |
+| girls night gifts | 59 | first pass |
+| galentines party | 165 | first pass |
+| friendship gifts | 276 | first pass |
+| best friend gifts | 318 | first pass |
+| long distance best friend | 205 | first pass |
+| best friend birthday gift | 217 | first pass |
+| gifts for best friend who has everything | 29 | first pass |
+| matching best friend | 260 | first pass |
+| friendship bracelet | 354 | first pass |
+| sister gifts | 368 | first pass |
+
+## Sweep 227 (2026-12-15 11:35 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| brother gifts | 322 | first pass |
+| gifts for sister in law | 241 | first pass |
+| gifts for daughter in law | 205 | first pass |
+| gifts for son in law | 184 | first pass |
+| gifts for niece | 213 | first pass |
+| gifts for nephew | 213 | first pass |
+| aunt gifts | 273 | first pass |
+| golf training aid | 284 | first pass |
+| golf gadgets | 234 | golf gadgets for men 2023 |
+| fishing lures | 354 | fishing lures puzzle |
+| tackle box | 356 | tackle box clear organizer, tackle box decor, tackle box hair clip set, tackle box nails |
+| hunting gear | 342 | hunting gear gift card, hunting gear kids kit, hunting gear m, hunting gear men winter, hunting gear mens small, hunting gear toys, hunting gear washing laundry detergent |

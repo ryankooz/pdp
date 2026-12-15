@@ -1,0 +1,82 @@
+{
+ "run": 227,
+ "rows": [
+  {
+   "seed": "brother gifts",
+   "count": 322,
+   "new": []
+  },
+  {
+   "seed": "gifts for sister in law",
+   "count": 241,
+   "new": []
+  },
+  {
+   "seed": "gifts for daughter in law",
+   "count": 205,
+   "new": []
+  },
+  {
+   "seed": "gifts for son in law",
+   "count": 184,
+   "new": []
+  },
+  {
+   "seed": "gifts for niece",
+   "count": 213,
+   "new": []
+  },
+  {
+   "seed": "gifts for nephew",
+   "count": 213,
+   "new": []
+  },
+  {
+   "seed": "aunt gifts",
+   "count": 273,
+   "new": []
+  },
+  {
+   "seed": "golf training aid",
+   "count": 284,
+   "new": []
+  },
+  {
+   "seed": "golf gadgets",
+   "count": 234,
+   "new": [
+    "golf gadgets for men 2023"
+   ]
+  },
+  {
+   "seed": "fishing lures",
+   "count": 354,
+   "new": [
+    "fishing lures puzzle"
+   ]
+  },
+  {
+   "seed": "tackle box",
+   "count": 356,
+   "new": [
+    "tackle box clear organizer",
+    "tackle box decor",
+    "tackle box hair clip set",
+    "tackle box nails"
+   ]
+  },
+  {
+   "seed": "hunting gear",
+   "count": 342,
+   "new": [
+    "hunting gear gift card",
+    "hunting gear kids kit",
+    "hunting gear m",
+    "hunting gear men winter",
+    "hunting gear mens small",
+    "hunting gear toys",
+    "hunting gear washing laundry detergent"
+   ]
+  }
+ ]
+}

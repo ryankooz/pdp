@@ -4571,3 +4571,37 @@
 | compression gloves | 329 | compression gloves hand, compression gloves hot and cold therapy women, compression gloves imam, compression gloves pain, compression gloves patterned |
 | jar opener | 340 | jar opener electronic, jar opener pack |
 | button hook | 252 | — |
+
+## Sweep 270 (2026-12-15 14:00 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| high school graduation gifts | 195 | first pass |
+| college graduation gifts | 184 | first pass |
+| graduation money holder | 87 | first pass |
+| graduation lei | 270 | first pass |
+| graduation stole | 345 | first pass |
+| graduation cap topper | 286 | first pass |
+| graduation party ideas | 198 | first pass |
+| graduation party favors | 216 | first pass |
+| grad party decorations | 203 | first pass |
+| graduation memory book | 38 | first pass |
+| 8th grade graduation gifts | 98 | first pass |
+| masters graduation gifts | 68 | first pass |
+
+## Sweep 271 (2026-12-15 14:03 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| phd graduation gifts | 64 | first pass |
+| law school graduation gifts | 48 | first pass |
+| nursing school graduation gifts | 32 | first pass |
+| medical school graduation gifts | 28 | first pass |
+| police academy graduation gifts | 31 | first pass |
+| military graduation gifts | 29 | first pass |
+| easy on shoes | 213 | — |
+| velcro shoes for seniors | 140 | first pass |
+| non slip socks | 319 | non slip socks christmas bulk, non slip socks grandma, non slip socks men hospital, non slip socks toddler winter |
+| slippers for elderly | 202 | first pass |
+| weighted utensils | 181 | utensils with tines for eating |
+| adaptive clothing | 279 | joe and bella adaptive clothing |

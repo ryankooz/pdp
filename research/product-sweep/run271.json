@@ -1,0 +1,74 @@
+{
+ "run": 271,
+ "rows": [
+  {
+   "seed": "phd graduation gifts",
+   "count": 64,
+   "new": []
+  },
+  {
+   "seed": "law school graduation gifts",
+   "count": 48,
+   "new": []
+  },
+  {
+   "seed": "nursing school graduation gifts",
+   "count": 32,
+   "new": []
+  },
+  {
+   "seed": "medical school graduation gifts",
+   "count": 28,
+   "new": []
+  },
+  {
+   "seed": "police academy graduation gifts",
+   "count": 31,
+   "new": []
+  },
+  {
+   "seed": "military graduation gifts",
+   "count": 29,
+   "new": []
+  },
+  {
+   "seed": "easy on shoes",
+   "count": 213,
+   "new": []
+  },
+  {
+   "seed": "velcro shoes for seniors",
+   "count": 140,
+   "new": []
+  },
+  {
+   "seed": "non slip socks",
+   "count": 319,
+   "new": [
+    "non slip socks christmas bulk",
+    "non slip socks grandma",
+    "non slip socks men hospital",
+    "non slip socks toddler winter"
+   ]
+  },
+  {
+   "seed": "slippers for elderly",
+   "count": 202,
+   "new": []
+  },
+  {
+   "seed": "weighted utensils",
+   "count": 181,
+   "new": [
+    "utensils with tines for eating"
+   ]
+  },
+  {
+   "seed": "adaptive clothing",
+   "count": 279,
+   "new": [
+    "joe and bella adaptive clothing"
+   ]
+  }
+ ]
+}

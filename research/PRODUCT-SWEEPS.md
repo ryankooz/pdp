@@ -6611,3 +6611,37 @@
 | mechanic gadgets | 83 | mechanic gadgets unique |
 | handyman gadgets | 15 | first pass |
 | lawn care gadgets | 99 | first pass |
+
+## Sweep 390 (2026-12-15 20:57 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| griddle accessories kit | 81 | first pass |
+| smash burger kit | 178 | first pass |
+| griddle gifts for men | 8 | first pass |
+| flat top grill accessories | 85 | first pass |
+| pickleball gifts | 234 | first pass |
+| pickleball gifts for women | 120 | first pass |
+| kayak gifts | 37 | first pass |
+| fishing gifts for dad | 60 | first pass |
+| fishing advent calendar | 280 | first pass |
+| camping gifts for him | 27 | first pass |
+| pool gadgets | 206 | first pass |
+| beer gadgets | 197 | first pass |
+
+## Sweep 391 (2026-12-15 21:00 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for quilters | 117 | best gifts for quilters 2026 |
+| gifts for crafters | 185 | gifts for crafters coffee mug |
+| cricut accessories | 278 | cricut accessories bundle pack, cricut accessories cup holder, cricut accessories desk organizer, cricut accessories for making cards, cricut accessories for shirts, cricut accessories mats, cricut accessories nativity, cricut accessories power cord, cricut accessories storage bag portable, cricut accessories to make shirts, cricut accessories wheels, cricut cartridges list |
+| craft room organization | 163 | craft room organization crochet |
+| yarn storage | 276 | yarn storage bins for crochet, yarn storage cow, yarn storage cute, yarn storage for crocheters, yarn storage for travel, yarn storage organizer closet, yarn storage pretty, yarn storage project bags, yarn storage side table |
+| sewing room ideas | 127 | first pass |
+| gifts for bakers | 227 | gifts for bakers me, gifts for bakers tools, gifts for bakers women cake pops, gifts for bakers women kitchen |
+| baking gadgets | 237 | baking gadgets for mom, baking gadgets for pies, baking gadgets funny, baking supplies online south africa |
+| cookie decorating kit | 295 | cookie decorating kit christmas icing, cookie decorating kit christmas with cookies, cookie decorating kit ebt eligible, cookie decorating kit pink, cookie decorating kit winter |
+| cake decorating kit | 312 | buttercream cake decorating kit, cake decorating kit disco, cake decorating kit fondant, cake decorating kit scrapers, cake decorating kit with storage box |
+| gifts for wine lovers women | 3 | first pass |
+| gifts for tea lovers | 140 | gifts for tea lovers crochet, gifts for tea lovers decaf, gifts for tea lovers disney, gifts for tea lovers guy, gifts for tea lovers harry potter, gifts for tea lovers man, gifts for tea lovers travel |

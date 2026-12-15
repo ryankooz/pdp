@@ -7393,3 +7393,37 @@
 | safety glasses fog free | 25 | first pass |
 | reflective vest for work | 24 | first pass |
 | birthday party favors for | 243 | birthday party favors for kids 8-12 boys, birthday party favors for kids 8-12 squishy, birthday party favors for preschool |
+
+## Sweep 436 (2026-12-15 23:35 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| truck gifts for men | 31 | first pass |
+| jeep accessories | 313 | first pass |
+| jeep gifts | 118 | first pass |
+| jeep duck | 352 | first pass |
+| rear view mirror accessories | 262 | first pass |
+| rear view mirror charm | 190 | first pass |
+| car decor for women | 208 | first pass |
+| car diffuser | 333 | first pass |
+| car hanging accessories | 268 | first pass |
+| car air freshener aesthetic | 10 | first pass |
+| car headrest hook | 208 | first pass |
+| steering wheel cover for women | 212 | first pass |
+
+## Sweep 437 (2026-12-15 23:38 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| car coasters personalized | 9 | first pass |
+| keychain for car keys women | 10 | first pass |
+| car organizer for women | 64 | first pass |
+| car gifts for him | 92 | first pass |
+| new car gifts | 80 | first pass |
+| first car gifts for daughter | 6 | first pass |
+| car charm personalized | 8 | first pass |
+| party favors for adults | 234 | party favors for adults set of 10 |
+| kids party activities | 205 | first pass |
+| backyard movie night | 213 | backyard movie night chair, backyard movie night inflatable |
+| camping in backyard | 65 | first pass |
+| indoor camping | 227 | indoor camping fort, indoor camping stove butane, indoor camping supplies, indoor camping tent for boys |

@@ -1,0 +1,65 @@
+{
+ "run": 209,
+ "rows": [
+  {
+   "seed": "kids headphones",
+   "count": 319,
+   "new": []
+  },
+  {
+   "seed": "kids tablet case",
+   "count": 204,
+   "new": []
+  },
+  {
+   "seed": "kids alarm clock",
+   "count": 307,
+   "new": []
+  },
+  {
+   "seed": "kids water bottle",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "kids lunch box",
+   "count": 335,
+   "new": []
+  },
+  {
+   "seed": "kids backpack",
+   "count": 341,
+   "new": []
+  },
+  {
+   "seed": "makeup bag",
+   "count": 333,
+   "new": []
+  },
+  {
+   "seed": "makeup brushes",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "lash curler",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "nail kit",
+   "count": 345,
+   "new": []
+  },
+  {
+   "seed": "gel nail kit",
+   "count": 321,
+   "new": []
+  },
+  {
+   "seed": "press on nails",
+   "count": 339,
+   "new": []
+  }
+ ]
+}

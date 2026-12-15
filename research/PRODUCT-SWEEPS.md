@@ -3517,3 +3517,37 @@
 | bonnet | 371 | first pass |
 | silk pillowcase | 342 | — |
 | satin pillowcase | 344 | first pass |
+
+## Sweep 208 (2026-12-15 10:31 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| afraid of the dark | 217 | first pass |
+| my kid wont sleep | 176 | first pass |
+| kids wont stay in bed | 36 | first pass |
+| toddler wont stay in bed | 102 | first pass |
+| kids bedtime routine | 54 | first pass |
+| kids morning routine | 170 | first pass |
+| chore chart for kids | 228 | first pass |
+| reward chart for | 214 | first pass |
+| kids allowance | 204 | first pass |
+| kids screen time | 172 | first pass |
+| kids first phone | 54 | first pass |
+| kids watch | 333 | first pass |
+
+## Sweep 209 (2026-12-15 10:34 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| kids headphones | 319 | first pass |
+| kids tablet case | 204 | first pass |
+| kids alarm clock | 307 | first pass |
+| kids water bottle | 336 | first pass |
+| kids lunch box | 335 | first pass |
+| kids backpack | 341 | first pass |
+| makeup bag | 333 | first pass |
+| makeup brushes | 347 | first pass |
+| lash curler | 324 | first pass |
+| nail kit | 345 | first pass |
+| gel nail kit | 321 | first pass |
+| press on nails | 339 | first pass |

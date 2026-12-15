@@ -1,0 +1,65 @@
+{
+ "run": 50,
+ "rows": [
+  {
+   "seed": "pilates reformer",
+   "count": 353,
+   "new": []
+  },
+  {
+   "seed": "pilates ring",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "grip strength",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "gym bag",
+   "count": 317,
+   "new": []
+  },
+  {
+   "seed": "shaker bottle",
+   "count": 343,
+   "new": []
+  },
+  {
+   "seed": "water bottle motivational",
+   "count": 169,
+   "new": []
+  },
+  {
+   "seed": "fitness tracker",
+   "count": 340,
+   "new": []
+  },
+  {
+   "seed": "smart ring",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "sleep tracker",
+   "count": 321,
+   "new": []
+  },
+  {
+   "seed": "hair growth",
+   "count": 332,
+   "new": []
+  },
+  {
+   "seed": "scalp massager",
+   "count": 348,
+   "new": []
+  },
+  {
+   "seed": "hair dryer brush",
+   "count": 337,
+   "new": []
+  }
+ ]
+}

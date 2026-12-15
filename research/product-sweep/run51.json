@@ -1,0 +1,65 @@
+{
+ "run": 51,
+ "rows": [
+  {
+   "seed": "hair straightener",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "curling iron",
+   "count": 337,
+   "new": []
+  },
+  {
+   "seed": "hair clips",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "claw clips",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "scrunchies",
+   "count": 352,
+   "new": []
+  },
+  {
+   "seed": "bonnet",
+   "count": 371,
+   "new": []
+  },
+  {
+   "seed": "silk pillowcase",
+   "count": 344,
+   "new": []
+  },
+  {
+   "seed": "satin pillowcase",
+   "count": 344,
+   "new": []
+  },
+  {
+   "seed": "makeup bag",
+   "count": 333,
+   "new": []
+  },
+  {
+   "seed": "makeup brushes",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "lash curler",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "nail kit",
+   "count": 345,
+   "new": []
+  }
+ ]
+}

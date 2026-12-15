@@ -1,0 +1,65 @@
+{
+ "run": 48,
+ "rows": [
+  {
+   "seed": "cordless vacuum",
+   "count": 348,
+   "new": []
+  },
+  {
+   "seed": "steam mop",
+   "count": 345,
+   "new": []
+  },
+  {
+   "seed": "carpet cleaner",
+   "count": 343,
+   "new": []
+  },
+  {
+   "seed": "window cleaner robot",
+   "count": 279,
+   "new": []
+  },
+  {
+   "seed": "pool cleaner",
+   "count": 338,
+   "new": []
+  },
+  {
+   "seed": "hot tub accessories",
+   "count": 249,
+   "new": []
+  },
+  {
+   "seed": "sauna blanket",
+   "count": 279,
+   "new": []
+  },
+  {
+   "seed": "cold plunge",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "cold plunge tub",
+   "count": 262,
+   "new": []
+  },
+  {
+   "seed": "red light therapy",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "massage gun",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "neck massager",
+   "count": 345,
+   "new": []
+  }
+ ]
+}

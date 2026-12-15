@@ -1,0 +1,65 @@
+{
+ "run": 49,
+ "rows": [
+  {
+   "seed": "foot massager",
+   "count": 338,
+   "new": []
+  },
+  {
+   "seed": "back stretcher",
+   "count": 293,
+   "new": []
+  },
+  {
+   "seed": "posture corrector",
+   "count": 344,
+   "new": []
+  },
+  {
+   "seed": "yoga mat",
+   "count": 325,
+   "new": []
+  },
+  {
+   "seed": "resistance bands",
+   "count": 350,
+   "new": []
+  },
+  {
+   "seed": "walking pad",
+   "count": 339,
+   "new": []
+  },
+  {
+   "seed": "under desk treadmill",
+   "count": 304,
+   "new": []
+  },
+  {
+   "seed": "adjustable dumbbells",
+   "count": 344,
+   "new": []
+  },
+  {
+   "seed": "kettlebell",
+   "count": 385,
+   "new": []
+  },
+  {
+   "seed": "pull up bar",
+   "count": 337,
+   "new": []
+  },
+  {
+   "seed": "ab roller",
+   "count": 329,
+   "new": []
+  },
+  {
+   "seed": "jump rope",
+   "count": 367,
+   "new": []
+  }
+ ]
+}

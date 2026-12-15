@@ -797,3 +797,71 @@
 | smart bulb | 340 | first pass |
 | alexa accessories | 84 | first pass |
 | robot vacuum | 349 | first pass |
+
+## Sweep 48 (2026-12-15 01:39 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cordless vacuum | 348 | first pass |
+| steam mop | 345 | first pass |
+| carpet cleaner | 343 | first pass |
+| window cleaner robot | 279 | first pass |
+| pool cleaner | 338 | first pass |
+| hot tub accessories | 249 | first pass |
+| sauna blanket | 279 | first pass |
+| cold plunge | 347 | first pass |
+| cold plunge tub | 262 | first pass |
+| red light therapy | 346 | first pass |
+| massage gun | 346 | first pass |
+| neck massager | 345 | first pass |
+
+## Sweep 49 (2026-12-15 01:42 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| foot massager | 338 | first pass |
+| back stretcher | 293 | first pass |
+| posture corrector | 344 | first pass |
+| yoga mat | 325 | first pass |
+| resistance bands | 350 | first pass |
+| walking pad | 339 | first pass |
+| under desk treadmill | 304 | first pass |
+| adjustable dumbbells | 344 | first pass |
+| kettlebell | 385 | first pass |
+| pull up bar | 337 | first pass |
+| ab roller | 329 | first pass |
+| jump rope | 367 | first pass |
+
+## Sweep 50 (2026-12-15 01:45 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pilates reformer | 353 | first pass |
+| pilates ring | 324 | first pass |
+| grip strength | 336 | first pass |
+| gym bag | 317 | first pass |
+| shaker bottle | 343 | first pass |
+| water bottle motivational | 169 | first pass |
+| fitness tracker | 340 | first pass |
+| smart ring | 347 | first pass |
+| sleep tracker | 321 | first pass |
+| hair growth | 332 | first pass |
+| scalp massager | 348 | first pass |
+| hair dryer brush | 337 | first pass |
+
+## Sweep 51 (2026-12-15 01:48 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| hair straightener | 324 | first pass |
+| curling iron | 337 | first pass |
+| hair clips | 336 | first pass |
+| claw clips | 347 | first pass |
+| scrunchies | 352 | first pass |
+| bonnet | 371 | first pass |
+| silk pillowcase | 344 | first pass |
+| satin pillowcase | 344 | first pass |
+| makeup bag | 333 | first pass |
+| makeup brushes | 347 | first pass |
+| lash curler | 324 | first pass |
+| nail kit | 345 | first pass |

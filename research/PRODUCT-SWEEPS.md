@@ -3075,3 +3075,37 @@
 | steering wheel cover | 345 | first pass |
 | car sun shade | 332 | first pass |
 | garage organization | 319 | first pass |
+
+## Sweep 182 (2026-12-15 09:02 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| door security bar | 240 | first pass |
+| window alarm | 266 | first pass |
+| home safe | 339 | first pass |
+| personal safety alarm | 256 | first pass |
+| self defense keychain | 248 | first pass |
+| door stop alarm | 157 | first pass |
+| fire escape ladder | 231 | first pass |
+| fire blanket | 328 | first pass |
+| home emergency kit | 171 | first pass |
+| water leak detector | 304 | first pass |
+| carbon monoxide detector | 361 | first pass |
+| peephole camera | 244 | first pass |
+
+## Sweep 183 (2026-12-15 09:05 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pet camera | 312 | first pass |
+| outdoor security camera no subscription | 160 | first pass |
+| motion sensor alarm | 274 | first pass |
+| safety gifts for women | 55 | first pass |
+| travel safety for women | 57 | first pass |
+| apartment security | 232 | first pass |
+| tool organizer | 326 | first pass |
+| magnetic wristband | 270 | first pass |
+| stud finder | 340 | first pass |
+| laser level | 322 | first pass |
+| cordless drill accessories | 104 | first pass |
+| workbench | 338 | first pass |

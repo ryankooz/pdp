@@ -1,0 +1,65 @@
+{
+ "run": 182,
+ "rows": [
+  {
+   "seed": "door security bar",
+   "count": 240,
+   "new": []
+  },
+  {
+   "seed": "window alarm",
+   "count": 266,
+   "new": []
+  },
+  {
+   "seed": "home safe",
+   "count": 339,
+   "new": []
+  },
+  {
+   "seed": "personal safety alarm",
+   "count": 256,
+   "new": []
+  },
+  {
+   "seed": "self defense keychain",
+   "count": 248,
+   "new": []
+  },
+  {
+   "seed": "door stop alarm",
+   "count": 157,
+   "new": []
+  },
+  {
+   "seed": "fire escape ladder",
+   "count": 231,
+   "new": []
+  },
+  {
+   "seed": "fire blanket",
+   "count": 328,
+   "new": []
+  },
+  {
+   "seed": "home emergency kit",
+   "count": 171,
+   "new": []
+  },
+  {
+   "seed": "water leak detector",
+   "count": 304,
+   "new": []
+  },
+  {
+   "seed": "carbon monoxide detector",
+   "count": 361,
+   "new": []
+  },
+  {
+   "seed": "peephole camera",
+   "count": 244,
+   "new": []
+  }
+ ]
+}

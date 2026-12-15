@@ -1,0 +1,65 @@
+{
+ "run": 134,
+ "rows": [
+  {
+   "seed": "my room is",
+   "count": 201,
+   "new": []
+  },
+  {
+   "seed": "my dog hates",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "my cat hates",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "my mom",
+   "count": 351,
+   "new": []
+  },
+  {
+   "seed": "my grandma",
+   "count": 321,
+   "new": []
+  },
+  {
+   "seed": "my wife wants",
+   "count": 81,
+   "new": []
+  },
+  {
+   "seed": "my husband wants",
+   "count": 184,
+   "new": []
+  },
+  {
+   "seed": "my girlfriend wants",
+   "count": 161,
+   "new": []
+  },
+  {
+   "seed": "foot warmer",
+   "count": 350,
+   "new": []
+  },
+  {
+   "seed": "bed warmer",
+   "count": 297,
+   "new": []
+  },
+  {
+   "seed": "hot water bottle",
+   "count": 343,
+   "new": []
+  },
+  {
+   "seed": "slippers",
+   "count": 347,
+   "new": []
+  }
+ ]
+}

@@ -2242,3 +2242,37 @@
 | window insulation | 314 | first pass |
 | draft stopper | 310 | — |
 | space heater | 348 | first pass |
+
+## Sweep 133 (2026-12-15 06:18 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| my bed is | 205 | first pass |
+| my apartment is | 182 | first pass |
+| my kitchen is too small | 21 | first pass |
+| my closet is | 178 | first pass |
+| my baby wont sleep | 184 | first pass |
+| my toddler wont sleep | 137 | first pass |
+| my puppy keeps | 191 | first pass |
+| my kitten keeps | 200 | first pass |
+| my neighbors are loud | 76 | first pass |
+| my shower | 207 | first pass |
+| my car smells | 170 | first pass |
+| my bathroom is | 186 | first pass |
+
+## Sweep 134 (2026-12-15 06:21 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| my room is | 201 | first pass |
+| my dog hates | 192 | first pass |
+| my cat hates | 192 | first pass |
+| my mom | 351 | first pass |
+| my grandma | 321 | first pass |
+| my wife wants | 81 | first pass |
+| my husband wants | 184 | first pass |
+| my girlfriend wants | 161 | first pass |
+| foot warmer | 350 | first pass |
+| bed warmer | 297 | first pass |
+| hot water bottle | 343 | first pass |
+| slippers | 347 | first pass |

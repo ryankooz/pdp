@@ -3347,3 +3347,37 @@
 | adjustable dumbbells | 344 | first pass |
 | kettlebell | 386 | kettlebell chest workout, kettlebell exercises for beginners pdf, kettlebell front raise, kettlebell glute workout, kettlebell overhead press muscles worked |
 | pull up bar | 337 | first pass |
+
+## Sweep 198 (2026-12-15 09:57 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for realtor | 96 | first pass |
+| closing gifts for buyers | 38 | first pass |
+| client appreciation gifts | 90 | first pass |
+| gifts for employees | 295 | first pass |
+| corporate gifts | 235 | first pass |
+| teacher appreciation gift | 255 | first pass |
+| nurse week gifts | 116 | first pass |
+| coach gift ideas | 152 | first pass |
+| volunteer appreciation gifts | 101 | first pass |
+| thank you gift for | 317 | first pass |
+| gift for hairdresser | 121 | first pass |
+| gift for mail carrier | 54 | first pass |
+
+## Sweep 199 (2026-12-15 10:00 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gift for babysitter | 117 | first pass |
+| gift for dog walker | 60 | first pass |
+| gift for neighbor | 213 | first pass |
+| gift for doctor | 224 | first pass |
+| gift for therapist | 164 | first pass |
+| gift for pastor | 185 | first pass |
+| gift for mentor | 134 | first pass |
+| gift for hospice nurse | 14 | first pass |
+| ab roller | 329 | first pass |
+| jump rope | 367 | jump rope login |
+| pilates reformer | 353 | first pass |
+| pilates ring | 324 | first pass |

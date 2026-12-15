@@ -1,0 +1,65 @@
+{
+ "run": 198,
+ "rows": [
+  {
+   "seed": "gifts for realtor",
+   "count": 96,
+   "new": []
+  },
+  {
+   "seed": "closing gifts for buyers",
+   "count": 38,
+   "new": []
+  },
+  {
+   "seed": "client appreciation gifts",
+   "count": 90,
+   "new": []
+  },
+  {
+   "seed": "gifts for employees",
+   "count": 295,
+   "new": []
+  },
+  {
+   "seed": "corporate gifts",
+   "count": 235,
+   "new": []
+  },
+  {
+   "seed": "teacher appreciation gift",
+   "count": 255,
+   "new": []
+  },
+  {
+   "seed": "nurse week gifts",
+   "count": 116,
+   "new": []
+  },
+  {
+   "seed": "coach gift ideas",
+   "count": 152,
+   "new": []
+  },
+  {
+   "seed": "volunteer appreciation gifts",
+   "count": 101,
+   "new": []
+  },
+  {
+   "seed": "thank you gift for",
+   "count": 317,
+   "new": []
+  },
+  {
+   "seed": "gift for hairdresser",
+   "count": 121,
+   "new": []
+  },
+  {
+   "seed": "gift for mail carrier",
+   "count": 54,
+   "new": []
+  }
+ ]
+}

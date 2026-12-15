@@ -1,0 +1,65 @@
+{
+ "run": 418,
+ "rows": [
+  {
+   "seed": "daycare must haves",
+   "count": 43,
+   "new": []
+  },
+  {
+   "seed": "daycare supplies list",
+   "count": 30,
+   "new": []
+  },
+  {
+   "seed": "preschool must haves",
+   "count": 41,
+   "new": []
+  },
+  {
+   "seed": "daycare backpack",
+   "count": 180,
+   "new": []
+  },
+  {
+   "seed": "toddler lunch box",
+   "count": 309,
+   "new": []
+  },
+  {
+   "seed": "daycare labels",
+   "count": 165,
+   "new": []
+  },
+  {
+   "seed": "daycare bag",
+   "count": 201,
+   "new": []
+  },
+  {
+   "seed": "first day of daycare",
+   "count": 173,
+   "new": []
+  },
+  {
+   "seed": "daycare teacher gifts",
+   "count": 174,
+   "new": []
+  },
+  {
+   "seed": "kindergarten backpack",
+   "count": 246,
+   "new": []
+  },
+  {
+   "seed": "preschool nap mat",
+   "count": 162,
+   "new": []
+  },
+  {
+   "seed": "toddler sleeping bag",
+   "count": 292,
+   "new": []
+  }
+ ]
+}

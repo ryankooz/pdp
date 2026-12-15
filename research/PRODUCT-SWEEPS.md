@@ -7087,3 +7087,37 @@
 | hair wax stick | 329 | hair wax stick and gel, hair wax stick and spray bottle, hair wax stick bulk travel size, hair wax stick design me, hair wax stick mielle, hair wax stick remover, hair wax stick rozino, hair wax stick spring sugar, hair wax stick with castor oil |
 | travel makeup bag | 324 | travel makeup bag hanging designer, travel makeup bag magnet, travel makeup bag organized, travel makeup bag small for purse, travel makeup bag teenager |
 | jewelry travel case | 312 | jewelry travel case aqua, jewelry travel case box, jewelry travel case clear, jewelry travel case o, jewelry travel case silver hardware |
+
+## Sweep 418 (2026-12-15 22:33 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| daycare must haves | 43 | first pass |
+| daycare supplies list | 30 | first pass |
+| preschool must haves | 41 | first pass |
+| daycare backpack | 180 | first pass |
+| toddler lunch box | 309 | first pass |
+| daycare labels | 165 | first pass |
+| daycare bag | 201 | first pass |
+| first day of daycare | 173 | first pass |
+| daycare teacher gifts | 174 | first pass |
+| kindergarten backpack | 246 | first pass |
+| preschool nap mat | 162 | first pass |
+| toddler sleeping bag | 292 | first pass |
+
+## Sweep 419 (2026-12-15 22:36 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| lip oil | 336 | lip oil cute, lip oil dark, lip oil dark red, lip oil de elf, lip oil designer, lip oil dispenser, lip oil diy kit, lip oil doterra, lip oil duo, lip oil glossy, lip oil intense, lip oil jeffree star |
+| wallet for men | 340 | slim wallet for men rfid, wallet for men aluminum, wallet for men from girlfriend, wallet for men marvel, wallet for men rfid wallet with 2 id windows, wallet for men star wars |
+| key organizer | 300 | key organizer android tracker, key organizer box for wall, key organizer box portable, key organizer box small, key organizer chains, key organizer display, key organizer holder purse, key organizer keychain for women, key organizer minberand, key organizer tracker leather |
+| rechargeable flashlight | 336 | rechargeable flashlight beanie, rechargeable flashlight camo, rechargeable flashlight carabiner, rechargeable flashlight ikeeruic, rechargeable flashlight infinity, rechargeable flashlight three pack, rechargeable flashlight thrunite |
+| watch winder | 333 | double watch winder, travel watch winder portable, watch winder cushion, watch winder driklux, watch winder german, watch winder high end, watch winder low profile, watch winder mcbazel, watch winder round, watch winder tester |
+| watch box for men | 235 | leather watch box for men, watch box for men case elegance |
+| cologne organizer | 301 | cologne organizer and jewelry for men, cologne organizer for teen boys, cologne organizer swivel, cologne organizer tiered, cologne organizer with led lights, cologne organizer wood box |
+| valet tray | 327 | men's valet tray dresser top, valet tray customized, valet tray extra large, valet tray for dresser, valet tray hand towels, valet tray lid, valet tray living room, valet tray needle point, valet tray no dividers, valet tray organizer bedside nightstand, valet tray plastic, valet tray stackable |
+| shoe care kit | 243 | shoe care kit 16 in 1 leather shoe polish, shoe care kit for kids, shoe cleaning kit costco |
+| sneaker cleaning kit | 216 | shoe cleaning kit costco |
+| ear wax camera | 194 | ear wax camera soulear |
+| belt for men | 325 | belt for men custom, belt for men fossil, belt for men kuhl, belt for men lots of holes, belt for men polo, belt for men style |

@@ -2480,3 +2480,37 @@
 | valentines day gifts for her | 212 | first pass |
 | valentines gifts for boyfriend | 190 | first pass |
 | valentines gifts for girlfriend | 201 | first pass |
+
+## Sweep 147 (2026-12-15 07:04 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| potty training must haves | 19 | first pass |
+| toddler bedtime routine | 112 | first pass |
+| baby first birthday gifts | 164 | first pass |
+| kindergarten must haves | 48 | first pass |
+| teething must haves | 13 | first pass |
+| toddler travel must haves | 27 | first pass |
+| toddler activities at home | 115 | first pass |
+| screen free activities for kids | 49 | first pass |
+| quiet time activities toddler | 15 | first pass |
+| busy bag ideas | 26 | first pass |
+| sensory toys for toddlers | 238 | first pass |
+| learning toys for 2 year olds | 231 | first pass |
+
+## Sweep 148 (2026-12-15 07:08 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| montessori toys for 1 year old | 296 | first pass |
+| bath toys for toddlers | 216 | first pass |
+| toddler room ideas | 183 | first pass |
+| big kid bed | 172 | first pass |
+| toddler tower | 325 | first pass |
+| kids art station | 165 | first pass |
+| kids reading nook | 202 | first pass |
+| valentines gifts for wife | 179 | first pass |
+| valentines gifts for husband | 183 | first pass |
+| valentines gifts for kids | 186 | first pass |
+| valentines gifts for teachers | 102 | first pass |
+| valentines basket | 201 | first pass |

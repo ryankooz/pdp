@@ -6373,3 +6373,37 @@
 | dog dad gifts | 95 | first pass |
 | cat dad gifts | 61 | cat dad gifts for man, cat dad gifts for men funny, cat dad gifts for men in office |
 | pet loss gifts | 228 | pet loss gifts for cat |
+
+## Sweep 376 (2026-12-15 20:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dog mom gifts | 158 | first pass |
+| golden retriever gifts | 156 | first pass |
+| doodle gifts | 112 | first pass |
+| french bulldog gifts | 100 | first pass |
+| dachshund gifts | 300 | first pass |
+| german shepherd gifts | 101 | first pass |
+| corgi gifts | 147 | first pass |
+| husky gifts | 77 | first pass |
+| pitbull gifts | 59 | first pass |
+| labrador gifts | 111 | first pass |
+| cavalier gifts | 54 | first pass |
+| dog breed gifts | 118 | first pass |
+
+## Sweep 377 (2026-12-15 20:12 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| trending gifts 2026 | 147 | best christmas gifts 2026 singapore, best christmas gifts 2026 tech, best tech gifts 2026 men, top christmas gifts 2026 adults amazon, top christmas gifts 2026 boys, top christmas gifts 2026 kids boy, trending gifts 2026 students, trending gifts for boys 2026, trending gifts for tweens 2026 |
+| trending products 2026 | 129 | first pass |
+| trending home decor 2026 | 30 | first pass |
+| trending kitchen gadgets 2026 | 8 | first pass |
+| trending toys 2026 | 70 | first pass |
+| trending gadgets 2026 | 23 | first pass |
+| popular gifts 2026 | 123 | best christmas gifts 2026 tech, most popular christmas gifts 2026 adults, popular gifts for women 2026 christmas, top christmas gifts 2026 adults amazon, top christmas gifts 2026 boys, top christmas gifts 2026 kids boy |
+| hottest gifts 2026 | 103 | best christmas gifts 2026 singapore, best christmas gifts 2026 tech, best christmas gifts 2026 wirecutter, top christmas gifts 2026 boys, top christmas gifts 2026 kids boy |
+| viral products 2026 | 61 | first pass |
+| best selling products 2026 | 79 | first pass |
+| new inventions 2026 | 32 | — |
+| new gadgets 2026 | 121 | — |

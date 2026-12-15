@@ -1,0 +1,65 @@
+{
+ "run": 376,
+ "rows": [
+  {
+   "seed": "dog mom gifts",
+   "count": 158,
+   "new": []
+  },
+  {
+   "seed": "golden retriever gifts",
+   "count": 156,
+   "new": []
+  },
+  {
+   "seed": "doodle gifts",
+   "count": 112,
+   "new": []
+  },
+  {
+   "seed": "french bulldog gifts",
+   "count": 100,
+   "new": []
+  },
+  {
+   "seed": "dachshund gifts",
+   "count": 300,
+   "new": []
+  },
+  {
+   "seed": "german shepherd gifts",
+   "count": 101,
+   "new": []
+  },
+  {
+   "seed": "corgi gifts",
+   "count": 147,
+   "new": []
+  },
+  {
+   "seed": "husky gifts",
+   "count": 77,
+   "new": []
+  },
+  {
+   "seed": "pitbull gifts",
+   "count": 59,
+   "new": []
+  },
+  {
+   "seed": "labrador gifts",
+   "count": 111,
+   "new": []
+  },
+  {
+   "seed": "cavalier gifts",
+   "count": 54,
+   "new": []
+  },
+  {
+   "seed": "dog breed gifts",
+   "count": 118,
+   "new": []
+  }
+ ]
+}

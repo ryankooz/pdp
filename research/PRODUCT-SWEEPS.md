@@ -3993,3 +3993,37 @@
 | garden gnome | 370 | garden gnome mug, garden gnome table lamp, garden gnomes for sale |
 | solar fountain | 264 | solar fountain with planter |
 | patio decor | 313 | patio decor for grandparents, patio decor funny, patio decor waterproof |
+
+## Sweep 236 (2026-12-15 12:05 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| bird feeder camera | 298 | first pass |
+| squirrel proof bird feeder | 253 | first pass |
+| window bird feeder | 286 | first pass |
+| butterfly garden | 339 | first pass |
+| butterfly kit | 250 | first pass |
+| ladybug house | 164 | first pass |
+| bee hotel | 196 | first pass |
+| bat house | 277 | first pass |
+| owl box | 243 | first pass |
+| backyard wildlife | 212 | first pass |
+| gardening gifts for | 245 | first pass |
+| gardening tools set | 178 | first pass |
+
+## Sweep 237 (2026-12-15 12:08 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| garden tool belt | 155 | first pass |
+| seed starter kit | 202 | first pass |
+| indoor herb garden | 271 | first pass |
+| microgreens kit | 108 | first pass |
+| outdoor rug | 343 | outdoor rug jute 6x9 leaves, outdoor rug purple, outdoor rug rain proof, outdoor rug runner 3x10, outdoor rug teal, outdoor rug thin |
+| hammock | 353 | hammock and stand combo |
+| camping chair | 341 | camping chair camo, camping chair extra comfy, camping chair in bag ultra light |
+| picnic blanket | 338 | padded picnic blanket, picnic blanket baby, picnic blanket delivered tomorrow, picnic blanket delivery today, picnic blanket dog, picnic blanket drawstring, picnic blanket duvet cover queen, picnic blanket horses, picnic blanket that turns into a bag, pocket picnic blanket waterproof |
+| beach tent | 292 | beach tent for toddlers 1-3, beach tent that zips closed, beach tent white, travel beach tent that fits in suitcase |
+| cooler bag | 346 | cooler bag design, cooler bag disposable small, cooler bag for women, cooler bag green igloo, cooler bag medicine |
+| pool float | 326 | pool float kids inflatable, pool float toddlers 1-2 |
+| water toys | 288 | water toys toddler girl |

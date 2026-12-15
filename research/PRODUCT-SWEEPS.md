@@ -5591,3 +5591,37 @@
 | concert essentials | 85 | first pass |
 | festival essentials | 158 | — |
 | date night essentials | 26 | first pass |
+
+## Sweep 330 (2026-12-15 17:30 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| kids art display | 189 | first pass |
+| kids artwork storage | 61 | first pass |
+| toy storage ideas | 170 | first pass |
+| stuffed animal storage | 307 | first pass |
+| playroom organization | 201 | first pass |
+| book display for kids | 40 | first pass |
+| kids closet organizer | 154 | first pass |
+| toy rotation | 173 | first pass |
+| montessori shelf | 244 | first pass |
+| kids art frame | 239 | first pass |
+| plush storage | 248 | first pass |
+| kids room shelves | 166 | first pass |
+
+## Sweep 331 (2026-12-15 17:33 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| self care essentials | 175 | self care essentials for older women |
+| winter essentials | 285 | winter essentials camping, winter essentials kitchen gloves, winter essentials women boots |
+| apartment upgrades | 203 | first pass |
+| renter friendly upgrades | 140 | renter friendly upgrades peel and stick |
+| cheap car upgrades | 42 | first pass |
+| car interior upgrades | 182 | first pass |
+| bathroom upgrades cheap | 19 | first pass |
+| kitchen upgrades cheap | 7 | first pass |
+| bedroom upgrades | 73 | bedroom upgrades for teen boys |
+| desk upgrades | 93 | first pass |
+| closet upgrades | 55 | first pass |
+| backyard upgrades cheap | 6 | first pass |

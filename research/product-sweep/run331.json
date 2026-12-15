@@ -1,0 +1,75 @@
+{
+ "run": 331,
+ "rows": [
+  {
+   "seed": "self care essentials",
+   "count": 175,
+   "new": [
+    "self care essentials for older women"
+   ]
+  },
+  {
+   "seed": "winter essentials",
+   "count": 285,
+   "new": [
+    "winter essentials camping",
+    "winter essentials kitchen gloves",
+    "winter essentials women boots"
+   ]
+  },
+  {
+   "seed": "apartment upgrades",
+   "count": 203,
+   "new": []
+  },
+  {
+   "seed": "renter friendly upgrades",
+   "count": 140,
+   "new": [
+    "renter friendly upgrades peel and stick"
+   ]
+  },
+  {
+   "seed": "cheap car upgrades",
+   "count": 42,
+   "new": []
+  },
+  {
+   "seed": "car interior upgrades",
+   "count": 182,
+   "new": []
+  },
+  {
+   "seed": "bathroom upgrades cheap",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "kitchen upgrades cheap",
+   "count": 7,
+   "new": []
+  },
+  {
+   "seed": "bedroom upgrades",
+   "count": 73,
+   "new": [
+    "bedroom upgrades for teen boys"
+   ]
+  },
+  {
+   "seed": "desk upgrades",
+   "count": 93,
+   "new": []
+  },
+  {
+   "seed": "closet upgrades",
+   "count": 55,
+   "new": []
+  },
+  {
+   "seed": "backyard upgrades cheap",
+   "count": 6,
+   "new": []
+  }
+ ]
+}

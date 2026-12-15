@@ -5183,3 +5183,37 @@
 | stop dog pulling leash | 46 | first pass |
 | stop cat scratching furniture | 86 | how.to.stop cats scratching.sofa what to put on th |
 | stop puppy biting | 181 | first pass |
+
+## Sweep 306 (2026-12-15 16:06 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| valentines day gifts for boyfriend | 179 | first pass |
+| valentines gift basket for him | 41 | first pass |
+| valentines for husband | 179 | first pass |
+| manly valentines gifts | 10 | first pass |
+| valentines gifts for men who have everything | 6 | first pass |
+| valentines day ideas for him | 182 | first pass |
+| valentines snack box | 31 | first pass |
+| couples valentines gifts | 131 | first pass |
+| first valentines day together | 126 | first pass |
+| valentines gift for new boyfriend | 90 | first pass |
+| dog anxiety thunder | 37 | first pass |
+| dog separation anxiety | 198 | separation anxiety dog app |
+
+## Sweep 307 (2026-12-15 16:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cat hiding | 250 | cat hiding bed outdoor |
+| pet fur everywhere | 47 | first pass |
+| how to stop hair breakage | 186 | first pass |
+| how to keep hair straight | 184 | first pass |
+| how to stop frizz | 180 | first pass |
+| how to keep lipstick on | 125 | first pass |
+| how to stop makeup creasing | 70 | first pass |
+| how to stop chafing | 198 | first pass |
+| how to stop sweating | 192 | how to stop sweating after a shower |
+| how to stop shoes from slipping | 110 | first pass |
+| how to stop blisters | 186 | first pass |
+| how to keep glasses from fogging | 78 | first pass |

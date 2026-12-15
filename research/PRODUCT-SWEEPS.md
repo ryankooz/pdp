@@ -1596,3 +1596,54 @@
 | gifts for coworkers | 339 | first pass |
 | gifts for boss | 310 | first pass |
 | gifts for hairstylists | 143 | first pass |
+
+## Sweep 95 (2026-12-15 04:13 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to make car organized | 0 | — |
+| how to keep car clean with kids | 12 | first pass |
+| how to keep car smelling good | 63 | first pass |
+| how to stop car windows fogging | 72 | first pass |
+| how to keep phone cool | 173 | first pass |
+| how to stop neck pain from phone | 155 | first pass |
+| how to fix posture at desk | 64 | first pass |
+| how to make desk setup aesthetic | 3 | first pass |
+| how to make work from home easier | 58 | first pass |
+| how to stay warm at desk | 35 | first pass |
+| how to stop mice in house | 158 | first pass |
+| how to keep spiders out | 178 | first pass |
+
+## Sweep 96 (2026-12-15 04:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to keep bugs out of camper | 50 | first pass |
+| how to stop squirrels bird feeder | 81 | first pass |
+| how to make shower feel like spa | 6 | first pass |
+| how to organize under sink | 66 | first pass |
+| how to organize fridge | 151 | first pass |
+| how to keep produce fresh longer | 56 | first pass |
+| how to keep bread fresh | 162 | first pass |
+| how to store spices | 181 | first pass |
+| how to organize closet small | 120 | first pass |
+| how to fold fitted sheets | 163 | first pass |
+| how to keep sheets from pilling | 28 | first pass |
+| how to remove pilling from sweaters | 86 | first pass |
+
+## Sweep 97 (2026-12-15 04:20 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to stop static in hair | 144 | first pass |
+| how to whiten teeth at home | 160 | first pass |
+| how to make lashes longer | 145 | first pass |
+| how to stop nails breaking | 101 | first pass |
+| gifts for dental hygienists | 30 | first pass |
+| gifts for pharmacists | 47 | first pass |
+| gifts for social workers | 64 | first pass |
+| gifts for flight attendants | 86 | first pass |
+| gifts for pilots | 186 | first pass |
+| gifts for real estate agents | 60 | first pass |
+| gifts for gamers who have everything | 16 | first pass |
+| gifts for anime lovers | 105 | first pass |

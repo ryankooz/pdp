@@ -1,0 +1,65 @@
+{
+ "run": 42,
+ "rows": [
+  {
+   "seed": "sous vide",
+   "count": 377,
+   "new": []
+  },
+  {
+   "seed": "pizza oven",
+   "count": 344,
+   "new": []
+  },
+  {
+   "seed": "cast iron",
+   "count": 328,
+   "new": []
+  },
+  {
+   "seed": "grill accessories",
+   "count": 297,
+   "new": []
+  },
+  {
+   "seed": "smoker accessories",
+   "count": 301,
+   "new": []
+  },
+  {
+   "seed": "meat thermometer",
+   "count": 353,
+   "new": []
+  },
+  {
+   "seed": "cocktail smoker",
+   "count": 294,
+   "new": []
+  },
+  {
+   "seed": "whiskey stones",
+   "count": 261,
+   "new": []
+  },
+  {
+   "seed": "wine aerator",
+   "count": 297,
+   "new": []
+  },
+  {
+   "seed": "beer gifts",
+   "count": 224,
+   "new": []
+  },
+  {
+   "seed": "bar tools",
+   "count": 308,
+   "new": []
+  },
+  {
+   "seed": "charcuterie board",
+   "count": 378,
+   "new": []
+  }
+ ]
+}

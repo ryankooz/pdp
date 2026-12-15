@@ -1,0 +1,65 @@
+{
+ "run": 40,
+ "rows": [
+  {
+   "seed": "dog raincoat",
+   "count": 313,
+   "new": []
+  },
+  {
+   "seed": "cat tree",
+   "count": 314,
+   "new": []
+  },
+  {
+   "seed": "cat bed",
+   "count": 323,
+   "new": []
+  },
+  {
+   "seed": "dog bed calming",
+   "count": 152,
+   "new": []
+  },
+  {
+   "seed": "kitchen gadgets 2027",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "air fryer accessories",
+   "count": 268,
+   "new": []
+  },
+  {
+   "seed": "air fryer liners",
+   "count": 354,
+   "new": []
+  },
+  {
+   "seed": "stanley cup accessories",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "water bottle with straw",
+   "count": 309,
+   "new": []
+  },
+  {
+   "seed": "ice maker",
+   "count": 333,
+   "new": []
+  },
+  {
+   "seed": "cold brew maker",
+   "count": 262,
+   "new": []
+  },
+  {
+   "seed": "milk frother",
+   "count": 337,
+   "new": []
+  }
+ ]
+}

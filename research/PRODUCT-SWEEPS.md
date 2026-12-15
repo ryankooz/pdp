@@ -661,3 +661,71 @@
 | dog sweater | 347 | first pass |
 | dog boots | 314 | first pass |
 | dog coat | 339 | first pass |
+
+## Sweep 40 (2026-12-15 01:13 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dog raincoat | 313 | first pass |
+| cat tree | 314 | first pass |
+| cat bed | 323 | first pass |
+| dog bed calming | 152 | first pass |
+| kitchen gadgets 2027 | 6 | first pass |
+| air fryer accessories | 268 | first pass |
+| air fryer liners | 354 | first pass |
+| stanley cup accessories | 336 | first pass |
+| water bottle with straw | 309 | first pass |
+| ice maker | 333 | first pass |
+| cold brew maker | 262 | first pass |
+| milk frother | 337 | first pass |
+
+## Sweep 41 (2026-12-15 01:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| matcha set | 350 | first pass |
+| tea infuser | 331 | first pass |
+| spice organizer | 313 | first pass |
+| knife sharpener | 347 | first pass |
+| cutting board | 346 | first pass |
+| meal prep containers | 345 | first pass |
+| lunch box adults | 198 | first pass |
+| bento box | 360 | first pass |
+| salad container | 282 | first pass |
+| snack containers | 317 | first pass |
+| food storage | 347 | first pass |
+| vacuum sealer | 350 | first pass |
+
+## Sweep 42 (2026-12-15 01:19 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sous vide | 377 | first pass |
+| pizza oven | 344 | first pass |
+| cast iron | 328 | first pass |
+| grill accessories | 297 | first pass |
+| smoker accessories | 301 | first pass |
+| meat thermometer | 353 | first pass |
+| cocktail smoker | 294 | first pass |
+| whiskey stones | 261 | first pass |
+| wine aerator | 297 | first pass |
+| beer gifts | 224 | first pass |
+| bar tools | 308 | first pass |
+| charcuterie board | 378 | first pass |
+
+## Sweep 43 (2026-12-15 01:22 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cheese board | 349 | first pass |
+| serving tray | 334 | first pass |
+| cake stand | 320 | first pass |
+| cookie cutters | 393 | first pass |
+| sourdough starter kit | 350 | first pass |
+| bread proofing basket | 252 | first pass |
+| pasta maker | 331 | first pass |
+| dumpling maker | 287 | first pass |
+| waffle maker | 341 | first pass |
+| mini waffle maker | 332 | first pass |
+| popcorn maker | 336 | first pass |
+| cotton candy machine | 327 | first pass |

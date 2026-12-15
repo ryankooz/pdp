@@ -1,0 +1,65 @@
+{
+ "run": 59,
+ "rows": [
+  {
+   "seed": "super bowl party",
+   "count": 212,
+   "new": []
+  },
+  {
+   "seed": "game day snacks",
+   "count": 196,
+   "new": []
+  },
+  {
+   "seed": "tailgate essentials",
+   "count": 78,
+   "new": []
+  },
+  {
+   "seed": "st patricks day",
+   "count": 382,
+   "new": []
+  },
+  {
+   "seed": "easter decor",
+   "count": 261,
+   "new": []
+  },
+  {
+   "seed": "easter gifts for adults",
+   "count": 170,
+   "new": []
+  },
+  {
+   "seed": "spring decor",
+   "count": 247,
+   "new": []
+  },
+  {
+   "seed": "spring wreath",
+   "count": 268,
+   "new": []
+  },
+  {
+   "seed": "porch decor",
+   "count": 321,
+   "new": []
+  },
+  {
+   "seed": "front door decor",
+   "count": 322,
+   "new": []
+  },
+  {
+   "seed": "doormat funny",
+   "count": 150,
+   "new": []
+  },
+  {
+   "seed": "mailbox cover",
+   "count": 332,
+   "new": []
+  }
+ ]
+}

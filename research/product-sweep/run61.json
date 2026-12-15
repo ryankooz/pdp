@@ -1,0 +1,65 @@
+{
+ "run": 61,
+ "rows": [
+  {
+   "seed": "cooler bag",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "pool float",
+   "count": 325,
+   "new": []
+  },
+  {
+   "seed": "water toys",
+   "count": 288,
+   "new": []
+  },
+  {
+   "seed": "splash pad",
+   "count": 297,
+   "new": []
+  },
+  {
+   "seed": "sprinkler for kids",
+   "count": 181,
+   "new": []
+  },
+  {
+   "seed": "sandbox",
+   "count": 373,
+   "new": []
+  },
+  {
+   "seed": "swing set accessories",
+   "count": 165,
+   "new": []
+  },
+  {
+   "seed": "trampoline accessories",
+   "count": 230,
+   "new": []
+  },
+  {
+   "seed": "bike accessories",
+   "count": 350,
+   "new": []
+  },
+  {
+   "seed": "scooter accessories",
+   "count": 244,
+   "new": []
+  },
+  {
+   "seed": "skateboard",
+   "count": 338,
+   "new": []
+  },
+  {
+   "seed": "roller skates",
+   "count": 346,
+   "new": []
+  }
+ ]
+}

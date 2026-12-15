@@ -1,0 +1,65 @@
+{
+ "run": 62,
+ "rows": [
+  {
+   "seed": "ice skates",
+   "count": 344,
+   "new": []
+  },
+  {
+   "seed": "sled",
+   "count": 377,
+   "new": []
+  },
+  {
+   "seed": "snowman kit",
+   "count": 286,
+   "new": []
+  },
+  {
+   "seed": "hot cocoa bar",
+   "count": 316,
+   "new": []
+  },
+  {
+   "seed": "winter decor",
+   "count": 367,
+   "new": []
+  },
+  {
+   "seed": "candle warmer",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "wax melts",
+   "count": 353,
+   "new": []
+  },
+  {
+   "seed": "diffuser",
+   "count": 340,
+   "new": []
+  },
+  {
+   "seed": "essential oil",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "incense",
+   "count": 334,
+   "new": []
+  },
+  {
+   "seed": "salt lamp",
+   "count": 348,
+   "new": []
+  },
+  {
+   "seed": "lava lamp",
+   "count": 351,
+   "new": []
+  }
+ ]
+}

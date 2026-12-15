@@ -984,3 +984,71 @@
 | gifts for hikers | 190 | first pass |
 | gifts for kayakers | 34 | first pass |
 | gifts for skiers | 155 | first pass |
+
+## Sweep 59 (2026-12-15 02:15 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| super bowl party | 212 | first pass |
+| game day snacks | 196 | first pass |
+| tailgate essentials | 78 | first pass |
+| st patricks day | 382 | first pass |
+| easter decor | 261 | first pass |
+| easter gifts for adults | 170 | first pass |
+| spring decor | 247 | first pass |
+| spring wreath | 268 | first pass |
+| porch decor | 321 | first pass |
+| front door decor | 322 | first pass |
+| doormat funny | 150 | first pass |
+| mailbox cover | 332 | first pass |
+
+## Sweep 60 (2026-12-15 02:18 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| garden flag | 341 | first pass |
+| wind chimes | 358 | first pass |
+| bird bath | 336 | first pass |
+| fairy garden | 339 | first pass |
+| garden gnome | 371 | first pass |
+| solar fountain | 265 | first pass |
+| patio decor | 312 | first pass |
+| outdoor rug | 340 | first pass |
+| hammock | 353 | first pass |
+| camping chair | 342 | first pass |
+| picnic blanket | 337 | first pass |
+| beach tent | 292 | first pass |
+
+## Sweep 61 (2026-12-15 02:21 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cooler bag | 347 | first pass |
+| pool float | 325 | first pass |
+| water toys | 288 | first pass |
+| splash pad | 297 | first pass |
+| sprinkler for kids | 181 | first pass |
+| sandbox | 373 | first pass |
+| swing set accessories | 165 | first pass |
+| trampoline accessories | 230 | first pass |
+| bike accessories | 350 | first pass |
+| scooter accessories | 244 | first pass |
+| skateboard | 338 | first pass |
+| roller skates | 346 | first pass |
+
+## Sweep 62 (2026-12-15 02:24 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| ice skates | 344 | first pass |
+| sled | 377 | first pass |
+| snowman kit | 286 | first pass |
+| hot cocoa bar | 316 | first pass |
+| winter decor | 367 | first pass |
+| candle warmer | 324 | first pass |
+| wax melts | 353 | first pass |
+| diffuser | 340 | first pass |
+| essential oil | 346 | first pass |
+| incense | 334 | first pass |
+| salt lamp | 348 | first pass |
+| lava lamp | 351 | first pass |

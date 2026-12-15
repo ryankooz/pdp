@@ -6849,3 +6849,37 @@
 | outdoor string lights | 341 | led outdoor string lights christmas, led outdoor string lights color changing, outdoor string lights christmas fairy solar, outdoor string lights color, outdoor string lights colored, outdoor string lights cool white, outdoor string lights diamond, outdoor string lights for deck railing, outdoor string lights g50, outdoor string lights hanger hooks, outdoor string lights in the shape of a christmas tree, outdoor string lights larger bulbs |
 | 30th birthday gifts for her | 170 | — |
 | 30th birthday gifts for him | 173 | first pass |
+
+## Sweep 404 (2026-12-15 21:45 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| lake house gifts | 71 | first pass |
+| lake life gifts | 20 | first pass |
+| lake house decor | 185 | first pass |
+| boat gifts for him | 14 | first pass |
+| pontoon boat accessories | 174 | first pass |
+| boat accessories gadgets | 3 | first pass |
+| new boat owner gifts | 13 | first pass |
+| beach house gifts | 83 | first pass |
+| camper gifts | 201 | first pass |
+| rv gifts for owners | 30 | first pass |
+| new camper owner gifts | 8 | first pass |
+| golf cart accessories | 321 | first pass |
+
+## Sweep 405 (2026-12-15 21:48 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| 40th birthday gifts for women | 208 | first pass |
+| 40th birthday gifts for men | 181 | 40th birthday gifts for men whiskey glass |
+| 50th birthday gifts for women | 214 | good 50th birthday gifts for women who have everything |
+| 50th birthday gifts for men | 160 | first pass |
+| 60th birthday gifts for women | 292 | 60th birthday gifts for women gag, 60th birthday gifts for women red |
+| 60th birthday gifts for men | 225 | 60th birthday gifts for men balloon, 60th birthday gifts for men bicycling, 60th birthday gifts for men rocks glass, 60th birthday gifts for men tumbler |
+| 70th birthday gifts for mom | 81 | first pass |
+| 80th birthday gifts for grandma | 14 | first pass |
+| sweet 16 gifts | 186 | sweet 16 gift set blue, sweet 16 gifts sets for girls |
+| 18th birthday gifts | 208 | — |
+| 21st birthday gifts | 217 | first pass |
+| milestone birthday ideas | 203 | first pass |

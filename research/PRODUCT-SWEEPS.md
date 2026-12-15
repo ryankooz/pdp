@@ -6679,3 +6679,37 @@
 | yellow pillows | 230 | yellow pillows cases queen size set of 2 silk |
 | lint everywhere | 44 | first pass |
 | hair in drain | 169 | first pass |
+
+## Sweep 394 (2026-12-15 21:10 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| initial necklace | 317 | first pass |
+| custom necklace | 317 | first pass |
+| birthstone necklace for mom | 174 | first pass |
+| birth flower necklace | 220 | first pass |
+| engraved bracelet | 253 | first pass |
+| engraved necklace | 258 | first pass |
+| handwriting necklace | 132 | first pass |
+| coordinates necklace | 46 | first pass |
+| kids names necklace for mom | 41 | first pass |
+| custom earrings | 259 | first pass |
+| personalized ring | 268 | first pass |
+| matching bracelets for couples | 259 | first pass |
+
+## Sweep 395 (2026-12-15 21:14 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| toilet ring | 282 | hard water toilet ring remover, toilet ring cover set |
+| smelly washing machine | 126 | first pass |
+| smelly dishwasher | 162 | smelly kitchenaid dishwasher |
+| greasy kitchen cabinets | 63 | first pass |
+| scratched car paint | 125 | first pass |
+| foggy headlights | 158 | first pass |
+| wedding planning must haves | 9 | first pass |
+| bride to be gifts | 230 | bride to be gifts mugs, bride to be gifts personalized |
+| bridal shower gifts | 288 | bridal shower gifts teal, bridal shower gifts throw blanket, bridal shower gifts till death do us part, bridal shower gifts to guest, bridal shower gifts travel, bridal shower gifts travel theme, bridal shower gifts tumbler |
+| groomsmen proposal | 197 | groomsmen proposal card 1, groomsmen proposal gift football |
+| groomsmen gifts | 266 | groomsmen gifts set of 2 |
+| maid of honor gifts | 199 | maid of honor gifts beach theme, maid of honor gifts christmas |

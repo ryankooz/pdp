@@ -1,0 +1,65 @@
+{
+ "run": 394,
+ "rows": [
+  {
+   "seed": "initial necklace",
+   "count": 317,
+   "new": []
+  },
+  {
+   "seed": "custom necklace",
+   "count": 317,
+   "new": []
+  },
+  {
+   "seed": "birthstone necklace for mom",
+   "count": 174,
+   "new": []
+  },
+  {
+   "seed": "birth flower necklace",
+   "count": 220,
+   "new": []
+  },
+  {
+   "seed": "engraved bracelet",
+   "count": 253,
+   "new": []
+  },
+  {
+   "seed": "engraved necklace",
+   "count": 258,
+   "new": []
+  },
+  {
+   "seed": "handwriting necklace",
+   "count": 132,
+   "new": []
+  },
+  {
+   "seed": "coordinates necklace",
+   "count": 46,
+   "new": []
+  },
+  {
+   "seed": "kids names necklace for mom",
+   "count": 41,
+   "new": []
+  },
+  {
+   "seed": "custom earrings",
+   "count": 259,
+   "new": []
+  },
+  {
+   "seed": "personalized ring",
+   "count": 268,
+   "new": []
+  },
+  {
+   "seed": "matching bracelets for couples",
+   "count": 259,
+   "new": []
+  }
+ ]
+}

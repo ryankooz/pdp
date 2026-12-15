@@ -1,0 +1,89 @@
+{
+ "run": 395,
+ "rows": [
+  {
+   "seed": "toilet ring",
+   "count": 282,
+   "new": [
+    "hard water toilet ring remover",
+    "toilet ring cover set"
+   ]
+  },
+  {
+   "seed": "smelly washing machine",
+   "count": 126,
+   "new": []
+  },
+  {
+   "seed": "smelly dishwasher",
+   "count": 162,
+   "new": [
+    "smelly kitchenaid dishwasher"
+   ]
+  },
+  {
+   "seed": "greasy kitchen cabinets",
+   "count": 63,
+   "new": []
+  },
+  {
+   "seed": "scratched car paint",
+   "count": 125,
+   "new": []
+  },
+  {
+   "seed": "foggy headlights",
+   "count": 158,
+   "new": []
+  },
+  {
+   "seed": "wedding planning must haves",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "bride to be gifts",
+   "count": 230,
+   "new": [
+    "bride to be gifts mugs",
+    "bride to be gifts personalized"
+   ]
+  },
+  {
+   "seed": "bridal shower gifts",
+   "count": 288,
+   "new": [
+    "bridal shower gifts teal",
+    "bridal shower gifts throw blanket",
+    "bridal shower gifts till death do us part",
+    "bridal shower gifts to guest",
+    "bridal shower gifts travel",
+    "bridal shower gifts travel theme",
+    "bridal shower gifts tumbler"
+   ]
+  },
+  {
+   "seed": "groomsmen proposal",
+   "count": 197,
+   "new": [
+    "groomsmen proposal card 1",
+    "groomsmen proposal gift football"
+   ]
+  },
+  {
+   "seed": "groomsmen gifts",
+   "count": 266,
+   "new": [
+    "groomsmen gifts set of 2"
+   ]
+  },
+  {
+   "seed": "maid of honor gifts",
+   "count": 199,
+   "new": [
+    "maid of honor gifts beach theme",
+    "maid of honor gifts christmas"
+   ]
+  }
+ ]
+}

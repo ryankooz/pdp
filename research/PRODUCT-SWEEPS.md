@@ -6203,3 +6203,37 @@
 | my bathroom is | 186 | first pass |
 | my room is | 201 | the room returns |
 | my dog hates | 192 | first pass |
+
+## Sweep 366 (2026-12-15 19:35 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| military mom gifts | 13 | first pass |
+| military spouse gifts | 16 | first pass |
+| homecoming sign military | 5 | first pass |
+| welcome home soldier | 102 | first pass |
+| military retirement gifts | 67 | first pass |
+| veteran gifts | 203 | first pass |
+| deployment countdown | 58 | first pass |
+| daddy doll deployment | 0 | — |
+| military kids gifts | 10 | first pass |
+| pcs moving gifts | 4 | first pass |
+| military wife gifts | 13 | first pass |
+| gifts for marines | 170 | first pass |
+
+## Sweep 367 (2026-12-15 19:38 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| my cat hates | 192 | first pass |
+| my mom | 353 | my mom a nurse shirt, my mom and dad are getting married, my mom didn't raise a fool, my mom faked her own death, my mom had me tested shirt, my mom in her own words book, my mom loves books, my mom loves to fart, my mom pooped thehe, my mom raised a complainer, my mom raised me right i did wrong on my own tshirt, my mom took tylenol now i like trains shirt |
+| my grandma | 322 | my grandma and grandpa love me baby bodysuit, my grandma knew, my grandma rides a harley onesie, my grandma spoils ne pajamas 3-6 months |
+| my wife wants | 81 | my wife wants me back i already have a wife |
+| my husband wants | 184 | my husband wants to quit his job, my husband's family wants me dead short drama |
+| my girlfriend wants | 161 | my girlfriend wants to break up with me what should i do |
+| best gift for someone who | 168 | best gift for someone who hosts, best gift for someone who runs hot |
+| gift for someone who loves | 260 | gift for someone who loves bears, gift for someone who loves bread, gift for someone who loves crossfit, gift for someone who loves drinking, gift for someone who loves gaming, gift for someone who loves gta, gift for someone who loves iced tea, gift for someone who loves jeeps, gift for someone who loves science, gift for someone who loves sharks, gift for someone who loves shopping, gift for someone who loves to paint |
+| gift for someone who is always | 110 | gift for someone always on the phone |
+| gift for someone who works from home | 47 | first pass |
+| gift for someone who travels a lot | 85 | first pass |
+| gift for someone who likes to cook | 122 | gift for someone who likes to cook soup |

@@ -4639,3 +4639,37 @@
 | fidget blanket | 170 | — |
 | robotic cat for elderly | 8 | first pass |
 | doll therapy | 118 | first pass |
+
+## Sweep 274 (2026-12-15 14:14 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| prank gift | 319 | first pass |
+| gag gifts for adults | 187 | first pass |
+| funny gifts for men | 291 | first pass |
+| funny gifts for women | 308 | first pass |
+| white elephant gift funny | 186 | first pass |
+| joke gifts | 226 | first pass |
+| funny christmas gifts | 295 | first pass |
+| funny birthday gifts | 212 | first pass |
+| funny coworker gifts | 192 | first pass |
+| funny gifts for dad | 154 | first pass |
+| funny gifts for mom | 119 | first pass |
+| funny gifts for husband | 146 | first pass |
+
+## Sweep 275 (2026-12-15 14:17 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| funny gifts for wife | 207 | first pass |
+| funny gifts for best friend | 70 | first pass |
+| funny dog gifts | 149 | first pass |
+| funny cat gifts | 134 | first pass |
+| novelty gifts | 307 | first pass |
+| weird gifts | 229 | first pass |
+| unusual gifts | 220 | first pass |
+| cool gadgets | 297 | first pass |
+| memory games | 279 | memory games and puzzles for seniors, memory games on paper, memory games peppa pig, memory games puppies |
+| gifts for new parents | 206 | first pass |
+| gifts for twins | 261 | gifts for teens hunger games, gifts for teens in band, gifts for teens in bulk, gifts for teens in college, gifts for teens in hospital, gifts for teens in marching band, gifts for teens in sports, gifts for teens in wheelchairs, gifts for teens inder 10, gifts for teens interested in space, gifts for teens into photography, gifts for teens jinhong |
+| gifts for foster parents | 20 | first pass |

@@ -1,0 +1,81 @@
+{
+ "run": 229,
+ "rows": [
+  {
+   "seed": "gifts for trucker",
+   "count": 87,
+   "new": []
+  },
+  {
+   "seed": "gifts for lineman",
+   "count": 56,
+   "new": []
+  },
+  {
+   "seed": "gifts for plumber",
+   "count": 42,
+   "new": []
+  },
+  {
+   "seed": "gifts for hvac tech",
+   "count": 23,
+   "new": []
+  },
+  {
+   "seed": "gifts for construction worker",
+   "count": 57,
+   "new": []
+  },
+  {
+   "seed": "gifts for carpenter",
+   "count": 75,
+   "new": []
+  },
+  {
+   "seed": "gifts for police officer",
+   "count": 120,
+   "new": []
+  },
+  {
+   "seed": "trail camera",
+   "count": 331,
+   "new": [
+    "trail camera and solar panel stand",
+    "trail camera that uses sd card"
+   ]
+  },
+  {
+   "seed": "binoculars",
+   "count": 347,
+   "new": [
+    "binoculars microscope",
+    "binoculars national geographic"
+   ]
+  },
+  {
+   "seed": "telescope",
+   "count": 358,
+   "new": [
+    "child telescope ages 5-8",
+    "telescope mounts and tripods"
+   ]
+  },
+  {
+   "seed": "metal detector",
+   "count": 375,
+   "new": [
+    "metal detector for adults waterproof",
+    "metal detector hat"
+   ]
+  },
+  {
+   "seed": "rock tumbler",
+   "count": 327,
+   "new": [
+    "rock tumbler machine - single drum 3lb rock polisher single barrel",
+    "rock tumbler materials",
+    "rock tumbler water only"
+   ]
+  }
+ ]
+}

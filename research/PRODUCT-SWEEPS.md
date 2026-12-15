@@ -3857,3 +3857,37 @@
 | fishing lures | 354 | fishing lures puzzle |
 | tackle box | 356 | tackle box clear organizer, tackle box decor, tackle box hair clip set, tackle box nails |
 | hunting gear | 342 | hunting gear gift card, hunting gear kids kit, hunting gear m, hunting gear men winter, hunting gear mens small, hunting gear toys, hunting gear washing laundry detergent |
+
+## Sweep 228 (2026-12-15 11:38 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for men who want nothing | 60 | first pass |
+| gifts for boyfriend who has everything | 24 | first pass |
+| gifts for dad who wants nothing | 109 | first pass |
+| gifts for outdoorsy men | 85 | first pass |
+| gifts for handyman | 82 | first pass |
+| gifts for mechanic | 182 | first pass |
+| gifts for woodworker | 84 | first pass |
+| gifts for electrician | 88 | first pass |
+| gifts for welder | 63 | first pass |
+| gifts for farmer | 176 | first pass |
+| gifts for rancher | 54 | first pass |
+| gifts for cowboy | 117 | first pass |
+
+## Sweep 229 (2026-12-15 11:41 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for trucker | 87 | first pass |
+| gifts for lineman | 56 | first pass |
+| gifts for plumber | 42 | first pass |
+| gifts for hvac tech | 23 | first pass |
+| gifts for construction worker | 57 | first pass |
+| gifts for carpenter | 75 | first pass |
+| gifts for police officer | 120 | first pass |
+| trail camera | 331 | trail camera and solar panel stand, trail camera that uses sd card |
+| binoculars | 347 | binoculars microscope, binoculars national geographic |
+| telescope | 358 | child telescope ages 5-8, telescope mounts and tripods |
+| metal detector | 375 | metal detector for adults waterproof, metal detector hat |
+| rock tumbler | 327 | rock tumbler machine - single drum 3lb rock polisher single barrel, rock tumbler materials, rock tumbler water only |

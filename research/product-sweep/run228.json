@@ -1,0 +1,65 @@
+{
+ "run": 228,
+ "rows": [
+  {
+   "seed": "gifts for men who want nothing",
+   "count": 60,
+   "new": []
+  },
+  {
+   "seed": "gifts for boyfriend who has everything",
+   "count": 24,
+   "new": []
+  },
+  {
+   "seed": "gifts for dad who wants nothing",
+   "count": 109,
+   "new": []
+  },
+  {
+   "seed": "gifts for outdoorsy men",
+   "count": 85,
+   "new": []
+  },
+  {
+   "seed": "gifts for handyman",
+   "count": 82,
+   "new": []
+  },
+  {
+   "seed": "gifts for mechanic",
+   "count": 182,
+   "new": []
+  },
+  {
+   "seed": "gifts for woodworker",
+   "count": 84,
+   "new": []
+  },
+  {
+   "seed": "gifts for electrician",
+   "count": 88,
+   "new": []
+  },
+  {
+   "seed": "gifts for welder",
+   "count": 63,
+   "new": []
+  },
+  {
+   "seed": "gifts for farmer",
+   "count": 176,
+   "new": []
+  },
+  {
+   "seed": "gifts for rancher",
+   "count": 54,
+   "new": []
+  },
+  {
+   "seed": "gifts for cowboy",
+   "count": 117,
+   "new": []
+  }
+ ]
+}

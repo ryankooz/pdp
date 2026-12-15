@@ -4741,3 +4741,37 @@
 | gifts for vet techs | 34 | first pass |
 | gifts for daycare teachers | 129 | gifts for daycare teachers in bulk |
 | gifts for bus drivers | 98 | gifts for bus driver coworkers, gifts for bus driver dad, gifts for bus drivers its a long walk home, gifts for bus drivers kids |
+
+## Sweep 280 (2026-12-15 14:34 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mothers day gift basket | 135 | first pass |
+| first mothers day gift | 152 | first pass |
+| mothers day gifts for mother in law | 51 | first pass |
+| mothers day gifts for sister | 67 | first pass |
+| mothers day gifts for aunt | 17 | first pass |
+| mothers day flowers alternative | 2 | first pass |
+| mothers day jewelry | 185 | first pass |
+| mothers day blanket | 62 | first pass |
+| mothers day personalized | 154 | first pass |
+| mothers day crafts for kids | 165 | first pass |
+| mothers day brunch | 205 | first pass |
+| mothers day for dog mom | 62 | first pass |
+
+## Sweep 281 (2026-12-15 14:38 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mothers day for cat mom | 24 | first pass |
+| mothers day for stepmom | 63 | first pass |
+| mothers day memorial | 64 | first pass |
+| gifts for construction workers | 64 | first pass |
+| gifts for plumbers | 45 | first pass |
+| gifts for carpenters | 85 | gifts for carpenters dewalt, gifts for carpenters funny |
+| gifts for hvac techs | 13 | first pass |
+| gifts for linemen | 28 | first pass |
+| gifts for oil field workers | 5 | first pass |
+| gifts for warehouse workers | 13 | first pass |
+| gifts for delivery drivers | 35 | gifts for delivery drivers men bulk |
+| gifts for uber drivers | 15 | first pass |

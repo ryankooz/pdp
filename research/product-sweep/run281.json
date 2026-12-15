@@ -1,0 +1,70 @@
+{
+ "run": 281,
+ "rows": [
+  {
+   "seed": "mothers day for cat mom",
+   "count": 24,
+   "new": []
+  },
+  {
+   "seed": "mothers day for stepmom",
+   "count": 63,
+   "new": []
+  },
+  {
+   "seed": "mothers day memorial",
+   "count": 64,
+   "new": []
+  },
+  {
+   "seed": "gifts for construction workers",
+   "count": 64,
+   "new": []
+  },
+  {
+   "seed": "gifts for plumbers",
+   "count": 45,
+   "new": []
+  },
+  {
+   "seed": "gifts for carpenters",
+   "count": 85,
+   "new": [
+    "gifts for carpenters dewalt",
+    "gifts for carpenters funny"
+   ]
+  },
+  {
+   "seed": "gifts for hvac techs",
+   "count": 13,
+   "new": []
+  },
+  {
+   "seed": "gifts for linemen",
+   "count": 28,
+   "new": []
+  },
+  {
+   "seed": "gifts for oil field workers",
+   "count": 5,
+   "new": []
+  },
+  {
+   "seed": "gifts for warehouse workers",
+   "count": 13,
+   "new": []
+  },
+  {
+   "seed": "gifts for delivery drivers",
+   "count": 35,
+   "new": [
+    "gifts for delivery drivers men bulk"
+   ]
+  },
+  {
+   "seed": "gifts for uber drivers",
+   "count": 15,
+   "new": []
+  }
+ ]
+}

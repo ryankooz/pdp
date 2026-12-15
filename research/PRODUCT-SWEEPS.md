@@ -5897,3 +5897,37 @@
 | amazon finds home | 145 | first pass |
 | amazon must haves 2026 | 30 | amazon must haves 2026 home |
 | target finds | 192 | first pass |
+
+## Sweep 348 (2026-12-15 18:33 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| tax season gifts | 45 | first pass |
+| busy season survival kit | 5 | first pass |
+| gifts for cpa | 56 | first pass |
+| gifts for bookkeepers | 19 | first pass |
+| gifts for software engineers | 33 | first pass |
+| gifts for scientists women | 4 | first pass |
+| gifts for doctors | 229 | first pass |
+| gifts for physical therapists | 86 | first pass |
+| gifts for librarians | 81 | first pass |
+| gifts for paralegals | 63 | first pass |
+| walmart finds | 192 | first pass |
+| temu finds | 170 | first pass |
+
+## Sweep 349 (2026-12-15 18:36 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gadgets that are worth it | 91 | first pass |
+| weird gadgets | 218 | first pass |
+| cool gadgets for home | 149 | cool gadgets for homeless people, cool gadgets for homeowner |
+| cool gadgets for men | 252 | cool gadgets for men for kitchen, cool gadgets for men guns, cool gadgets for men in their 70s, cool gadgets for men who like to hunt |
+| cool gadgets for women | 169 | — |
+| cool gadgets for kids | 122 | first pass |
+| cool gadgets for car | 128 | cool inside car accessories |
+| cleaning gadgets | 232 | cleaning gadgets for couch, cleaning gadgets for dust, cleaning gadgets trending |
+| life hacks gadgets | 16 | first pass |
+| genius inventions | 107 | first pass |
+| products that solve problems | 36 | first pass |
+| things you didnt know you needed | 10 | first pass |

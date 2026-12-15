@@ -1,0 +1,79 @@
+{
+ "run": 349,
+ "rows": [
+  {
+   "seed": "gadgets that are worth it",
+   "count": 91,
+   "new": []
+  },
+  {
+   "seed": "weird gadgets",
+   "count": 218,
+   "new": []
+  },
+  {
+   "seed": "cool gadgets for home",
+   "count": 149,
+   "new": [
+    "cool gadgets for homeless people",
+    "cool gadgets for homeowner"
+   ]
+  },
+  {
+   "seed": "cool gadgets for men",
+   "count": 252,
+   "new": [
+    "cool gadgets for men for kitchen",
+    "cool gadgets for men guns",
+    "cool gadgets for men in their 70s",
+    "cool gadgets for men who like to hunt"
+   ]
+  },
+  {
+   "seed": "cool gadgets for women",
+   "count": 169,
+   "new": []
+  },
+  {
+   "seed": "cool gadgets for kids",
+   "count": 122,
+   "new": []
+  },
+  {
+   "seed": "cool gadgets for car",
+   "count": 128,
+   "new": [
+    "cool inside car accessories"
+   ]
+  },
+  {
+   "seed": "cleaning gadgets",
+   "count": 232,
+   "new": [
+    "cleaning gadgets for couch",
+    "cleaning gadgets for dust",
+    "cleaning gadgets trending"
+   ]
+  },
+  {
+   "seed": "life hacks gadgets",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "genius inventions",
+   "count": 107,
+   "new": []
+  },
+  {
+   "seed": "products that solve problems",
+   "count": 36,
+   "new": []
+  },
+  {
+   "seed": "things you didnt know you needed",
+   "count": 10,
+   "new": []
+  }
+ ]
+}

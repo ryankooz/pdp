@@ -1,0 +1,65 @@
+{
+ "run": 348,
+ "rows": [
+  {
+   "seed": "tax season gifts",
+   "count": 45,
+   "new": []
+  },
+  {
+   "seed": "busy season survival kit",
+   "count": 5,
+   "new": []
+  },
+  {
+   "seed": "gifts for cpa",
+   "count": 56,
+   "new": []
+  },
+  {
+   "seed": "gifts for bookkeepers",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "gifts for software engineers",
+   "count": 33,
+   "new": []
+  },
+  {
+   "seed": "gifts for scientists women",
+   "count": 4,
+   "new": []
+  },
+  {
+   "seed": "gifts for doctors",
+   "count": 229,
+   "new": []
+  },
+  {
+   "seed": "gifts for physical therapists",
+   "count": 86,
+   "new": []
+  },
+  {
+   "seed": "gifts for librarians",
+   "count": 81,
+   "new": []
+  },
+  {
+   "seed": "gifts for paralegals",
+   "count": 63,
+   "new": []
+  },
+  {
+   "seed": "walmart finds",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "temu finds",
+   "count": 170,
+   "new": []
+  }
+ ]
+}

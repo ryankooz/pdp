@@ -6951,3 +6951,37 @@
 | home gym ideas small space | 28 | first pass |
 | outdoor games for adults | 180 | outdoor relay games for adults no equipment |
 | super bowl party ideas | 128 | first pass |
+
+## Sweep 410 (2026-12-15 22:06 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| walking pad desk attachment | 20 | first pass |
+| walking pad must haves | 8 | first pass |
+| under desk treadmill accessories | 3 | first pass |
+| weighted vest for walking | 190 | first pass |
+| walking pad gifts | 7 | first pass |
+| smart jump rope | 147 | first pass |
+| ankle weights for women | 286 | first pass |
+| grip strength trainer | 329 | first pass |
+| wall pilates bar | 15 | first pass |
+| massage gun mini | 241 | first pass |
+| foam roller set | 126 | first pass |
+| workout tracker journal | 42 | first pass |
+
+## Sweep 411 (2026-12-15 22:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| super bowl party supplies | 58 | first pass |
+| game day decor | 58 | first pass |
+| january home reset | 1 | first pass |
+| new year organization | 19 | first pass |
+| winter blues | 266 | winter blue key, winter bluetooth headphones |
+| cozy winter activities | 78 | first pass |
+| winter date ideas | 190 | first pass |
+| snow day activities for kids | 128 | first pass |
+| indoor activities for adults | 191 | first pass |
+| valentines classroom gifts | 46 | first pass |
+| presidents day sale | 196 | first pass |
+| tax refund purchases | 118 | first pass |

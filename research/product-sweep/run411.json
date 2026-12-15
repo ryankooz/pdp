@@ -1,0 +1,68 @@
+{
+ "run": 411,
+ "rows": [
+  {
+   "seed": "super bowl party supplies",
+   "count": 58,
+   "new": []
+  },
+  {
+   "seed": "game day decor",
+   "count": 58,
+   "new": []
+  },
+  {
+   "seed": "january home reset",
+   "count": 1,
+   "new": []
+  },
+  {
+   "seed": "new year organization",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "winter blues",
+   "count": 266,
+   "new": [
+    "winter blue key",
+    "winter bluetooth headphones"
+   ]
+  },
+  {
+   "seed": "cozy winter activities",
+   "count": 78,
+   "new": []
+  },
+  {
+   "seed": "winter date ideas",
+   "count": 190,
+   "new": []
+  },
+  {
+   "seed": "snow day activities for kids",
+   "count": 128,
+   "new": []
+  },
+  {
+   "seed": "indoor activities for adults",
+   "count": 191,
+   "new": []
+  },
+  {
+   "seed": "valentines classroom gifts",
+   "count": 46,
+   "new": []
+  },
+  {
+   "seed": "presidents day sale",
+   "count": 196,
+   "new": []
+  },
+  {
+   "seed": "tax refund purchases",
+   "count": 118,
+   "new": []
+  }
+ ]
+}

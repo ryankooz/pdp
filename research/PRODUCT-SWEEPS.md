@@ -4027,3 +4027,37 @@
 | cooler bag | 346 | cooler bag design, cooler bag disposable small, cooler bag for women, cooler bag green igloo, cooler bag medicine |
 | pool float | 326 | pool float kids inflatable, pool float toddlers 1-2 |
 | water toys | 288 | water toys toddler girl |
+
+## Sweep 238 (2026-12-15 12:12 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cat tv | 262 | first pass |
+| cat window hammock | 262 | first pass |
+| indoor cat ideas | 83 | first pass |
+| bored indoor cat | 37 | first pass |
+| cat wall shelves | 270 | first pass |
+| cat tree for large cats | 204 | first pass |
+| cat bed heated | 237 | first pass |
+| cat cave | 336 | first pass |
+| cat backpack | 305 | first pass |
+| cat stroller | 293 | first pass |
+| cat harness | 329 | first pass |
+| cat leash training | 47 | first pass |
+
+## Sweep 239 (2026-12-15 12:15 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cat grass kit | 117 | first pass |
+| cat litter box furniture | 265 | first pass |
+| self cleaning litter box | 319 | first pass |
+| litter box enclosure | 301 | first pass |
+| cat feeding station | 218 | first pass |
+| automatic cat feeder | 326 | first pass |
+| splash pad | 297 | first pass |
+| sprinkler for kids | 181 | first pass |
+| sandbox | 373 | kinetic sand sandbox set, sandbox accessory sets toddlers, sandbox hard cover, sandbox icon ski helmet, sandbox percussion cd |
+| swing set accessories | 164 | — |
+| trampoline accessories | 230 | first pass |
+| bike accessories | 350 | bike accessories e-bikes, bike accessories pedal, bike accessories pokemon, bike accessories speaker, bike accessories spoke |

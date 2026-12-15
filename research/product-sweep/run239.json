@@ -1,0 +1,77 @@
+{
+ "run": 239,
+ "rows": [
+  {
+   "seed": "cat grass kit",
+   "count": 117,
+   "new": []
+  },
+  {
+   "seed": "cat litter box furniture",
+   "count": 265,
+   "new": []
+  },
+  {
+   "seed": "self cleaning litter box",
+   "count": 319,
+   "new": []
+  },
+  {
+   "seed": "litter box enclosure",
+   "count": 301,
+   "new": []
+  },
+  {
+   "seed": "cat feeding station",
+   "count": 218,
+   "new": []
+  },
+  {
+   "seed": "automatic cat feeder",
+   "count": 326,
+   "new": []
+  },
+  {
+   "seed": "splash pad",
+   "count": 297,
+   "new": []
+  },
+  {
+   "seed": "sprinkler for kids",
+   "count": 181,
+   "new": []
+  },
+  {
+   "seed": "sandbox",
+   "count": 373,
+   "new": [
+    "kinetic sand sandbox set",
+    "sandbox accessory sets toddlers",
+    "sandbox hard cover",
+    "sandbox icon ski helmet",
+    "sandbox percussion cd"
+   ]
+  },
+  {
+   "seed": "swing set accessories",
+   "count": 164,
+   "new": []
+  },
+  {
+   "seed": "trampoline accessories",
+   "count": 230,
+   "new": []
+  },
+  {
+   "seed": "bike accessories",
+   "count": 350,
+   "new": [
+    "bike accessories e-bikes",
+    "bike accessories pedal",
+    "bike accessories pokemon",
+    "bike accessories speaker",
+    "bike accessories spoke"
+   ]
+  }
+ ]
+}

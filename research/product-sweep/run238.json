@@ -1,0 +1,65 @@
+{
+ "run": 238,
+ "rows": [
+  {
+   "seed": "cat tv",
+   "count": 262,
+   "new": []
+  },
+  {
+   "seed": "cat window hammock",
+   "count": 262,
+   "new": []
+  },
+  {
+   "seed": "indoor cat ideas",
+   "count": 83,
+   "new": []
+  },
+  {
+   "seed": "bored indoor cat",
+   "count": 37,
+   "new": []
+  },
+  {
+   "seed": "cat wall shelves",
+   "count": 270,
+   "new": []
+  },
+  {
+   "seed": "cat tree for large cats",
+   "count": 204,
+   "new": []
+  },
+  {
+   "seed": "cat bed heated",
+   "count": 237,
+   "new": []
+  },
+  {
+   "seed": "cat cave",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "cat backpack",
+   "count": 305,
+   "new": []
+  },
+  {
+   "seed": "cat stroller",
+   "count": 293,
+   "new": []
+  },
+  {
+   "seed": "cat harness",
+   "count": 329,
+   "new": []
+  },
+  {
+   "seed": "cat leash training",
+   "count": 47,
+   "new": []
+  }
+ ]
+}

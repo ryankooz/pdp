@@ -5047,3 +5047,37 @@
 | steamer for clothes | 349 | steamer for clothes at home, steamer for clothes big water tank, steamer for clothes global voltage, steamer for clothes handheld cordless, steamer for clothes newbealer, steamer for clothes not for travel, steamer for clothes on a hanger, steamer for clothes press, steamer for clothes previously bought, steamer for clothes standing professional, steamer for clothes the best, steamer for clothes wide head |
 | iron alternative | 173 | first pass |
 | wrinkle release spray | 300 | wrinkle release spray asian, wrinkle release spray cashmere scent, wrinkle release spray in dryer |
+
+## Sweep 298 (2026-12-15 15:38 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| hostess gifts | 300 | first pass |
+| hostess gift ideas | 195 | first pass |
+| gifts for hairstylist | 109 | first pass |
+| gifts for dental hygienist | 49 | first pass |
+| gifts for mail carrier | 46 | first pass |
+| gifts for bus driver | 93 | first pass |
+| gifts for pharmacist | 101 | first pass |
+| gifts for realtors | 107 | first pass |
+| closet dehumidifier | 162 | closet dehumidifier lamp, dehumidifier laundry closet |
+| shoe deodorizer | 305 | shoe deodorizer dress shoes, shoe deodorizer for women, shoe deodorizer fragrance free, shoe deodorizer hanger, shoe deodorizer insert cedar, shoe deodorizer multi pack, shoe deodorizer poo pourri spray |
+| fridge deodorizer | 235 | fridge deodorizer cow |
+| air purifier small | 238 | air purifier small powerful, air purifier small room hepa 2 pack, air purifier small space winix |
+
+## Sweep 299 (2026-12-15 15:41 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| odor eliminator | 327 | odor eliminator elderly, odor eliminator hanging bag, odor eliminator non plug in, urine odor eliminator carpet |
+| pet odor | 299 | pet odor air filter, pet odor neutralizer gel |
+| litter box odor | 206 | first pass |
+| dog smell in house | 147 | first pass |
+| smoke smell removal | 111 | smoke smell remover clothes, smoke smell remover for home ozone |
+| mold remover | 309 | mold mojo mold removal gel, mold mojo mold removal gel bathroom, mold remover action, mold remover dehumidifier, mold remover ice maker, mold remover porous surface, mold remover rv, mould mojo mold removal gel |
+| shower cleaner | 325 | shower cleaner auto, shower cleaner broom, shower cleaner electrical, shower cleaner handheld, shower cleaner label black, shower cleaner limestone, shower cleaner mold mildew soap scum, shower cleaner pole, shower cleaner rotating brush, shower cleaner that removes mold, shower cleaner tub, shower cleaner with handle |
+| toilet cleaner | 352 | disposable toilet cleaner wand, krazy clean toilet cleaner, toilet cleaner cubes, toilet cleaner hard stains, toilet cleaner head refill, toilet cleaner holder stand, toilet cleaner hook, toilet cleaner iron, toilet cleaner lime, toilet cleaner liquid lysol, toilet cleaner on flush, toilet cleaner purple |
+| oven cleaner | 334 | oven cleaner brick, oven cleaner for electric stove, oven cleaner microwave, oven cleaner mist, oven cleaner toxic free, oven cleaner with attachments, oven cleaner with brush |
+| grout cleaner | 322 | grout cleaner bathroom tile, grout cleaner brush for shower tile, grout cleaner brush for tile floors, grout cleaner clr, grout cleaner goo, grout cleaner machine steamer, grout cleaner pens for tile, grout cleaner rmr, grout cleaner shower tile, grout cleaner with handle |
+| drain clog remover | 334 | drain clog remover bulb, drain clog remover commercial, drain clog remover packets, drain clog remover tool toilet, drain clog remover walk in shower |
+| garbage disposal cleaner | 286 | garbage disposal cleaner and deodorizer septic safe, garbage disposal cleaner bags, garbage disposal cleaner deodorizer tablets - 24 pack, new, garbage disposal cleaner drops lemon, garbage disposal cleaner green gobbler, garbage disposal cleaner liquid kitchen, garbage disposal cleaner pearls |

@@ -1,0 +1,82 @@
+{
+ "run": 298,
+ "rows": [
+  {
+   "seed": "hostess gifts",
+   "count": 300,
+   "new": []
+  },
+  {
+   "seed": "hostess gift ideas",
+   "count": 195,
+   "new": []
+  },
+  {
+   "seed": "gifts for hairstylist",
+   "count": 109,
+   "new": []
+  },
+  {
+   "seed": "gifts for dental hygienist",
+   "count": 49,
+   "new": []
+  },
+  {
+   "seed": "gifts for mail carrier",
+   "count": 46,
+   "new": []
+  },
+  {
+   "seed": "gifts for bus driver",
+   "count": 93,
+   "new": []
+  },
+  {
+   "seed": "gifts for pharmacist",
+   "count": 101,
+   "new": []
+  },
+  {
+   "seed": "gifts for realtors",
+   "count": 107,
+   "new": []
+  },
+  {
+   "seed": "closet dehumidifier",
+   "count": 162,
+   "new": [
+    "closet dehumidifier lamp",
+    "dehumidifier laundry closet"
+   ]
+  },
+  {
+   "seed": "shoe deodorizer",
+   "count": 305,
+   "new": [
+    "shoe deodorizer dress shoes",
+    "shoe deodorizer for women",
+    "shoe deodorizer fragrance free",
+    "shoe deodorizer hanger",
+    "shoe deodorizer insert cedar",
+    "shoe deodorizer multi pack",
+    "shoe deodorizer poo pourri spray"
+   ]
+  },
+  {
+   "seed": "fridge deodorizer",
+   "count": 235,
+   "new": [
+    "fridge deodorizer cow"
+   ]
+  },
+  {
+   "seed": "air purifier small",
+   "count": 238,
+   "new": [
+    "air purifier small powerful",
+    "air purifier small room hepa 2 pack",
+    "air purifier small space winix"
+   ]
+  }
+ ]
+}

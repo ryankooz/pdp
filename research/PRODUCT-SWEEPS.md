@@ -4401,3 +4401,37 @@
 | mindfulness gifts | 125 | mindfulness gifts women |
 | journaling supplies | 338 | journaling supplies nature |
 | sticker book adults | 86 | first pass |
+
+## Sweep 260 (2026-12-15 13:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| valentines day box for kids | 29 | first pass |
+| valentines crafts for kids | 180 | first pass |
+| valentines gifts for toddlers | 141 | first pass |
+| valentines gifts for teens | 122 | first pass |
+| valentines gifts for grandparents | 14 | first pass |
+| valentines for nursing home | 30 | first pass |
+| valentines treat bags | 127 | first pass |
+| heart shaped gifts | 118 | first pass |
+| love notes | 294 | first pass |
+| love coupons | 193 | first pass |
+| couples bucket list | 124 | first pass |
+| date night jar | 88 | first pass |
+
+## Sweep 261 (2026-12-15 13:29 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| scratch off date ideas | 34 | first pass |
+| couples challenge | 206 | first pass |
+| couples questions game | 147 | first pass |
+| coloring books for adults | 375 | coloring books for adults affirmations, coloring books for adults elderly, coloring books for adults kawai, coloring books for adults large format, coloring books for adults non ai, coloring books for adults on clearance, coloring books for adults with colored pencils |
+| puzzle books for adults | 314 | puzzle books for adults crossword sudoku, puzzle books for adults espanol, puzzle books for adults to maintain cognitive function, puzzle books for adults with spiral |
+| brain games for seniors | 184 | brain games for seniors electronic |
+| activities for seniors | 210 | first pass |
+| gifts for nursing home residents | 88 | first pass |
+| gifts for 80 year old woman | 141 | first pass |
+| gifts for 90 year old man | 71 | first pass |
+| large print | 331 | large print jigsaw puzzles, large print outdoor thermometer waterproof |
+| magnifying glass for reading | 253 | first pass |

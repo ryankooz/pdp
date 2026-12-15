@@ -1,0 +1,65 @@
+{
+ "run": 245,
+ "rows": [
+  {
+   "seed": "at home spa",
+   "count": 256,
+   "new": []
+  },
+  {
+   "seed": "pamper gift for her",
+   "count": 60,
+   "new": []
+  },
+  {
+   "seed": "gifts for teachers end of year",
+   "count": 82,
+   "new": []
+  },
+  {
+   "seed": "gifts for coaches",
+   "count": 189,
+   "new": []
+  },
+  {
+   "seed": "gifts for mailman",
+   "count": 49,
+   "new": []
+  },
+  {
+   "seed": "gifts for caregivers",
+   "count": 101,
+   "new": []
+  },
+  {
+   "seed": "gifts for hospice nurse",
+   "count": 14,
+   "new": []
+  },
+  {
+   "seed": "gifts for cancer patients",
+   "count": 172,
+   "new": []
+  },
+  {
+   "seed": "gifts for someone in hospital",
+   "count": 99,
+   "new": []
+  },
+  {
+   "seed": "gifts after surgery",
+   "count": 169,
+   "new": []
+  },
+  {
+   "seed": "gifts for new moms postpartum",
+   "count": 59,
+   "new": []
+  },
+  {
+   "seed": "gifts for widow",
+   "count": 87,
+   "new": []
+  }
+ ]
+}

@@ -4129,3 +4129,37 @@
 | neon sign | 365 | neon sign adult, neon sign girl |
 | led strip lights | 328 | led strip lights installation kit, led strip lights noise activated, led strip lights that work with alexa |
 | gifts for nurses | 292 | gifts for nurses female socks, gifts for nurses ob |
+
+## Sweep 244 (2026-12-15 12:32 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cozy home | 362 | first pass |
+| cozy gifts for her | 49 | first pass |
+| cozy winter | 361 | first pass |
+| cozy bedroom | 301 | first pass |
+| cozy reading corner | 149 | first pass |
+| cozy night in | 216 | first pass |
+| self care gift basket | 149 | first pass |
+| self care kit | 324 | first pass |
+| self care sunday | 148 | first pass |
+| bath tray | 301 | first pass |
+| bath bombs gift set | 122 | first pass |
+| robe and slippers set | 136 | first pass |
+
+## Sweep 245 (2026-12-15 12:35 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| at home spa | 256 | first pass |
+| pamper gift for her | 60 | first pass |
+| gifts for teachers end of year | 82 | first pass |
+| gifts for coaches | 189 | first pass |
+| gifts for mailman | 49 | first pass |
+| gifts for caregivers | 101 | first pass |
+| gifts for hospice nurse | 14 | first pass |
+| gifts for cancer patients | 172 | first pass |
+| gifts for someone in hospital | 99 | first pass |
+| gifts after surgery | 169 | first pass |
+| gifts for new moms postpartum | 59 | first pass |
+| gifts for widow | 87 | first pass |

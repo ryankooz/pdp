@@ -1,0 +1,75 @@
+{
+ "run": 265,
+ "rows": [
+  {
+   "seed": "phone holder for bed",
+   "count": 261,
+   "new": []
+  },
+  {
+   "seed": "phone stand for desk",
+   "count": 322,
+   "new": []
+  },
+  {
+   "seed": "phone holder for car",
+   "count": 344,
+   "new": []
+  },
+  {
+   "seed": "phone lanyard",
+   "count": 330,
+   "new": []
+  },
+  {
+   "seed": "crossbody phone case",
+   "count": 243,
+   "new": []
+  },
+  {
+   "seed": "phone charm",
+   "count": 328,
+   "new": []
+  },
+  {
+   "seed": "phone wallet",
+   "count": 332,
+   "new": []
+  },
+  {
+   "seed": "walker accessories",
+   "count": 271,
+   "new": [
+    "walker accessories cheetah",
+    "walker accessories trays bags",
+    "walker accessories with tray"
+   ]
+  },
+  {
+   "seed": "cane accessories",
+   "count": 164,
+   "new": []
+  },
+  {
+   "seed": "wheelchair accessories",
+   "count": 292,
+   "new": [
+    "wheelchair accessories teen"
+   ]
+  },
+  {
+   "seed": "hearing aid accessories",
+   "count": 208,
+   "new": []
+  },
+  {
+   "seed": "reading glasses",
+   "count": 362,
+   "new": [
+    "reading glasses deals",
+    "reading glasses gifts",
+    "reading glasses rope neck holders"
+   ]
+  }
+ ]
+}

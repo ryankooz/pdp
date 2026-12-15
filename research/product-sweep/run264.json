@@ -1,0 +1,65 @@
+{
+ "run": 264,
+ "rows": [
+  {
+   "seed": "remote control holder",
+   "count": 311,
+   "new": []
+  },
+  {
+   "seed": "remote caddy",
+   "count": 268,
+   "new": []
+  },
+  {
+   "seed": "couch arm tray",
+   "count": 284,
+   "new": []
+  },
+  {
+   "seed": "couch cup holder",
+   "count": 246,
+   "new": []
+  },
+  {
+   "seed": "sofa arm table",
+   "count": 205,
+   "new": []
+  },
+  {
+   "seed": "recliner accessories",
+   "count": 75,
+   "new": []
+  },
+  {
+   "seed": "tv tray for recliner",
+   "count": 35,
+   "new": []
+  },
+  {
+   "seed": "bed tray",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "lap desk",
+   "count": 315,
+   "new": []
+  },
+  {
+   "seed": "over bed table",
+   "count": 264,
+   "new": []
+  },
+  {
+   "seed": "reading stand for bed",
+   "count": 59,
+   "new": []
+  },
+  {
+   "seed": "tablet holder for bed",
+   "count": 137,
+   "new": []
+  }
+ ]
+}

@@ -4469,3 +4469,37 @@
 | shower chair | 326 | shower chair rubber tips replacement |
 | bed rail for elderly | 179 | first pass |
 | lift chair | 354 | lift chair after a fall, lift chair devices for falls, lift chair portable, lift chair protector covers, lift chair with wheels |
+
+## Sweep 264 (2026-12-15 13:40 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| remote control holder | 311 | first pass |
+| remote caddy | 268 | first pass |
+| couch arm tray | 284 | first pass |
+| couch cup holder | 246 | first pass |
+| sofa arm table | 205 | first pass |
+| recliner accessories | 75 | first pass |
+| tv tray for recliner | 35 | first pass |
+| bed tray | 324 | first pass |
+| lap desk | 315 | first pass |
+| over bed table | 264 | first pass |
+| reading stand for bed | 59 | first pass |
+| tablet holder for bed | 137 | first pass |
+
+## Sweep 265 (2026-12-15 13:43 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| phone holder for bed | 261 | first pass |
+| phone stand for desk | 322 | first pass |
+| phone holder for car | 344 | first pass |
+| phone lanyard | 330 | first pass |
+| crossbody phone case | 243 | first pass |
+| phone charm | 328 | first pass |
+| phone wallet | 332 | first pass |
+| walker accessories | 271 | walker accessories cheetah, walker accessories trays bags, walker accessories with tray |
+| cane accessories | 164 | — |
+| wheelchair accessories | 292 | wheelchair accessories teen |
+| hearing aid accessories | 208 | first pass |
+| reading glasses | 362 | reading glasses deals, reading glasses gifts, reading glasses rope neck holders |

@@ -1,0 +1,74 @@
+{
+ "run": 233,
+ "rows": [
+  {
+   "seed": "footrest under desk",
+   "count": 252,
+   "new": []
+  },
+  {
+   "seed": "lumbar pillow for office chair",
+   "count": 178,
+   "new": []
+  },
+  {
+   "seed": "monitor stand",
+   "count": 325,
+   "new": []
+  },
+  {
+   "seed": "laptop stand",
+   "count": 320,
+   "new": []
+  },
+  {
+   "seed": "keyboard wrist rest",
+   "count": 322,
+   "new": []
+  },
+  {
+   "seed": "desk lamp",
+   "count": 323,
+   "new": []
+  },
+  {
+   "seed": "porch decor",
+   "count": 320,
+   "new": []
+  },
+  {
+   "seed": "front door decor",
+   "count": 322,
+   "new": [
+    "front door decor hanging basket"
+   ]
+  },
+  {
+   "seed": "doormat funny",
+   "count": 150,
+   "new": []
+  },
+  {
+   "seed": "mailbox cover",
+   "count": 332,
+   "new": [
+    "magnetic mailbox cover winter"
+   ]
+  },
+  {
+   "seed": "garden flag",
+   "count": 340,
+   "new": [
+    "garden flag ecu",
+    "garden flag navidad"
+   ]
+  },
+  {
+   "seed": "wind chimes",
+   "count": 359,
+   "new": [
+    "memorial wind chimes with picture"
+   ]
+  }
+ ]
+}

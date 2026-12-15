@@ -3925,3 +3925,37 @@
 | easter gifts for adults | 170 | first pass |
 | spring decor | 247 | first pass |
 | spring wreath | 269 | spring wreaths for front door 24 inch |
+
+## Sweep 232 (2026-12-15 11:52 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| office gifts for | 284 | first pass |
+| desk gifts for | 264 | first pass |
+| work from home gifts | 121 | first pass |
+| home office essentials | 153 | first pass |
+| standing desk accessories | 107 | first pass |
+| under desk | 293 | first pass |
+| desk organizer | 326 | first pass |
+| cubicle decor | 288 | first pass |
+| office plant | 327 | first pass |
+| desk plant | 328 | first pass |
+| desk fan | 356 | first pass |
+| desk heater | 335 | first pass |
+
+## Sweep 233 (2026-12-15 11:55 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| footrest under desk | 252 | first pass |
+| lumbar pillow for office chair | 178 | first pass |
+| monitor stand | 325 | first pass |
+| laptop stand | 320 | first pass |
+| keyboard wrist rest | 322 | first pass |
+| desk lamp | 323 | first pass |
+| porch decor | 320 | — |
+| front door decor | 322 | front door decor hanging basket |
+| doormat funny | 150 | first pass |
+| mailbox cover | 332 | magnetic mailbox cover winter |
+| garden flag | 340 | garden flag ecu, garden flag navidad |
+| wind chimes | 359 | memorial wind chimes with picture |

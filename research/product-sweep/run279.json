@@ -1,0 +1,72 @@
+{
+ "run": 279,
+ "rows": [
+  {
+   "seed": "mom of 3",
+   "count": 202,
+   "new": []
+  },
+  {
+   "seed": "mom of twins",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "dad of girls",
+   "count": 208,
+   "new": []
+  },
+  {
+   "seed": "girl dad gifts",
+   "count": 96,
+   "new": []
+  },
+  {
+   "seed": "dad survival kit",
+   "count": 57,
+   "new": []
+  },
+  {
+   "seed": "new dad must haves",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "dad car essentials",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "dad gadgets",
+   "count": 227,
+   "new": []
+  },
+  {
+   "seed": "gifts for dog groomers",
+   "count": 43,
+   "new": []
+  },
+  {
+   "seed": "gifts for vet techs",
+   "count": 34,
+   "new": []
+  },
+  {
+   "seed": "gifts for daycare teachers",
+   "count": 129,
+   "new": [
+    "gifts for daycare teachers in bulk"
+   ]
+  },
+  {
+   "seed": "gifts for bus drivers",
+   "count": 98,
+   "new": [
+    "gifts for bus driver coworkers",
+    "gifts for bus driver dad",
+    "gifts for bus drivers its a long walk home",
+    "gifts for bus drivers kids"
+   ]
+  }
+ ]
+}

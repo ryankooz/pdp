@@ -4707,3 +4707,37 @@
 | gifts for stay at home mom | 41 | first pass |
 | gifts for working moms | 64 | first pass |
 | gifts for single moms | 54 | gifts for single mom coworker |
+
+## Sweep 278 (2026-12-15 14:28 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for stay at home moms to relax | 1 | first pass |
+| mom survival kit | 83 | first pass |
+| tired mom gifts | 12 | first pass |
+| mom must haves | 124 | first pass |
+| toddler mom must haves | 6 | first pass |
+| mom bag essentials | 57 | first pass |
+| car organizer for moms | 59 | first pass |
+| mom car essentials | 22 | first pass |
+| mom life | 296 | first pass |
+| mom of boys | 224 | first pass |
+| boy mom gifts | 89 | first pass |
+| girl mom gifts | 81 | first pass |
+
+## Sweep 279 (2026-12-15 14:31 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mom of 3 | 202 | first pass |
+| mom of twins | 192 | first pass |
+| dad of girls | 208 | first pass |
+| girl dad gifts | 96 | first pass |
+| dad survival kit | 57 | first pass |
+| new dad must haves | 15 | first pass |
+| dad car essentials | 6 | first pass |
+| dad gadgets | 227 | first pass |
+| gifts for dog groomers | 43 | first pass |
+| gifts for vet techs | 34 | first pass |
+| gifts for daycare teachers | 129 | gifts for daycare teachers in bulk |
+| gifts for bus drivers | 98 | gifts for bus driver coworkers, gifts for bus driver dad, gifts for bus drivers its a long walk home, gifts for bus drivers kids |

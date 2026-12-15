@@ -1,0 +1,65 @@
+{
+ "run": 144,
+ "rows": [
+  {
+   "seed": "how to help my dog",
+   "count": 185,
+   "new": []
+  },
+  {
+   "seed": "how to help my cat",
+   "count": 164,
+   "new": []
+  },
+  {
+   "seed": "how to help my mom",
+   "count": 62,
+   "new": []
+  },
+  {
+   "seed": "how to help my toddler",
+   "count": 103,
+   "new": []
+  },
+  {
+   "seed": "how to help elderly parents",
+   "count": 50,
+   "new": []
+  },
+  {
+   "seed": "how to make winter",
+   "count": 186,
+   "new": []
+  },
+  {
+   "seed": "how to make a small",
+   "count": 200,
+   "new": []
+  },
+  {
+   "seed": "how to keep warm",
+   "count": 196,
+   "new": []
+  },
+  {
+   "seed": "selfie stick",
+   "count": 345,
+   "new": []
+  },
+  {
+   "seed": "ring light",
+   "count": 341,
+   "new": []
+  },
+  {
+   "seed": "mini projector",
+   "count": 338,
+   "new": []
+  },
+  {
+   "seed": "bluetooth speaker shower",
+   "count": 177,
+   "new": []
+  }
+ ]
+}

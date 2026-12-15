@@ -2429,3 +2429,20 @@
 | how to make my | 256 | first pass |
 | how to keep my | 213 | first pass |
 | how to stop my | 206 | first pass |
+
+## Sweep 144 (2026-12-15 06:54 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| how to help my dog | 185 | first pass |
+| how to help my cat | 164 | first pass |
+| how to help my mom | 62 | first pass |
+| how to help my toddler | 103 | first pass |
+| how to help elderly parents | 50 | first pass |
+| how to make winter | 186 | first pass |
+| how to make a small | 200 | first pass |
+| how to keep warm | 196 | first pass |
+| selfie stick | 345 | first pass |
+| ring light | 341 | first pass |
+| mini projector | 338 | first pass |
+| bluetooth speaker shower | 177 | first pass |

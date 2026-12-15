@@ -4197,3 +4197,37 @@
 | gifts for someone going to college | 61 | first pass |
 | gifts for military deployment | 9 | first pass |
 | gifts for long distance boyfriend | 132 | — |
+
+## Sweep 248 (2026-12-15 12:45 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| lemon gifts | 163 | first pass |
+| yellow gift basket | 69 | first pass |
+| mushroom gifts | 136 | first pass |
+| bee gifts | 192 | first pass |
+| moon gifts | 192 | first pass |
+| celestial gifts | 169 | first pass |
+| zodiac gifts | 134 | first pass |
+| cowgirl gifts | 116 | first pass |
+| western gifts | 216 | first pass |
+| coastal grandma | 231 | first pass |
+| cottagecore gifts | 50 | first pass |
+| dark academia gifts | 31 | first pass |
+
+## Sweep 249 (2026-12-15 12:49 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| care package ideas | 85 | first pass |
+| care package for college students | 67 | — |
+| care package for sick friend | 43 | first pass |
+| self care box | 234 | first pass |
+| spa gift basket | 233 | first pass |
+| gift basket for men | 333 | gift basket for men beef jerky, gift basket for men blanket, gift baskets for men in their 70s |
+| gift basket for women | 369 | gift basket for women funny, gift basket for women starbucks, gift baskets for women diet coke |
+| gift box | 359 | christmas gift box kids, gift box jerky, gift box katseye, gift box korean, gift box money, gift box navy, gift box shirt |
+| mystery box | 364 | mystery box amazon pallet electronics, mystery box company reviews |
+| subscription box | 233 | first pass |
+| advent calendar 2027 | 298 | advent calendar 2027 armani, advent calendar 2027 cheap, advent calendar 2027 dancer, advent calendar 2027 doctor, advent calendar 2027 for boys, advent calendar 2027 panini, billie eilish advent calendar 2027, football advent calendar 2027, teenymates advent calendar 2027, w7 advent calendar 2027 |
+| countdown calendar | 313 | countdown calendar marvel, countdown calendar tea |

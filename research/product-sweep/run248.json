@@ -1,0 +1,65 @@
+{
+ "run": 248,
+ "rows": [
+  {
+   "seed": "lemon gifts",
+   "count": 163,
+   "new": []
+  },
+  {
+   "seed": "yellow gift basket",
+   "count": 69,
+   "new": []
+  },
+  {
+   "seed": "mushroom gifts",
+   "count": 136,
+   "new": []
+  },
+  {
+   "seed": "bee gifts",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "moon gifts",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "celestial gifts",
+   "count": 169,
+   "new": []
+  },
+  {
+   "seed": "zodiac gifts",
+   "count": 134,
+   "new": []
+  },
+  {
+   "seed": "cowgirl gifts",
+   "count": 116,
+   "new": []
+  },
+  {
+   "seed": "western gifts",
+   "count": 216,
+   "new": []
+  },
+  {
+   "seed": "coastal grandma",
+   "count": 231,
+   "new": []
+  },
+  {
+   "seed": "cottagecore gifts",
+   "count": 50,
+   "new": []
+  },
+  {
+   "seed": "dark academia gifts",
+   "count": 31,
+   "new": []
+  }
+ ]
+}

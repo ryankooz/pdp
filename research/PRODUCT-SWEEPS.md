@@ -10317,3 +10317,37 @@
 | over bed table | 264 | over bed table gold |
 | reading stand for bed | 59 | first pass |
 | tablet holder for bed | 139 | tablet holder for bed side, tablet holder for bed sturdy |
+
+## Sweep 608 (2026-12-16 09:15 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for 9 year old boy | 338 | first pass |
+| gifts for 12 year old boy | 356 | first pass |
+| gifts for 14 year old boy | 311 | first pass |
+| gifts for 8 year old girl | 255 | first pass |
+| gifts for 10 year old girl | 370 | first pass |
+| gifts for 11 year old girl | 332 | first pass |
+| gifts for 14 year old girl | 271 | first pass |
+| tween gifts | 302 | first pass |
+| tween girl birthday party | 93 | first pass |
+| tween boy birthday party | 44 | first pass |
+| 13th birthday party ideas | 136 | first pass |
+| official teenager birthday | 31 | first pass |
+
+## Sweep 609 (2026-12-16 09:18 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sleepover party kit | 33 | first pass |
+| slumber party favors | 122 | first pass |
+| tween room decor | 200 | first pass |
+| tween boy gifts | 221 | first pass |
+| phone holder for bed | 261 | phone holder for bed lap, phone holder for bed that charges, phone holder for bed to watch videos |
+| phone stand for desk | 322 | phone stand for desk for girls, phone stand for desk for two phones, phone stand for desk pack of 2, phone stand for desk sturdy, phone stand for desk teen girl |
+| phone holder for car | 343 | phone holder for car bent, phone holder for car not sticky, phone holder for car outside, phone holder for car pixel, phone holder for car prius, phone holder for car rav 4, phone holder for car seat head rest, phone holder for car that sticks to dash, phone holder for car top of dashboard |
+| phone lanyard | 330 | phone lanyard breakaway, phone lanyard khaki, phone lanyard metal chain crossbody, silver & black |
+| crossbody phone case | 244 | crossbody phone case with magnetic wallet |
+| phone charm | 328 | phone charm adhesive hook, phone charm apple, phone charm frog, phone charm otter, phone charm pusheen, phone charm snoopy, phone charm wristlet how to use, phone charms |
+| phone wallet | 333 | crossbody phone wallet for women, phone cases trendy, phone wallet back, phone wallet iphone 15 pro max, phone wallet lavender, phone wallet loop, phone wallet orange sticky, phone wallet that looks like a book, phone wallet two slots |
+| after hip replacement must haves | 5 | first pass |

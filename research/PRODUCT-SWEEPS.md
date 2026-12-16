@@ -10793,3 +10793,20 @@
 | nurse gifts from patients | 12 | first pass |
 | funny gifts for best friend | 71 | funny gifts for best friend men |
 | funny dog gifts | 147 | — |
+
+## Sweep 636 (2026-12-16 10:50 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| woodworking gifts for men | 64 | first pass |
+| woodworking kit for beginners | 57 | first pass |
+| model kits for adults | 224 | first pass |
+| model car kits | 322 | first pass |
+| rc car for adults | 212 | first pass |
+| drone for beginners | 200 | first pass |
+| telescope for adults | 205 | first pass |
+| astronomy gifts | 157 | first pass |
+| star gazing kit | 24 | first pass |
+| ham radio for beginners | 102 | first pass |
+| lock picking set | 224 | first pass |
+| magic kit for adults | 27 | first pass |

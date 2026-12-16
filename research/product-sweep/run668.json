@@ -1,0 +1,65 @@
+{
+ "run": 668,
+ "rows": [
+  {
+   "seed": "dorm bedding",
+   "count": 208,
+   "new": []
+  },
+  {
+   "seed": "roommate gifts",
+   "count": 59,
+   "new": []
+  },
+  {
+   "seed": "sorority house decor",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "grad school gifts",
+   "count": 117,
+   "new": []
+  },
+  {
+   "seed": "study gifts",
+   "count": 149,
+   "new": []
+  },
+  {
+   "seed": "study desk accessories",
+   "count": 76,
+   "new": []
+  },
+  {
+   "seed": "student planner",
+   "count": 277,
+   "new": []
+  },
+  {
+   "seed": "nursing student gifts",
+   "count": 94,
+   "new": []
+  },
+  {
+   "seed": "law student gifts",
+   "count": 78,
+   "new": []
+  },
+  {
+   "seed": "medical student gifts",
+   "count": 49,
+   "new": []
+  },
+  {
+   "seed": "dental student gifts",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "teacher student gifts",
+   "count": 79,
+   "new": []
+  }
+ ]
+}

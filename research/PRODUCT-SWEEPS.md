@@ -11337,3 +11337,37 @@
 | first car gifts | 45 | first pass |
 | 16th birthday gifts | 201 | 16th birthday gift ideas for niece, 16th birthday gifts for boys from aunt, 16th birthday gifts for girls from aunt, 16th birthday gifts girls, 16th birthday ideas las vegas, 16th birthday ideas liverpool, 16th birthday ideas london, 16th birthday ideas london for girl, 16th birthday letter ideas, 16th birthday letterbox gifts, 16th birthday list ideas, 16th birthday lunch ideas |
 | car seat gap filler | 303 | car back seat gap filler inflatable, car seat gap filler large, car seat gap filler light up, car seat gap filler rav4 2022 |
+
+## Sweep 668 (2026-12-16 12:38 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dorm bedding | 208 | first pass |
+| roommate gifts | 59 | first pass |
+| sorority house decor | 9 | first pass |
+| grad school gifts | 117 | first pass |
+| study gifts | 149 | first pass |
+| study desk accessories | 76 | first pass |
+| student planner | 277 | first pass |
+| nursing student gifts | 94 | first pass |
+| law student gifts | 78 | first pass |
+| medical student gifts | 49 | first pass |
+| dental student gifts | 19 | first pass |
+| teacher student gifts | 79 | first pass |
+
+## Sweep 669 (2026-12-16 12:42 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| engineering student gifts | 17 | first pass |
+| student athlete gifts | 15 | first pass |
+| international student gifts | 4 | first pass |
+| car visor organizer | 219 | autozone car visor organizer, car accessories car sun visor organizer, sun visor holder accessories, sun visor organizer amazon, sun visor organizer autozone |
+| car cup holder expander | 183 | car cup holder expander long base deep |
+| car emergency kit for teen | 17 | first pass |
+| cute car accessories | 275 | cute car accessories ladybug, cute car accessories teen, cute car accessories trashcan, cute car accessories trendy |
+| sweet 16 gift ideas | 111 | first pass |
+| sweet 16 gift box | 36 | first pass |
+| 40th birthday gifts for him | 173 | first pass |
+| 60th birthday gifts | 201 | first pass |
+| 70th birthday gifts | 213 | first pass |

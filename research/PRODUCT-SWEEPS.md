@@ -9127,3 +9127,37 @@
 | cardinal gifts | 199 | cardinal gifts lunchbox for women, cardinal gifts not sympathy, cardinal gifts slippers |
 | urn for | 308 | urn for dog ashes pitbull, urn for grandfather, urn for large cat, urn for outdoor plant, urn for outside tree, urn for puppy ashes |
 | pet urn | 335 | pet urine absorber, pet urine odor eliminator tile floor cleaner, pet urine training spray, pet urn blue small, pet urn calico cat, pet urn name plate stick on, pet urn white |
+
+## Sweep 538 (2026-12-16 05:19 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| baby shower gift for mom | 141 | first pass |
+| diaper bag backpack | 277 | first pass |
+| baby keepsake box | 237 | first pass |
+| hospital going home outfit | 71 | first pass |
+| baby name sign nursery | 32 | first pass |
+| nursery wall art | 234 | first pass |
+| baby mobile | 309 | first pass |
+| baby memory book modern | 6 | first pass |
+| first year baby book | 169 | first pass |
+| baby hair keepsake | 48 | first pass |
+| baby tooth box | 66 | first pass |
+| newborn photo props | 117 | first pass |
+
+## Sweep 539 (2026-12-16 05:22 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sibling announcement | 75 | first pass |
+| new dad gift | 136 | first pass |
+| memorial bench | 238 | — |
+| remembrance gift | 230 | angel remembrance gift for loss |
+| celebration of life ideas | 147 | first pass |
+| funeral guest book | 259 | funeral guest book airplane, funeral guest book for memorial service with address, funeral guest book navy blue personalized |
+| bird feeder camera | 297 | bird feeder camera 4k video quality, bird feeder camera bluetooth, bird feeder camera deals, bird feeder camera memory card, bird feeder camera no fee, bird feeder camera no subscription 4k, bird feeder camera with screen |
+| squirrel proof bird feeder | 250 | — |
+| window bird feeder | 283 | window bird feeder copper, window bird feeder seed tray |
+| butterfly garden | 339 | butterfly garden cake topper, butterfly garden clogs, butterfly garden fencing, butterfly garden gift bulbs, butterfly garden gifts for women, butterfly garden light floral wall hanging led decor with crystals, butterfly garden lotion, butterfly garden plant seeds, butterfly garden plates, butterfly garden tool belt, butterfly garden tray, butterfly garden wall |
+| butterfly kit | 249 | — |
+| ladybug house | 164 | first pass |

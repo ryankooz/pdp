@@ -1,0 +1,85 @@
+{
+ "run": 501,
+ "rows": [
+  {
+   "seed": "sketchbook set",
+   "count": 136,
+   "new": []
+  },
+  {
+   "seed": "embroidery kit for beginners",
+   "count": 307,
+   "new": []
+  },
+  {
+   "seed": "cross stitch kit",
+   "count": 335,
+   "new": []
+  },
+  {
+   "seed": "diamond painting kit",
+   "count": 370,
+   "new": []
+  },
+  {
+   "seed": "paint by numbers for adults custom",
+   "count": 78,
+   "new": []
+  },
+  {
+   "seed": "sewing kit for beginners",
+   "count": 190,
+   "new": []
+  },
+  {
+   "seed": "dog birthday party",
+   "count": 266,
+   "new": [
+    "dog birthday party theme girl"
+   ]
+  },
+  {
+   "seed": "cat birthday",
+   "count": 288,
+   "new": [
+    "birthday cat name",
+    "cat birthday bag large",
+    "cat birthday gift box",
+    "cat birthday party balloons",
+    "cat birthday party decor",
+    "cat birthday shirt 7"
+   ]
+  },
+  {
+   "seed": "pet christmas stocking",
+   "count": 175,
+   "new": [
+    "pet christmas stocking treats",
+    "pet christmas stockings set of 4"
+   ]
+  },
+  {
+   "seed": "dog advent calendar",
+   "count": 295,
+   "new": [
+    "dog advent calendar mollys"
+   ]
+  },
+  {
+   "seed": "dog toy subscription",
+   "count": 113,
+   "new": []
+  },
+  {
+   "seed": "dog treat dispenser",
+   "count": 245,
+   "new": [
+    "dog treat dispenser frozen",
+    "dog treat dispenser puperoni",
+    "dog treat dispenser puzzle toy interactive",
+    "dog treat dispenser slow",
+    "dog treat dispenser toy smart"
+   ]
+  }
+ ]
+}

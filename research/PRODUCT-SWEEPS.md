@@ -8481,3 +8481,37 @@
 | kitten starter kit | 96 | first pass |
 | dog birthday | 333 | dog birthday hoodie, dog birthday large breed, dog birthday outfit girl large, dog birthday outfit small, dog birthday suit |
 | dog birthday cake | 279 | — |
+
+## Sweep 500 (2026-12-16 03:11 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| guitar accessories gift | 34 | first pass |
+| guitar pick maker | 101 | first pass |
+| piano gifts | 156 | first pass |
+| band director gifts | 28 | first pass |
+| choir gifts | 66 | first pass |
+| music teacher gifts | 83 | first pass |
+| recital gifts | 104 | first pass |
+| dance teacher gifts | 116 | first pass |
+| theater gifts | 169 | first pass |
+| opening night gifts | 86 | first pass |
+| gifts for actors | 85 | first pass |
+| art supplies for adults | 266 | first pass |
+
+## Sweep 501 (2026-12-16 03:15 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sketchbook set | 136 | first pass |
+| embroidery kit for beginners | 307 | first pass |
+| cross stitch kit | 335 | first pass |
+| diamond painting kit | 370 | first pass |
+| paint by numbers for adults custom | 78 | first pass |
+| sewing kit for beginners | 190 | first pass |
+| dog birthday party | 266 | dog birthday party theme girl |
+| cat birthday | 288 | birthday cat name, cat birthday bag large, cat birthday gift box, cat birthday party balloons, cat birthday party decor, cat birthday shirt 7 |
+| pet christmas stocking | 175 | pet christmas stocking treats, pet christmas stockings set of 4 |
+| dog advent calendar | 295 | dog advent calendar mollys |
+| dog toy subscription | 113 | first pass |
+| dog treat dispenser | 245 | dog treat dispenser frozen, dog treat dispenser puperoni, dog treat dispenser puzzle toy interactive, dog treat dispenser slow, dog treat dispenser toy smart |

@@ -10198,3 +10198,20 @@
 | memory care activities | 104 | first pass |
 | gifts for 90 year old woman | 98 | first pass |
 | gifts for 85 year old man | 55 | first pass |
+
+## Sweep 601 (2026-12-16 08:52 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| lap blanket for wheelchair | 36 | first pass |
+| wheelchair bag | 252 | first pass |
+| walker bag | 292 | first pass |
+| love coupons | 195 | love coupons for adults, love coupons for boyfriend ideas |
+| couples bucket list | 125 | couples bucket list travel |
+| date night jar | 88 | first pass |
+| scratch off date ideas | 34 | first pass |
+| couples challenge | 206 | first pass |
+| couples questions game | 147 | first pass |
+| gifts for grandma in nursing home | 13 | first pass |
+| gifts for someone in assisted living | 31 | first pass |
+| gifts for elderly with dementia | 26 | first pass |

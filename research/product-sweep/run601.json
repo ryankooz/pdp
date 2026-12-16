@@ -1,0 +1,70 @@
+{
+ "run": 601,
+ "rows": [
+  {
+   "seed": "lap blanket for wheelchair",
+   "count": 36,
+   "new": []
+  },
+  {
+   "seed": "wheelchair bag",
+   "count": 252,
+   "new": []
+  },
+  {
+   "seed": "walker bag",
+   "count": 292,
+   "new": []
+  },
+  {
+   "seed": "love coupons",
+   "count": 195,
+   "new": [
+    "love coupons for adults",
+    "love coupons for boyfriend ideas"
+   ]
+  },
+  {
+   "seed": "couples bucket list",
+   "count": 125,
+   "new": [
+    "couples bucket list travel"
+   ]
+  },
+  {
+   "seed": "date night jar",
+   "count": 88,
+   "new": []
+  },
+  {
+   "seed": "scratch off date ideas",
+   "count": 34,
+   "new": []
+  },
+  {
+   "seed": "couples challenge",
+   "count": 206,
+   "new": []
+  },
+  {
+   "seed": "couples questions game",
+   "count": 147,
+   "new": []
+  },
+  {
+   "seed": "gifts for grandma in nursing home",
+   "count": 13,
+   "new": []
+  },
+  {
+   "seed": "gifts for someone in assisted living",
+   "count": 31,
+   "new": []
+  },
+  {
+   "seed": "gifts for elderly with dementia",
+   "count": 26,
+   "new": []
+  }
+ ]
+}

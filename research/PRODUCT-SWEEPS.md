@@ -9603,3 +9603,37 @@
 | at home spa | 256 | at home spa day for couples, at home spa day must haves for men, at home spa essentials gift, at home spa essentials pedicure, at home spa skin care |
 | pamper gift for her | 60 | first pass |
 | gifts for someone going through | 134 | first pass |
+
+## Sweep 566 (2026-12-16 06:54 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for godson | 98 | first pass |
+| aunt gifts from niece | 80 | first pass |
+| uncle gifts from nephew | 36 | first pass |
+| gifts for in laws | 183 | first pass |
+| gifts for step dad | 123 | first pass |
+| gifts for stepson | 17 | first pass |
+| gifts for sister from sister | 48 | first pass |
+| gifts for grandson | 187 | first pass |
+| gifts for granddaughter | 203 | first pass |
+| gifts for great grandpa | 130 | first pass |
+| sister in law gifts | 234 | first pass |
+| long distance friend gifts | 65 | first pass |
+
+## Sweep 567 (2026-12-16 06:57 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for neighbors | 228 | first pass |
+| get well soon gift | 239 | get well soon gifts for men after heart surgery gift basket |
+| get well basket | 229 | get well baskets for kids, get well baskets for women chemo |
+| thinking of you gift | 182 | — |
+| just because gift | 135 | just because gift for fiancee |
+| pick me up gift | 80 | first pass |
+| care package for | 315 | care package for coworker, care package for homeless women, care package for men thinking of you, care package for older people, care package for sick man, care package for teenage boy, christmas care package for men |
+| college care package | 182 | first pass |
+| military care package | 142 | first pass |
+| finals care package | 110 | finals care package for college students not food |
+| sick care package | 145 | first pass |
+| cheer up gift | 94 | first pass |

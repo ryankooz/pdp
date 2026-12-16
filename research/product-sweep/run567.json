@@ -1,0 +1,82 @@
+{
+ "run": 567,
+ "rows": [
+  {
+   "seed": "gifts for neighbors",
+   "count": 228,
+   "new": []
+  },
+  {
+   "seed": "get well soon gift",
+   "count": 239,
+   "new": [
+    "get well soon gifts for men after heart surgery gift basket"
+   ]
+  },
+  {
+   "seed": "get well basket",
+   "count": 229,
+   "new": [
+    "get well baskets for kids",
+    "get well baskets for women chemo"
+   ]
+  },
+  {
+   "seed": "thinking of you gift",
+   "count": 182,
+   "new": []
+  },
+  {
+   "seed": "just because gift",
+   "count": 135,
+   "new": [
+    "just because gift for fiancee"
+   ]
+  },
+  {
+   "seed": "pick me up gift",
+   "count": 80,
+   "new": []
+  },
+  {
+   "seed": "care package for",
+   "count": 315,
+   "new": [
+    "care package for coworker",
+    "care package for homeless women",
+    "care package for men thinking of you",
+    "care package for older people",
+    "care package for sick man",
+    "care package for teenage boy",
+    "christmas care package for men"
+   ]
+  },
+  {
+   "seed": "college care package",
+   "count": 182,
+   "new": []
+  },
+  {
+   "seed": "military care package",
+   "count": 142,
+   "new": []
+  },
+  {
+   "seed": "finals care package",
+   "count": 110,
+   "new": [
+    "finals care package for college students not food"
+   ]
+  },
+  {
+   "seed": "sick care package",
+   "count": 145,
+   "new": []
+  },
+  {
+   "seed": "cheer up gift",
+   "count": 94,
+   "new": []
+  }
+ ]
+}

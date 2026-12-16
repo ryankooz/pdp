@@ -1,0 +1,65 @@
+{
+ "run": 556,
+ "rows": [
+  {
+   "seed": "goal bingo",
+   "count": 202,
+   "new": []
+  },
+  {
+   "seed": "habit tracker board",
+   "count": 28,
+   "new": []
+  },
+  {
+   "seed": "reading bingo",
+   "count": 201,
+   "new": []
+  },
+  {
+   "seed": "couples bingo",
+   "count": 44,
+   "new": []
+  },
+  {
+   "seed": "bucket list scratch off",
+   "count": 162,
+   "new": []
+  },
+  {
+   "seed": "travel scratch off map",
+   "count": 51,
+   "new": []
+  },
+  {
+   "seed": "national parks scratch off",
+   "count": 61,
+   "new": []
+  },
+  {
+   "seed": "states visited map",
+   "count": 95,
+   "new": []
+  },
+  {
+   "seed": "push pin travel map",
+   "count": 163,
+   "new": []
+  },
+  {
+   "seed": "travel journal",
+   "count": 345,
+   "new": []
+  },
+  {
+   "seed": "passport holder personalized",
+   "count": 91,
+   "new": []
+  },
+  {
+   "seed": "luggage tag personalized",
+   "count": 116,
+   "new": []
+  }
+ ]
+}

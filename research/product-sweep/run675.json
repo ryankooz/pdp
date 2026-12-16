@@ -1,0 +1,69 @@
+{
+ "run": 675,
+ "rows": [
+  {
+   "seed": "picnic set for 4",
+   "count": 65,
+   "new": []
+  },
+  {
+   "seed": "friendsgiving decorations",
+   "count": 304,
+   "new": []
+  },
+  {
+   "seed": "book club gifts",
+   "count": 201,
+   "new": []
+  },
+  {
+   "seed": "book club party",
+   "count": 121,
+   "new": []
+  },
+  {
+   "seed": "wine tasting party kit",
+   "count": 11,
+   "new": []
+  },
+  {
+   "seed": "paint and sip kit",
+   "count": 148,
+   "new": []
+  },
+  {
+   "seed": "craft night ideas",
+   "count": 140,
+   "new": []
+  },
+  {
+   "seed": "gadgets under 50",
+   "count": 182,
+   "new": []
+  },
+  {
+   "seed": "hostess gifts",
+   "count": 301,
+   "new": [
+    "hostess gifts for holidays"
+   ]
+  },
+  {
+   "seed": "hostess gift ideas",
+   "count": 196,
+   "new": [
+    "hostess gift ideas for christmas party"
+   ]
+  },
+  {
+   "seed": "gifts for hairstylist",
+   "count": 108,
+   "new": []
+  },
+  {
+   "seed": "gifts for dental hygienist",
+   "count": 49,
+   "new": []
+  }
+ ]
+}

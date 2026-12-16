@@ -11439,3 +11439,37 @@
 | toe ring | 337 | first pass |
 | body chain | 294 | first pass |
 | organization must haves | 64 | organization must haves home |
+
+## Sweep 674 (2026-12-16 13:00 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| bachelorette favors bulk | 7 | first pass |
+| spa party favors | 141 | first pass |
+| pajama party | 329 | first pass |
+| slumber party kit | 50 | first pass |
+| sleepover party ideas | 150 | first pass |
+| sleepover kit for girls | 14 | first pass |
+| teen sleepover ideas | 81 | first pass |
+| movie night party favors | 35 | first pass |
+| spa day kit for kids | 5 | first pass |
+| mani pedi party | 44 | first pass |
+| makeover party | 71 | first pass |
+| garden party decorations | 175 | first pass |
+
+## Sweep 675 (2026-12-16 13:03 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| picnic set for 4 | 65 | first pass |
+| friendsgiving decorations | 304 | first pass |
+| book club gifts | 201 | first pass |
+| book club party | 121 | first pass |
+| wine tasting party kit | 11 | first pass |
+| paint and sip kit | 148 | first pass |
+| craft night ideas | 140 | first pass |
+| gadgets under 50 | 182 | first pass |
+| hostess gifts | 301 | hostess gifts for holidays |
+| hostess gift ideas | 196 | hostess gift ideas for christmas party |
+| gifts for hairstylist | 108 | — |
+| gifts for dental hygienist | 49 | first pass |

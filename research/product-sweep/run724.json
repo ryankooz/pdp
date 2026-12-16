@@ -1,0 +1,65 @@
+{
+ "run": 724,
+ "rows": [
+  {
+   "seed": "book club accessories",
+   "count": 13,
+   "new": []
+  },
+  {
+   "seed": "wine club gifts",
+   "count": 36,
+   "new": []
+  },
+  {
+   "seed": "supper club ideas",
+   "count": 161,
+   "new": []
+  },
+  {
+   "seed": "dinner club",
+   "count": 218,
+   "new": []
+  },
+  {
+   "seed": "running club gifts",
+   "count": 13,
+   "new": []
+  },
+  {
+   "seed": "walking group gifts",
+   "count": 10,
+   "new": []
+  },
+  {
+   "seed": "garden club gifts",
+   "count": 11,
+   "new": []
+  },
+  {
+   "seed": "quilting group gifts",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "knitting group gifts",
+   "count": 1,
+   "new": []
+  },
+  {
+   "seed": "crochet group gifts",
+   "count": 11,
+   "new": []
+  },
+  {
+   "seed": "church small group gifts",
+   "count": 8,
+   "new": []
+  },
+  {
+   "seed": "moms group gifts",
+   "count": 21,
+   "new": []
+  }
+ ]
+}

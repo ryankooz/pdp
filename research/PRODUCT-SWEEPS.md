@@ -12289,3 +12289,37 @@
 | funny trophies | 207 | first pass |
 | mommy and me matching | 298 | mommy and me matching hawaiian dresses, mommy and me matching travel sets |
 | to my daughter gifts | 26 | first pass |
+
+## Sweep 724 (2026-12-16 15:54 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| book club accessories | 13 | first pass |
+| wine club gifts | 36 | first pass |
+| supper club ideas | 161 | first pass |
+| dinner club | 218 | first pass |
+| running club gifts | 13 | first pass |
+| walking group gifts | 10 | first pass |
+| garden club gifts | 11 | first pass |
+| quilting group gifts | 0 | — |
+| knitting group gifts | 1 | first pass |
+| crochet group gifts | 11 | first pass |
+| church small group gifts | 8 | first pass |
+| moms group gifts | 21 | first pass |
+
+## Sweep 725 (2026-12-16 15:57 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mops gifts | 41 | first pass |
+| neighborhood gifts | 130 | first pass |
+| hoa gifts | 38 | first pass |
+| neighbor christmas gifts | 111 | first pass |
+| neighbor gifts bulk | 15 | first pass |
+| welcome to the neighborhood gifts | 29 | first pass |
+| block party ideas | 112 | first pass |
+| cul de sac party | 16 | first pass |
+| porch party | 139 | first pass |
+| progressive dinner | 181 | first pass |
+| cookie exchange party | 80 | first pass |
+| to my son gifts | 28 | to my son gifts for graduation |

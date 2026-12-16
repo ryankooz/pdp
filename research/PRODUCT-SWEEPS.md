@@ -12323,3 +12323,37 @@
 | progressive dinner | 181 | first pass |
 | cookie exchange party | 80 | first pass |
 | to my son gifts | 28 | to my son gifts for graduation |
+
+## Sweep 726 (2026-12-16 16:02 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dinner party favors | 66 | first pass |
+| dinner party games | 161 | first pass |
+| dinner party place cards | 12 | first pass |
+| dinner party table decor | 39 | first pass |
+| hostess gift set | 19 | first pass |
+| bridal shower game kit | 4 | first pass |
+| baby shower game set | 20 | first pass |
+| retirement party games | 42 | first pass |
+| farewell party decorations | 165 | first pass |
+| farewell gift for coworker | 145 | first pass |
+| going away party kit | 7 | first pass |
+| sympathy gift box | 137 | first pass |
+
+## Sweep 727 (2026-12-16 16:05 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| bereavement gifts | 243 | first pass |
+| memorial keepsake | 216 | first pass |
+| pet memorial frame | 90 | first pass |
+| empty nest gifts | 20 | first pass |
+| new chapter gifts | 34 | first pass |
+| fresh start gift box | 4 | first pass |
+| gifts from daughter to mom | 88 | first pass |
+| daddy daughter gifts | 106 | first pass |
+| mother son gifts | 86 | first pass |
+| father son gifts | 126 | first pass |
+| brother gifts from sister | 113 | brother gifts from sister cheap funny, brother gifts from sister coffee mug |
+| best friend matching | 249 | — |

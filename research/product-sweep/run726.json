@@ -1,0 +1,65 @@
+{
+ "run": 726,
+ "rows": [
+  {
+   "seed": "dinner party favors",
+   "count": 66,
+   "new": []
+  },
+  {
+   "seed": "dinner party games",
+   "count": 161,
+   "new": []
+  },
+  {
+   "seed": "dinner party place cards",
+   "count": 12,
+   "new": []
+  },
+  {
+   "seed": "dinner party table decor",
+   "count": 39,
+   "new": []
+  },
+  {
+   "seed": "hostess gift set",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "bridal shower game kit",
+   "count": 4,
+   "new": []
+  },
+  {
+   "seed": "baby shower game set",
+   "count": 20,
+   "new": []
+  },
+  {
+   "seed": "retirement party games",
+   "count": 42,
+   "new": []
+  },
+  {
+   "seed": "farewell party decorations",
+   "count": 165,
+   "new": []
+  },
+  {
+   "seed": "farewell gift for coworker",
+   "count": 145,
+   "new": []
+  },
+  {
+   "seed": "going away party kit",
+   "count": 7,
+   "new": []
+  },
+  {
+   "seed": "sympathy gift box",
+   "count": 137,
+   "new": []
+  }
+ ]
+}

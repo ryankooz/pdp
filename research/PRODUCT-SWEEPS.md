@@ -7937,3 +7937,37 @@
 | birthday video gift | 72 | first pass |
 | birthday time capsule | 64 | first pass |
 | retro phone | 305 | retro phone clear, retro phone doc, retro phone gor android, retro phone guest book setup, retro phone lighting bundle, retro phone mount for wall, retro phone purse handset for iphone |
+
+## Sweep 468 (2026-12-16 01:22 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| graduation party decorations 2027 | 6 | first pass |
+| graduation party kit | 26 | first pass |
+| anniversary party decorations | 129 | first pass |
+| 50th anniversary party decorations | 58 | first pass |
+| 25th anniversary decorations | 111 | first pass |
+| pool party decorations | 192 | first pass |
+| pool party favors | 187 | first pass |
+| tea party for kids | 172 | first pass |
+| tea party set for girls | 63 | first pass |
+| dinosaur party decorations | 187 | first pass |
+| dinosaur party favors | 191 | first pass |
+| construction party decorations | 108 | first pass |
+
+## Sweep 469 (2026-12-16 01:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| farm birthday party | 213 | first pass |
+| butterfly party decorations | 114 | first pass |
+| mermaid party decorations | 160 | first pass |
+| space party decorations | 152 | first pass |
+| fishing birthday party | 128 | first pass |
+| cowboy birthday party | 146 | first pass |
+| sports birthday party | 234 | first pass |
+| camping birthday party | 93 | first pass |
+| glow party supplies | 147 | first pass |
+| neon party decorations | 148 | first pass |
+| pajama party for kids | 102 | first pass |
+| game night party supplies | 16 | first pass |

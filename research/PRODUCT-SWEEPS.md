@@ -12629,3 +12629,37 @@
 | destination wedding welcome bag | 34 | first pass |
 | hotel welcome bag wedding | 20 | — |
 | wedding letter from bride to groom | 32 | first pass |
+
+## Sweep 744 (2026-12-16 17:06 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| homecoming mum supplies | 138 | first pass |
+| homecoming garter | 202 | first pass |
+| homecoming mum ribbon | 43 | first pass |
+| pep rally decorations | 47 | first pass |
+| senior sunday gifts | 4 | first pass |
+| senior night gifts for players | 20 | first pass |
+| senior night sash | 22 | first pass |
+| cheer senior gifts | 28 | first pass |
+| band senior night gifts | 13 | first pass |
+| volleyball senior night gifts | 45 | first pass |
+| football senior night gifts | 45 | first pass |
+| soccer senior night gifts | 41 | first pass |
+
+## Sweep 745 (2026-12-16 17:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| senior year keepsake | 13 | first pass |
+| scarecrow decorations | 96 | first pass |
+| bonfire party ideas | 102 | first pass |
+| flannel party decorations | 11 | first pass |
+| trunk or treat games | 150 | first pass |
+| hayride party favors | 0 | — |
+| fall family photo props | 8 | first pass |
+| fall porch sign | 79 | first pass |
+| something blue gift | 155 | something blue gift ideas worth 50 pesos |
+| wedding shoe stickers | 15 | first pass |
+| wedding vow books | 132 | wedding vow books his and hers blue, wedding vow books purple and green |
+| maid of honor proposal | 197 | — |

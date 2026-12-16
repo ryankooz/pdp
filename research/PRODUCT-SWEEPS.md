@@ -11745,3 +11745,37 @@
 | photo lamp custom | 18 | first pass |
 | custom socks with face | 61 | custom socks with faces personalized face sock 7.99 |
 | custom illustrated portrait | 9 | first pass |
+
+## Sweep 692 (2026-12-16 14:02 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sleepaway camp essentials | 43 | first pass |
+| first day of camp | 159 | first pass |
+| summer reading program | 194 | first pass |
+| summer workbook | 217 | first pass |
+| summer fun kit for kids | 3 | first pass |
+| backyard camping | 204 | first pass |
+| s'mores kit | 214 | first pass |
+| bug spray bracelet | 141 | first pass |
+| water balloon | 326 | first pass |
+| kiddie pool | 293 | first pass |
+| pool toys for adults | 145 | first pass |
+| beach toys | 295 | first pass |
+
+## Sweep 693 (2026-12-16 14:05 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sandcastle kit | 72 | first pass |
+| beach games | 230 | first pass |
+| photo collage gift | 87 | first pass |
+| custom lego figure | 213 | first pass |
+| custom plush from photo | 28 | first pass |
+| memory book scrapbook | 49 | first pass |
+| airplane activities for toddlers | 45 | first pass |
+| quiet book | 255 | quiet book boys, quiet book quotes |
+| car seat travel tray | 53 | first pass |
+| travel activity kit for kids | 16 | first pass |
+| road trip activities for kids | 109 | first pass |
+| travel bingo | 196 | — |

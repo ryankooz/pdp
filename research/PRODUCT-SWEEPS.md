@@ -12051,3 +12051,37 @@
 | friendship bracelet kit | 312 | friendship bracelet kit glow in the dark |
 | nail polish kit for kids | 45 | first pass |
 | makeup kit for girls | 287 | makeup kit for girls age 4, makeup kit for girls bluey, makeup kit for girls for vanity |
+
+## Sweep 710 (2026-12-16 15:06 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for seniors with dementia | 21 | first pass |
+| large print books for seniors | 165 | first pass |
+| senior puzzles | 107 | first pass |
+| reminiscence kit | 24 | first pass |
+| simple music player for elderly | 21 | first pass |
+| talking clock | 234 | first pass |
+| easy to use tablet for seniors | 18 | first pass |
+| senior cell phone | 173 | first pass |
+| pill organizer cute | 165 | first pass |
+| long handled shoe horn | 124 | first pass |
+| lap desk for elderly | 6 | first pass |
+| cane holder | 232 | first pass |
+
+## Sweep 711 (2026-12-16 15:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| bath transfer bench | 179 | first pass |
+| lip gloss making kit | 167 | first pass |
+| diamond painting kit kids | 94 | first pass |
+| paint your own kit | 209 | first pass |
+| tie dye kit | 290 | tie dye kit red and black |
+| kids sewing machine | 248 | kids sewing machine pre threaded |
+| embroidery kit for kids | 77 | first pass |
+| teen boy room decor | 210 | teen boy room decor christmas, teen boy room decor retro |
+| teen boy stocking stuffers | 151 | teen boy stocking stuffers for drummers, teen boy stocking stuffers for men, teen boy stocking stuffers for truck |
+| teen girl room decor | 235 | teen girl room decor beach, teen girl room decor stuff |
+| gifts for 13 year old boy | 354 | gifts for 13 year old boy cheap, gifts for 13 year old boys who like sports |
+| gifts for 15 year old girl | 237 | first pass |

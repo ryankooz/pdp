@@ -10759,3 +10759,37 @@
 | funny gifts for mom | 118 | — |
 | funny gifts for husband | 146 | first pass |
 | funny gifts for wife | 207 | first pass |
+
+## Sweep 634 (2026-12-16 10:43 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for hairstylist clients | 9 | first pass |
+| gifts for massage therapist clients | 5 | first pass |
+| dental office patient gifts | 10 | first pass |
+| real estate pop by gifts | 13 | first pass |
+| realtor client gifts bulk | 1 | first pass |
+| insurance agent client gifts | 0 | — |
+| financial advisor client gifts | 8 | first pass |
+| mortgage lender closing gifts | 0 | — |
+| car dealership customer gifts | 2 | first pass |
+| contractor client gifts | 3 | first pass |
+| photographer client gifts | 7 | first pass |
+| wedding photographer gifts for couples | 4 | first pass |
+
+## Sweep 635 (2026-12-16 10:46 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dog groomer client gifts | 10 | first pass |
+| vet clinic client gifts | 0 | — |
+| gym member gifts | 26 | first pass |
+| church visitor gifts | 19 | first pass |
+| branded gifts for clients | 34 | first pass |
+| customer thank you gifts bulk | 10 | first pass |
+| patient appreciation gifts | 35 | first pass |
+| pharmaceutical rep gifts | 10 | first pass |
+| doctor office gifts from patients | 0 | — |
+| nurse gifts from patients | 12 | first pass |
+| funny gifts for best friend | 71 | funny gifts for best friend men |
+| funny dog gifts | 147 | — |

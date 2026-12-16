@@ -1,0 +1,67 @@
+{
+ "run": 635,
+ "rows": [
+  {
+   "seed": "dog groomer client gifts",
+   "count": 10,
+   "new": []
+  },
+  {
+   "seed": "vet clinic client gifts",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "gym member gifts",
+   "count": 26,
+   "new": []
+  },
+  {
+   "seed": "church visitor gifts",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "branded gifts for clients",
+   "count": 34,
+   "new": []
+  },
+  {
+   "seed": "customer thank you gifts bulk",
+   "count": 10,
+   "new": []
+  },
+  {
+   "seed": "patient appreciation gifts",
+   "count": 35,
+   "new": []
+  },
+  {
+   "seed": "pharmaceutical rep gifts",
+   "count": 10,
+   "new": []
+  },
+  {
+   "seed": "doctor office gifts from patients",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "nurse gifts from patients",
+   "count": 12,
+   "new": []
+  },
+  {
+   "seed": "funny gifts for best friend",
+   "count": 71,
+   "new": [
+    "funny gifts for best friend men"
+   ]
+  },
+  {
+   "seed": "funny dog gifts",
+   "count": 147,
+   "new": []
+  }
+ ]
+}

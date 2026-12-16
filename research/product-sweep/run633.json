@@ -1,0 +1,77 @@
+{
+ "run": 633,
+ "rows": [
+  {
+   "seed": "locket necklace with picture",
+   "count": 115,
+   "new": []
+  },
+  {
+   "seed": "heart locket",
+   "count": 314,
+   "new": []
+  },
+  {
+   "seed": "charm necklace personalized",
+   "count": 36,
+   "new": []
+  },
+  {
+   "seed": "anklet personalized",
+   "count": 49,
+   "new": []
+  },
+  {
+   "seed": "best friend necklace for 2",
+   "count": 143,
+   "new": []
+  },
+  {
+   "seed": "sister necklace",
+   "count": 257,
+   "new": []
+  },
+  {
+   "seed": "mother daughter necklace",
+   "count": 263,
+   "new": []
+  },
+  {
+   "seed": "funny coworker gifts",
+   "count": 198,
+   "new": [
+    "funny coworker gifts bag",
+    "funny coworker gifts beer",
+    "funny coworker gifts black cat",
+    "funny coworker gifts boss",
+    "funny coworker gifts bulk desk accessories",
+    "funny coworker gifts bull",
+    "funny coworker gifts bundle",
+    "funny coworker gifts crochet"
+   ]
+  },
+  {
+   "seed": "funny gifts for dad",
+   "count": 156,
+   "new": [
+    "funny gifts for dad desk",
+    "funny gifts for dad sports"
+   ]
+  },
+  {
+   "seed": "funny gifts for mom",
+   "count": 118,
+   "new": []
+  },
+  {
+   "seed": "funny gifts for husband",
+   "count": 146,
+   "new": []
+  },
+  {
+   "seed": "funny gifts for wife",
+   "count": 207,
+   "new": []
+  }
+ ]
+}

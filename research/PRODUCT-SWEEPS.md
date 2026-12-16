@@ -10725,3 +10725,37 @@
 | joke gifts | 226 | first pass |
 | funny christmas gifts | 295 | fun christmas alcohol gifts, funny christmas gifts gay |
 | funny birthday gifts | 213 | funny birthday gifts for best friend |
+
+## Sweep 632 (2026-12-16 10:36 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| coordinates bracelet | 40 | first pass |
+| mama necklace with kids names | 22 | first pass |
+| kids name bracelet | 137 | first pass |
+| engraved bar necklace | 83 | first pass |
+| fingerprint necklace | 207 | first pass |
+| paw print necklace | 219 | first pass |
+| photo projection necklace | 133 | first pass |
+| birthstone ring for mom | 117 | first pass |
+| family ring | 221 | first pass |
+| promise ring for her | 241 | first pass |
+| mens personalized bracelet | 173 | first pass |
+| personalized keychain for men | 28 | first pass |
+
+## Sweep 633 (2026-12-16 10:39 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| locket necklace with picture | 115 | first pass |
+| heart locket | 314 | first pass |
+| charm necklace personalized | 36 | first pass |
+| anklet personalized | 49 | first pass |
+| best friend necklace for 2 | 143 | first pass |
+| sister necklace | 257 | first pass |
+| mother daughter necklace | 263 | first pass |
+| funny coworker gifts | 198 | funny coworker gifts bag, funny coworker gifts beer, funny coworker gifts black cat, funny coworker gifts boss, funny coworker gifts bulk desk accessories, funny coworker gifts bull, funny coworker gifts bundle, funny coworker gifts crochet |
+| funny gifts for dad | 156 | funny gifts for dad desk, funny gifts for dad sports |
+| funny gifts for mom | 118 | — |
+| funny gifts for husband | 146 | first pass |
+| funny gifts for wife | 207 | first pass |

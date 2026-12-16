@@ -1,0 +1,65 @@
+{
+ "run": 712,
+ "rows": [
+  {
+   "seed": "gifts for 16 year old boy",
+   "count": 281,
+   "new": []
+  },
+  {
+   "seed": "gifts for 17 year old girl",
+   "count": 216,
+   "new": []
+  },
+  {
+   "seed": "gifts for 18 year old",
+   "count": 225,
+   "new": []
+  },
+  {
+   "seed": "21st birthday party decorations",
+   "count": 117,
+   "new": []
+  },
+  {
+   "seed": "25th birthday gifts",
+   "count": 190,
+   "new": []
+  },
+  {
+   "seed": "cheers to 30 years",
+   "count": 156,
+   "new": []
+  },
+  {
+   "seed": "40 and fabulous",
+   "count": 217,
+   "new": []
+  },
+  {
+   "seed": "50 and fabulous",
+   "count": 239,
+   "new": []
+  },
+  {
+   "seed": "fabulous at 60",
+   "count": 49,
+   "new": []
+  },
+  {
+   "seed": "70th birthday party ideas",
+   "count": 129,
+   "new": []
+  },
+  {
+   "seed": "80th birthday decorations",
+   "count": 227,
+   "new": []
+  },
+  {
+   "seed": "90th birthday ideas",
+   "count": 157,
+   "new": []
+  }
+ ]
+}

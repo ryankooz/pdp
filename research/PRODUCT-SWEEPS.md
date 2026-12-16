@@ -12085,3 +12085,37 @@
 | teen girl room decor | 235 | teen girl room decor beach, teen girl room decor stuff |
 | gifts for 13 year old boy | 354 | gifts for 13 year old boy cheap, gifts for 13 year old boys who like sports |
 | gifts for 15 year old girl | 237 | first pass |
+
+## Sweep 712 (2026-12-16 15:12 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for 16 year old boy | 281 | first pass |
+| gifts for 17 year old girl | 216 | first pass |
+| gifts for 18 year old | 225 | first pass |
+| 21st birthday party decorations | 117 | first pass |
+| 25th birthday gifts | 190 | first pass |
+| cheers to 30 years | 156 | first pass |
+| 40 and fabulous | 217 | first pass |
+| 50 and fabulous | 239 | first pass |
+| fabulous at 60 | 49 | first pass |
+| 70th birthday party ideas | 129 | first pass |
+| 80th birthday decorations | 227 | first pass |
+| 90th birthday ideas | 157 | first pass |
+
+## Sweep 713 (2026-12-16 15:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| birthday gifts for teen girls | 170 | first pass |
+| birthday gifts for tween girls | 160 | first pass |
+| birthday gifts for boyfriend | 221 | first pass |
+| birthday gifts for girlfriend | 217 | first pass |
+| birthday gifts for husband | 217 | first pass |
+| birthday gifts for wife | 252 | first pass |
+| preppy gifts | 98 | preppy monogrammed gifts |
+| trendy gifts for teens | 215 | first pass |
+| cool things for teens | 200 | — |
+| gifts for teenage son | 151 | first pass |
+| preppy room decor | 148 | preppy room decor slay |
+| preppy stuff | 238 | preppy stuff men |

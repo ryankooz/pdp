@@ -7784,3 +7784,20 @@
 | texas shaped gifts | 14 | first pass |
 | state shaped cutting board | 33 | first pass |
 | home state gifts | 13 | first pass |
+
+## Sweep 459 (2026-12-16 00:52 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| florida gifts for friends | 1 | first pass |
+| california gifts | 180 | first pass |
+| southern gifts | 166 | first pass |
+| cowboy party decorations | 152 | first pass |
+| rodeo outfits for women | 110 | first pass |
+| country concert outfits | 209 | first pass |
+| western party favors | 147 | first pass |
+| nashville bachelorette | 179 | first pass |
+| lake bachelorette | 173 | first pass |
+| disco bachelorette | 88 | first pass |
+| last rodeo bachelorette | 107 | first pass |
+| beach bachelorette favors | 17 | first pass |

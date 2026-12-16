@@ -1,0 +1,65 @@
+{
+ "run": 586,
+ "rows": [
+  {
+   "seed": "team bag tags",
+   "count": 40,
+   "new": []
+  },
+  {
+   "seed": "personalized bag tag sports",
+   "count": 7,
+   "new": []
+  },
+  {
+   "seed": "sports charm bracelet",
+   "count": 25,
+   "new": []
+  },
+  {
+   "seed": "team gifts for players",
+   "count": 12,
+   "new": []
+  },
+  {
+   "seed": "end of season party ideas",
+   "count": 24,
+   "new": []
+  },
+  {
+   "seed": "end of season awards",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "team banner",
+   "count": 202,
+   "new": []
+  },
+  {
+   "seed": "team spirit gifts",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "dance team gifts",
+   "count": 62,
+   "new": []
+  },
+  {
+   "seed": "golf team gifts",
+   "count": 45,
+   "new": []
+  },
+  {
+   "seed": "tennis team gifts",
+   "count": 24,
+   "new": []
+  },
+  {
+   "seed": "football team gifts",
+   "count": 97,
+   "new": []
+  }
+ ]
+}

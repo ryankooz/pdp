@@ -1,0 +1,95 @@
+{
+ "run": 531,
+ "rows": [
+  {
+   "seed": "butterfly memorial",
+   "count": 198,
+   "new": []
+  },
+  {
+   "seed": "memorial jewelry",
+   "count": 239,
+   "new": []
+  },
+  {
+   "seed": "celebration of life decorations",
+   "count": 95,
+   "new": []
+  },
+  {
+   "seed": "funeral program",
+   "count": 226,
+   "new": []
+  },
+  {
+   "seed": "memorial photo frame",
+   "count": 164,
+   "new": []
+  },
+  {
+   "seed": "grief journal",
+   "count": 185,
+   "new": []
+  },
+  {
+   "seed": "laptop stand",
+   "count": 321,
+   "new": [
+    "adjustable laptop stand",
+    "laptop stand compact",
+    "laptop stand grey",
+    "laptop stand in wheels",
+    "laptop stand mesh",
+    "laptop stand next to couch",
+    "laptop stand pad"
+   ]
+  },
+  {
+   "seed": "keyboard wrist rest",
+   "count": 322,
+   "new": [
+    "keyboard wrist rest and stand",
+    "keyboard wrist rest dark blue",
+    "keyboard wrist rest for mechanical keyboard",
+    "keyboard wrist rest portable",
+    "keyboard wrist rest with mouse pad"
+   ]
+  },
+  {
+   "seed": "desk lamp",
+   "count": 324,
+   "new": [
+    "desk lamp duck",
+    "desk lamp e26 base",
+    "desk lamp iphone charger",
+    "desk lamp keyboard",
+    "desk lamp kids corded",
+    "desk lamp kids plug in",
+    "small desk lamp rechargeable"
+   ]
+  },
+  {
+   "seed": "sympathy gift",
+   "count": 322,
+   "new": [
+    "sympathy gift angel figurines",
+    "sympathy gift card box holder for funeral",
+    "sympathy gift loss of daughter",
+    "sympathy gift papa",
+    "sympathy gift puzzle",
+    "sympathy gift suncatcher ornament",
+    "sympathy gift the light remains sun catcher"
+   ]
+  },
+  {
+   "seed": "sympathy gift for loss of mother",
+   "count": 70,
+   "new": []
+  },
+  {
+   "seed": "sympathy gift for loss of father",
+   "count": 55,
+   "new": []
+  }
+ ]
+}

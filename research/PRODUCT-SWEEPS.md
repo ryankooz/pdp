@@ -11575,3 +11575,37 @@
 | pocket hug | 325 | pocket hug free printable, pocket hug gift card set, pocket hug octopus, pocket hug plush keepsake tin tiny comfort gift |
 | desk buddy | 287 | desk buddies nurse, desk buddy middle finger, desk buddy pc, desk buddy small robot, desk buddy snoopy with middle finger |
 | worry pet | 128 | — |
+
+## Sweep 682 (2026-12-16 13:27 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| advent calendar for women | 383 | first pass |
+| advent calendar for men | 323 | first pass |
+| advent calendar for kids | 343 | first pass |
+| advent calendar for teens | 331 | first pass |
+| advent calendar for couples | 205 | first pass |
+| advent calendar for dogs | 233 | first pass |
+| advent calendar for cats | 149 | first pass |
+| reusable advent calendar | 272 | first pass |
+| fill your own advent calendar | 158 | first pass |
+| lego style advent calendar | 15 | first pass |
+| book advent calendar | 286 | first pass |
+| sock advent calendar | 233 | first pass |
+
+## Sweep 683 (2026-12-16 13:31 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| crochet advent calendar | 214 | first pass |
+| craft advent calendar | 237 | first pass |
+| mystery advent calendar | 223 | first pass |
+| 12 days of christmas gift ideas | 103 | first pass |
+| 12 days of christmas box | 106 | first pass |
+| christmas countdown | 323 | first pass |
+| office desk toys | 165 | office desk toys lego |
+| funny office gifts | 182 | first pass |
+| motivational plush | 25 | motivational plush keychain |
+| employee appreciation day | 199 | first pass |
+| affirmation jar | 112 | affirmation jar animal, affirmation jar for daughter, affirmation jar for moms, affirmation jars diy |
+| affirmation cards | 292 | affirmation cards bilingual spanish english, affirmation cards black |

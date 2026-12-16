@@ -1,0 +1,65 @@
+{
+ "run": 682,
+ "rows": [
+  {
+   "seed": "advent calendar for women",
+   "count": 383,
+   "new": []
+  },
+  {
+   "seed": "advent calendar for men",
+   "count": 323,
+   "new": []
+  },
+  {
+   "seed": "advent calendar for kids",
+   "count": 343,
+   "new": []
+  },
+  {
+   "seed": "advent calendar for teens",
+   "count": 331,
+   "new": []
+  },
+  {
+   "seed": "advent calendar for couples",
+   "count": 205,
+   "new": []
+  },
+  {
+   "seed": "advent calendar for dogs",
+   "count": 233,
+   "new": []
+  },
+  {
+   "seed": "advent calendar for cats",
+   "count": 149,
+   "new": []
+  },
+  {
+   "seed": "reusable advent calendar",
+   "count": 272,
+   "new": []
+  },
+  {
+   "seed": "fill your own advent calendar",
+   "count": 158,
+   "new": []
+  },
+  {
+   "seed": "lego style advent calendar",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "book advent calendar",
+   "count": 286,
+   "new": []
+  },
+  {
+   "seed": "sock advent calendar",
+   "count": 233,
+   "new": []
+  }
+ ]
+}

@@ -8311,3 +8311,37 @@
 | bachelorette party ideas | 199 | bachelorette party ideas jacksonville fl, bachelorette party ideas jamaica, bachelorette party ideas january, bachelorette party ideas jersey shore, bachelorette party ideas johannesburg, bachelorette party ideas new jersey, bachelorette party jeopardy ideas, hen party ideas jersey, hen party jenga ideas, joint bachelorette party ideas |
 | hen party | 208 | first pass |
 | bride gift from groom | 129 | first pass |
+
+## Sweep 490 (2026-12-16 02:38 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| plant lover gifts | 70 | first pass |
+| plant mom gifts | 18 | first pass |
+| indoor herb garden kit | 135 | first pass |
+| grow your own kit | 187 | first pass |
+| moss terrarium | 208 | first pass |
+| bonsai starter kit | 191 | first pass |
+| seed packet wedding favors | 15 | first pass |
+| wildflower seed favors | 54 | first pass |
+| garden journal | 247 | first pass |
+| plant care tools | 23 | first pass |
+| self watering pots | 294 | first pass |
+| hanging planter | 330 | first pass |
+
+## Sweep 491 (2026-12-16 02:41 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| propagation station | 229 | first pass |
+| air plant holder | 241 | first pass |
+| succulent kit | 182 | first pass |
+| kokedama kit | 34 | first pass |
+| flower press kit | 258 | first pass |
+| pressed flower frame | 241 | first pass |
+| dried flower bouquet | 250 | first pass |
+| preserved rose | 280 | first pass |
+| groom gift from bride | 94 | first pass |
+| wedding day gift for | 183 | first pass |
+| wedding guest book alternative | 86 | wedding guest book alternative 200 guests with message 150 guests |
+| unity ceremony | 212 | first pass |

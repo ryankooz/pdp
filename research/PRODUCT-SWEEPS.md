@@ -10895,3 +10895,37 @@
 | baby name sign | 101 | baby name sign with bow |
 | baby milestone blanket | 236 | baby milestone blanket golf, baby milestone blanket sage, baby milestone blanket travel |
 | baby milestone cards | 188 | baby milestone cards vintage |
+
+## Sweep 642 (2026-12-16 11:10 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| summer 2027 trends | 60 | first pass |
+| pool accessories | 264 | first pass |
+| pool party supplies | 97 | first pass |
+| beach bag | 345 | first pass |
+| beach towel personalized | 142 | first pass |
+| lake day essentials | 18 | first pass |
+| boat accessories | 308 | first pass |
+| boat gifts for men | 28 | first pass |
+| tubing accessories | 152 | first pass |
+| river float essentials | 7 | first pass |
+| sand free beach blanket | 72 | first pass |
+| beach umbrella anchor | 156 | first pass |
+
+## Sweep 643 (2026-12-16 11:13 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sun hat for women | 206 | first pass |
+| portable fan | 335 | first pass |
+| baby first year | 257 | baby first year christmas, baby first year memory, baby first year monthly milestone, baby first year monthly photo frame for wall |
+| baby first christmas | 351 | baby first christmas bag, baby first christmas gifts reddit, baby first christmas infant, baby first christmas large box, baby first christmas lenox 2024, baby first christmas love grandma, baby first christmas newborn size |
+| baby first birthday | 287 | baby first birthday fairy, baby first birthday snow globe, baby first birthday wishes for mom, how to spend baby first birthday |
+| first birthday gift | 231 | first birthday gift boxes for girls |
+| smash cake | 289 | smash cake decorating kit, smash cake hack, smash cake one, smash cake photoshoot outfit girl |
+| 1 year old birthday party | 189 | first pass |
+| baby book | 355 | baby book and pregnancy, baby book embroidered, baby book from grandma, baby book grandpa, baby book in spanish and english, baby book italian, baby book ivf, baby book keepsake scrapbook, baby book memories, baby book neutral, baby book nurse, baby book with name personalized |
+| gifts for stay at home moms to relax | 1 | first pass |
+| mom survival kit | 82 | — |
+| tired mom gifts | 12 | first pass |

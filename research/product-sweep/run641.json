@@ -1,0 +1,96 @@
+{
+ "run": 641,
+ "rows": [
+  {
+   "seed": "new neighbor gifts",
+   "count": 32,
+   "new": []
+  },
+  {
+   "seed": "key ring for new home",
+   "count": 82,
+   "new": []
+  },
+  {
+   "seed": "unique baby shower gifts",
+   "count": 182,
+   "new": []
+  },
+  {
+   "seed": "baby shower basket",
+   "count": 235,
+   "new": [
+    "baby shower basket baby girl",
+    "baby shower basket baby shower crate",
+    "baby shower basket bear",
+    "baby shower basket blue",
+    "baby shower basket boy large",
+    "baby shower basket butterfly"
+   ]
+  },
+  {
+   "seed": "diaper cake",
+   "count": 295,
+   "new": [
+    "diaper cake montrose",
+    "diaper cake sign",
+    "diaper cake western theme"
+   ]
+  },
+  {
+   "seed": "baby gift basket",
+   "count": 274,
+   "new": []
+  },
+  {
+   "seed": "newborn essentials",
+   "count": 295,
+   "new": [
+    "newborn essentials bottles"
+   ]
+  },
+  {
+   "seed": "newborn gift",
+   "count": 255,
+   "new": []
+  },
+  {
+   "seed": "personalized baby gifts",
+   "count": 250,
+   "new": [
+    "personalized baby gifts boy cowboy",
+    "personalized baby gifts chair",
+    "personalized baby gifts charlie",
+    "personalized baby gifts christmas book",
+    "personalized baby gifts clothes",
+    "personalized baby gifts cow",
+    "personalized baby gifts cowboy",
+    "personalized baby gifts crosses",
+    "personalized baby gifts custom name clothing"
+   ]
+  },
+  {
+   "seed": "baby name sign",
+   "count": 101,
+   "new": [
+    "baby name sign with bow"
+   ]
+  },
+  {
+   "seed": "baby milestone blanket",
+   "count": 236,
+   "new": [
+    "baby milestone blanket golf",
+    "baby milestone blanket sage",
+    "baby milestone blanket travel"
+   ]
+  },
+  {
+   "seed": "baby milestone cards",
+   "count": 188,
+   "new": [
+    "baby milestone cards vintage"
+   ]
+  }
+ ]
+}

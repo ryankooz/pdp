@@ -10861,3 +10861,37 @@
 | baby shower gift ideas | 199 | baby shower gifts for second time mom |
 | baby shower gifts for boy | 161 | baby shower gifts for boys bear |
 | baby shower gifts for girl | 168 | — |
+
+## Sweep 640 (2026-12-16 11:03 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| housewarming party ideas | 101 | first pass |
+| new home keepsake | 16 | first pass |
+| home sweet home sign | 274 | first pass |
+| personalized doormat | 235 | first pass |
+| established sign | 94 | first pass |
+| custom address sign | 99 | first pass |
+| new home checklist | 156 | first pass |
+| first apartment decor | 88 | first pass |
+| new house must haves | 61 | first pass |
+| moving day survival kit | 5 | first pass |
+| moving boxes kit | 78 | first pass |
+| packing supplies kit | 23 | first pass |
+
+## Sweep 641 (2026-12-16 11:07 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| new neighbor gifts | 32 | first pass |
+| key ring for new home | 82 | first pass |
+| unique baby shower gifts | 182 | first pass |
+| baby shower basket | 235 | baby shower basket baby girl, baby shower basket baby shower crate, baby shower basket bear, baby shower basket blue, baby shower basket boy large, baby shower basket butterfly |
+| diaper cake | 295 | diaper cake montrose, diaper cake sign, diaper cake western theme |
+| baby gift basket | 274 | first pass |
+| newborn essentials | 295 | newborn essentials bottles |
+| newborn gift | 255 | — |
+| personalized baby gifts | 250 | personalized baby gifts boy cowboy, personalized baby gifts chair, personalized baby gifts charlie, personalized baby gifts christmas book, personalized baby gifts clothes, personalized baby gifts cow, personalized baby gifts cowboy, personalized baby gifts crosses, personalized baby gifts custom name clothing |
+| baby name sign | 101 | baby name sign with bow |
+| baby milestone blanket | 236 | baby milestone blanket golf, baby milestone blanket sage, baby milestone blanket travel |
+| baby milestone cards | 188 | baby milestone cards vintage |

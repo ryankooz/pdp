@@ -12901,3 +12901,37 @@
 | patch bar party | 5 | first pass |
 | iced coffee cup | 330 | iced coffee cup books, iced coffee cup cheap, iced coffee cup design, iced coffee cup fun, iced coffee cup letter a, iced coffee cup overnight, iced coffee cup pokemon, iced coffee cup that keeps it cold, iced coffee cup twist lid |
 | marathon gifts | 179 | marathon gifts car, marathon gifts ornament |
+
+## Sweep 760 (2026-12-16 18:02 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| yard pong | 140 | first pass |
+| kubb game | 195 | first pass |
+| bocce ball set | 230 | first pass |
+| horseshoe set | 192 | first pass |
+| washer toss game | 196 | first pass |
+| glow in the dark yard games | 13 | first pass |
+| outdoor party lights | 168 | first pass |
+| patio decor ideas | 143 | first pass |
+| porch swing accessories | 70 | first pass |
+| wind spinner | 326 | first pass |
+| garden stakes decorative | 87 | first pass |
+| bird bath solar fountain | 152 | first pass |
+
+## Sweep 761 (2026-12-16 18:05 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| fire pit cover | 294 | first pass |
+| fire pit color changing packets | 6 | first pass |
+| backyard movie night kit | 6 | first pass |
+| backyard camping kit for kids | 6 | first pass |
+| backyard obstacle course | 180 | first pass |
+| backyard scavenger hunt | 144 | first pass |
+| giant yard games wedding | 6 | first pass |
+| outdoor games for family reunion | 21 | first pass |
+| race medal display | 179 | race medal display cabinet, race medal display custom |
+| half marathon gifts | 48 | first pass |
+| gifts for tennis players | 98 | first pass |
+| gifts for cheerleaders | 98 | first pass |

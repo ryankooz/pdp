@@ -1,0 +1,65 @@
+{
+ "run": 678,
+ "rows": [
+  {
+   "seed": "realtor pop by gifts",
+   "count": 23,
+   "new": []
+  },
+  {
+   "seed": "insurance agent gifts",
+   "count": 18,
+   "new": []
+  },
+  {
+   "seed": "car dealership gifts for customers",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "new car keychain bulk",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "dentist patient gifts",
+   "count": 10,
+   "new": []
+  },
+  {
+   "seed": "orthodontist gifts for patients",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "pediatrician office prizes",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "groomer gifts for clients",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "dog groomer bandanas bulk",
+   "count": 2,
+   "new": []
+  },
+  {
+   "seed": "nail salon client gifts",
+   "count": 2,
+   "new": []
+  },
+  {
+   "seed": "lash tech client gifts",
+   "count": 5,
+   "new": []
+  },
+  {
+   "seed": "tattoo shop merch",
+   "count": 32,
+   "new": []
+  }
+ ]
+}

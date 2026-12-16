@@ -11507,3 +11507,37 @@
 | employee appreciation gifts bulk | 158 | employee appreciation gifts bulk car diffuser, employee appreciation gifts bulk cards, employee appreciation gifts bulk mugs, employee appreciation gifts bulk set of 8, employee appreciation gifts bulk sticky notes |
 | gifts for clients christmas | 100 | gifts to get staff for christmas |
 | customer appreciation gifts | 77 | first pass |
+
+## Sweep 678 (2026-12-16 13:14 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| realtor pop by gifts | 23 | first pass |
+| insurance agent gifts | 18 | first pass |
+| car dealership gifts for customers | 0 | — |
+| new car keychain bulk | 0 | — |
+| dentist patient gifts | 10 | first pass |
+| orthodontist gifts for patients | 9 | first pass |
+| pediatrician office prizes | 0 | — |
+| groomer gifts for clients | 9 | first pass |
+| dog groomer bandanas bulk | 2 | first pass |
+| nail salon client gifts | 2 | first pass |
+| lash tech client gifts | 5 | first pass |
+| tattoo shop merch | 32 | first pass |
+
+## Sweep 679 (2026-12-16 13:17 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| barber shop gifts for clients | 0 | — |
+| yoga studio gifts | 14 | first pass |
+| dance studio gifts for students | 4 | first pass |
+| music teacher gifts for students | 11 | first pass |
+| piano recital gifts | 21 | first pass |
+| swim lesson gifts | 18 | first pass |
+| tutor gifts for students | 47 | first pass |
+| mortgage lender gifts | 25 | mortgage loan gift money |
+| salon client gifts | 21 | first pass |
+| gifts for staff | 272 | gifts for staff appreciation from boss, gifts for staff christmas men and women, gifts for staff notebook |
+| coworker gifts bulk | 109 | coworker gifts bulk christmas desk accessories, coworker gifts bulk finny, coworker gifts bulk for 20, coworker gifts bulk hand sanitizer, coworker gifts bulk healthcare christmas |
+| team gifts | 274 | team gift set of 4, team gifts administrators, team gifts christmas bulk, team gifts christmas set of 4, team gifts hand cream, team gifts in bulk 25 |

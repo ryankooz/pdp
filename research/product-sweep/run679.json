@@ -1,0 +1,84 @@
+{
+ "run": 679,
+ "rows": [
+  {
+   "seed": "barber shop gifts for clients",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "yoga studio gifts",
+   "count": 14,
+   "new": []
+  },
+  {
+   "seed": "dance studio gifts for students",
+   "count": 4,
+   "new": []
+  },
+  {
+   "seed": "music teacher gifts for students",
+   "count": 11,
+   "new": []
+  },
+  {
+   "seed": "piano recital gifts",
+   "count": 21,
+   "new": []
+  },
+  {
+   "seed": "swim lesson gifts",
+   "count": 18,
+   "new": []
+  },
+  {
+   "seed": "tutor gifts for students",
+   "count": 47,
+   "new": []
+  },
+  {
+   "seed": "mortgage lender gifts",
+   "count": 25,
+   "new": [
+    "mortgage loan gift money"
+   ]
+  },
+  {
+   "seed": "salon client gifts",
+   "count": 21,
+   "new": []
+  },
+  {
+   "seed": "gifts for staff",
+   "count": 272,
+   "new": [
+    "gifts for staff appreciation from boss",
+    "gifts for staff christmas men and women",
+    "gifts for staff notebook"
+   ]
+  },
+  {
+   "seed": "coworker gifts bulk",
+   "count": 109,
+   "new": [
+    "coworker gifts bulk christmas desk accessories",
+    "coworker gifts bulk finny",
+    "coworker gifts bulk for 20",
+    "coworker gifts bulk hand sanitizer",
+    "coworker gifts bulk healthcare christmas"
+   ]
+  },
+  {
+   "seed": "team gifts",
+   "count": 274,
+   "new": [
+    "team gift set of 4",
+    "team gifts administrators",
+    "team gifts christmas bulk",
+    "team gifts christmas set of 4",
+    "team gifts hand cream",
+    "team gifts in bulk 25"
+   ]
+  }
+ ]
+}

@@ -10113,3 +10113,37 @@
 | valentines for kids | 195 | first pass |
 | valentines box for school | 79 | first pass |
 | valentine exchange cards | 98 | first pass |
+
+## Sweep 596 (2026-12-16 08:35 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| valentines gifts for students bulk | 4 | first pass |
+| valentines gifts for grandkids | 28 | first pass |
+| valentines for teachers | 148 | first pass |
+| galentines gift ideas | 180 | first pass |
+| anti valentines party | 141 | first pass |
+| valentines day box for her | 4 | first pass |
+| valentines for toddlers | 190 | first pass |
+| valentines couples game | 13 | first pass |
+| valentines date ideas at home | 20 | first pass |
+| valentines day crafts for kids | 144 | first pass |
+| valentines day decor | 231 | first pass |
+| valentines dog bandana | 22 | first pass |
+
+## Sweep 597 (2026-12-16 08:38 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| valentines pajamas | 206 | first pass |
+| valentines day photo gift | 26 | first pass |
+| valentines day jewelry | 133 | first pass |
+| valentines for long distance | 90 | first pass |
+| valentines bulk class gifts | 0 | — |
+| valentines non candy | 55 | first pass |
+| valentines for dad | 127 | first pass |
+| classroom valentines | 169 | classroom valentines bulk 100 |
+| valentines basket for him | 55 | first pass |
+| valentines day ideas at home | 70 | first pass |
+| valentines day outfit | 248 | valentines day outfit nordstrom |
+| anti valentines | 170 | first pass |

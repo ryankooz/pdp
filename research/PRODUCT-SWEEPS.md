@@ -12935,3 +12935,37 @@
 | half marathon gifts | 48 | first pass |
 | gifts for tennis players | 98 | first pass |
 | gifts for cheerleaders | 98 | first pass |
+
+## Sweep 762 (2026-12-16 18:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| classroom reward ideas | 79 | first pass |
+| classroom treasure box | 106 | first pass |
+| prize box toys for classroom | 6 | first pass |
+| brag tags | 270 | first pass |
+| student birthday gifts from teacher | 20 | first pass |
+| student birthday crown | 8 | first pass |
+| student gifts from teacher bulk | 38 | first pass |
+| student christmas gifts from teacher | 59 | first pass |
+| first day of school student gifts | 21 | first pass |
+| classroom party supplies | 14 | first pass |
+| classroom holiday party kit | 1 | first pass |
+| class valentine exchange | 24 | first pass |
+
+## Sweep 763 (2026-12-16 18:12 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| class pet | 236 | first pass |
+| classroom calm down kit | 4 | first pass |
+| classroom jobs chart | 47 | first pass |
+| classroom economy | 76 | first pass |
+| classroom store items | 19 | first pass |
+| positive notes for students | 132 | first pass |
+| punch cards for students | 63 | first pass |
+| reading log rewards | 5 | first pass |
+| student of the month | 240 | first pass |
+| class mascot plush | 2 | first pass |
+| classroom door decorations | 246 | first pass |
+| gifts for gymnasts | 136 | gifts for gymnastics people |

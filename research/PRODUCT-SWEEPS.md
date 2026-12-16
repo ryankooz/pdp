@@ -11915,3 +11915,37 @@
 | shadow box for baby | 60 | first pass |
 | newborn keepsake frame | 19 | first pass |
 | deshedding glove | 51 | first pass |
+
+## Sweep 702 (2026-12-16 14:36 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| couples activities at home | 87 | first pass |
+| couples craft kit | 20 | first pass |
+| date night kit | 143 | first pass |
+| couples puzzle | 109 | first pass |
+| couples painting | 236 | first pass |
+| couples gifts personalized | 31 | first pass |
+| anniversary date ideas | 200 | first pass |
+| anniversary scrapbook | 100 | first pass |
+| anniversary book | 207 | first pass |
+| our first year together | 43 | first pass |
+| our adventure book | 225 | first pass |
+| 1 year anniversary gifts | 190 | first pass |
+
+## Sweep 703 (2026-12-16 14:39 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| 2 year anniversary gifts | 127 | first pass |
+| 3 year anniversary gifts | 117 | first pass |
+| 10 year anniversary gifts | 179 | first pass |
+| 20th anniversary gifts | 172 | first pass |
+| 30th anniversary gifts | 188 | first pass |
+| 40th anniversary gifts | 207 | first pass |
+| 60th anniversary gifts | 207 | first pass |
+| wedding anniversary party | 179 | first pass |
+| vow renewal | 265 | first pass |
+| portable dog bath tub | 37 | first pass |
+| pet shower sprayer | 90 | first pass |
+| dog hair dryer | 279 | — |

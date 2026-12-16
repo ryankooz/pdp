@@ -1,0 +1,67 @@
+{
+ "run": 553,
+ "rows": [
+  {
+   "seed": "mens socks gift box",
+   "count": 31,
+   "new": []
+  },
+  {
+   "seed": "mens pajamas",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "mens robe",
+   "count": 333,
+   "new": []
+  },
+  {
+   "seed": "mens slippers memory foam",
+   "count": 175,
+   "new": []
+  },
+  {
+   "seed": "mens backpack",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "mens duffle bag",
+   "count": 307,
+   "new": []
+  },
+  {
+   "seed": "mens travel kit",
+   "count": 264,
+   "new": []
+  },
+  {
+   "seed": "mens shaving kit",
+   "count": 285,
+   "new": []
+  },
+  {
+   "seed": "mens skincare gift set",
+   "count": 132,
+   "new": []
+  },
+  {
+   "seed": "dog hair everywhere",
+   "count": 85,
+   "new": []
+  },
+  {
+   "seed": "dog muddy paws",
+   "count": 152,
+   "new": [
+    "muddy paws dog grooming dickson"
+   ]
+  },
+  {
+   "seed": "dog scratching door",
+   "count": 136,
+   "new": []
+  }
+ ]
+}

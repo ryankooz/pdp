@@ -10623,3 +10623,37 @@
 | creative ways to give money | 158 | — |
 | cash gift ideas | 182 | first pass |
 | birthday money ideas | 82 | first pass |
+
+## Sweep 626 (2026-12-16 10:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| wedding gifts for couple | 223 | first pass |
+| wedding gift ideas unique | 148 | first pass |
+| engagement party ideas | 195 | first pass |
+| wedding day gift for bride from groom | 35 | first pass |
+| wedding day gift for groom from bride | 23 | first pass |
+| wedding gifts for parents | 170 | first pass |
+| wedding morning gifts | 145 | first pass |
+| just married car decorations | 54 | first pass |
+| first anniversary paper gifts | 38 | first pass |
+| engagement ring dish | 215 | first pass |
+| gift card holder | 351 | christmas gift card holder tin, gift card holder hockey, gift card holder holder |
+| gift card box | 350 | gift card box for quinceañera |
+
+## Sweep 627 (2026-12-16 10:19 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gift card ideas | 195 | first pass |
+| experience gifts | 207 | experience gifts hong kong |
+| experience gifts for kids | 158 | first pass |
+| gifts that are not stuff | 13 | first pass |
+| consumable gifts | 152 | consumable gift set for women |
+| practical gifts | 272 | practical gifts for boyfriend, practical gifts men and women, practical gifts to get |
+| gifts under 50 | 312 | gifts under 50 teen boy |
+| gifts under 25 | 346 | christmas gifts under 25 adults, gifts under 25 board games, gifts under 25 girly, gifts under 25 jewelry, gifts under 25 mens slippers, gifts under 25 sets, gifts under 25 spiritual, gifts under 25 sports |
+| last minute gifts | 200 | last minute gifts for her christmas, last minute gifts for mom birthday, last minute gifts for parents |
+| gifts that ship fast | 11 | first pass |
+| prank gift | 318 | prank gift gif, prank gift teen boy, prank gift to hide gift card |
+| gag gifts for adults | 187 | first pass |

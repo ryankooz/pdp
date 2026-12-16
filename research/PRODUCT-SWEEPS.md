@@ -9909,3 +9909,37 @@
 | bible study kit | 276 | bible study kit cover with tabs for women, bible study kit espanol, bible study kit for man, pink bible study kit |
 | bible journaling kit | 167 | bible journaling kit and tabs, bible journaling kit with transparent sticky notes |
 | bible cover | 364 | bible cover and bag for women, bible cover boho, bible cover designer, bible cover he restores my soul, bible cover jesus fish, bible cover knight, bible cover ladies, bible cover large print, bible cover nabre, bible cover nylon, bible cover organizer for men, bible cover red cardinal |
+
+## Sweep 584 (2026-12-16 07:55 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for snowboarders | 73 | first pass |
+| gifts for surfers | 102 | first pass |
+| gifts for skaters | 76 | first pass |
+| gifts for wrestlers | 79 | first pass |
+| gifts for hockey players | 106 | first pass |
+| gifts for soccer players | 124 | first pass |
+| gifts for basketball players | 95 | first pass |
+| gifts for baseball players | 93 | first pass |
+| gifts for softball players | 56 | first pass |
+| gifts for volleyball players | 72 | first pass |
+| gifts for lacrosse players | 28 | first pass |
+| gifts for track athletes | 18 | first pass |
+
+## Sweep 585 (2026-12-16 07:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for cross country runners | 24 | first pass |
+| gifts for equestrians | 131 | first pass |
+| bible tabs | 335 | bible tabs blue and gold, bible tabs kit for men, bible tabs petite, bible tabs teen boys, bible tabs with gold lettering, leather bible tabs |
+| scripture cards | 249 | scripture cards to give away |
+| faith gifts | 225 | faith gift set for men, faith gifts light up cross, woman of faith gifts |
+| baptism gifts for adults | 141 | baptism gifts for girls from godmother |
+| confirmation gifts | 190 | first pass |
+| church anniversary | 245 | church anniversary theme |
+| women's ministry gifts | 14 | first pass |
+| mens ministry gifts | 12 | first pass |
+| pastor appreciation | 295 | pastor appreciation box of card, pastor appreciation throw blanket for women |
+| easter gifts christian | 41 | first pass |

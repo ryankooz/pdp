@@ -12527,3 +12527,37 @@
 | guest room essentials | 46 | — |
 | guest basket ideas | 53 | first pass |
 | guest bathroom basket | 40 | guest bathroom basket organizer |
+
+## Sweep 738 (2026-12-16 16:44 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| western decor for bedroom | 30 | first pass |
+| cowgirl room decor | 78 | first pass |
+| coastal granddaughter decor | 15 | first pass |
+| kidcore room decor | 10 | first pass |
+| danish pastel room decor | 4 | first pass |
+| checkered rug | 286 | first pass |
+| checkered decor | 200 | first pass |
+| wavy mirror | 250 | first pass |
+| squiggle mirror | 171 | first pass |
+| bow room decor | 153 | first pass |
+| frog room decor | 24 | first pass |
+| mirror with lights | 321 | first pass |
+
+## Sweep 739 (2026-12-16 16:47 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| led name sign | 115 | first pass |
+| photo wall collage kit | 13 | first pass |
+| tapestry aesthetic | 36 | first pass |
+| vanity organizer aesthetic | 5 | first pass |
+| pastel room decor | 79 | first pass |
+| trinket dish personalized | 16 | first pass |
+| welcome basket for guests | 77 | first pass |
+| airbnb decor | 190 | first pass |
+| host gifts | 210 | host gifts for holidays |
+| houseguest gifts | 130 | first pass |
+| overnight guest kit | 1 | first pass |
+| guest wifi sign | 58 | guest wifi sign 2 |

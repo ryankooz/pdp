@@ -12595,3 +12595,37 @@
 | airbnb guest book | 69 | first pass |
 | wedding morning gift for bride | 66 | first pass |
 | wedding day gift for groom | 72 | first pass |
+
+## Sweep 742 (2026-12-16 16:59 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| heatless curling rod | 206 | first pass |
+| hair bow set | 73 | first pass |
+| scrunchie set | 151 | first pass |
+| satin pillowcase set | 120 | first pass |
+| silk hair wrap | 254 | first pass |
+| makeup organizer acrylic | 117 | first pass |
+| jewelry organizer box | 265 | first pass |
+| hair tie organizer | 230 | first pass |
+| shower cap reusable | 110 | first pass |
+| microfiber hair towel | 330 | first pass |
+| detangling hair brush | 241 | first pass |
+| hair brush set | 274 | first pass |
+
+## Sweep 743 (2026-12-16 17:02 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| compact mirror personalized | 32 | first pass |
+| claw clip organizer | 204 | first pass |
+| claw clips set | 138 | first pass |
+| hair accessories organizer | 280 | first pass |
+| bridesmaid hair accessories | 211 | first pass |
+| headband set women | 17 | first pass |
+| bride survival kit | 127 | first pass |
+| day of wedding emergency kit | 54 | first pass |
+| getting ready robe bridal party | 7 | first pass |
+| destination wedding welcome bag | 34 | first pass |
+| hotel welcome bag wedding | 20 | — |
+| wedding letter from bride to groom | 32 | first pass |

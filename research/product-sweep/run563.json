@@ -1,0 +1,82 @@
+{
+ "run": 563,
+ "rows": [
+  {
+   "seed": "earth day gifts",
+   "count": 170,
+   "new": []
+  },
+  {
+   "seed": "earth day classroom",
+   "count": 150,
+   "new": []
+  },
+  {
+   "seed": "arbor day gifts",
+   "count": 32,
+   "new": []
+  },
+  {
+   "seed": "bike to school day",
+   "count": 161,
+   "new": []
+  },
+  {
+   "seed": "national nurses week gifts",
+   "count": 36,
+   "new": []
+  },
+  {
+   "seed": "national teacher day",
+   "count": 160,
+   "new": []
+  },
+  {
+   "seed": "kentucky derby hat",
+   "count": 229,
+   "new": []
+  },
+  {
+   "seed": "derby party supplies",
+   "count": 59,
+   "new": []
+  },
+  {
+   "seed": "cozy reading corner",
+   "count": 149,
+   "new": [
+    "cozy reading corner teen girl"
+   ]
+  },
+  {
+   "seed": "cozy night in",
+   "count": 218,
+   "new": [
+    "cozy night in blanket",
+    "cozy night in christmas gift basket"
+   ]
+  },
+  {
+   "seed": "self care gift basket",
+   "count": 146,
+   "new": [
+    "self care gift basket for couple",
+    "self care gift basket for nurses",
+    "self care gift basket women blanket socks candle",
+    "self care gift basket women under 25"
+   ]
+  },
+  {
+   "seed": "self care kit",
+   "count": 325,
+   "new": [
+    "self care kit coconut",
+    "self care kit light blue",
+    "self care kit multi pack",
+    "self care kit non gender",
+    "self care kit sandalwood",
+    "self care kit with cup"
+   ]
+  }
+ ]
+}

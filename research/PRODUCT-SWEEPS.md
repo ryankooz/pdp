@@ -9535,3 +9535,37 @@
 | enamel pin display | 141 | first pass |
 | patch display board | 46 | first pass |
 | funko display shelf | 72 | first pass |
+
+## Sweep 562 (2026-12-16 06:40 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| 100 days of school gifts | 16 | first pass |
+| read across america week | 126 | first pass |
+| world book day ideas | 201 | first pass |
+| womens history month | 216 | first pass |
+| pi day gifts | 72 | first pass |
+| spring break kit | 21 | first pass |
+| spring break gifts | 18 | first pass |
+| daylight saving gifts | 5 | first pass |
+| national pancake day | 168 | first pass |
+| national puppy day | 206 | first pass |
+| national sibling day | 157 | first pass |
+| national pet day | 197 | first pass |
+
+## Sweep 563 (2026-12-16 06:44 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| earth day gifts | 170 | first pass |
+| earth day classroom | 150 | first pass |
+| arbor day gifts | 32 | first pass |
+| bike to school day | 161 | first pass |
+| national nurses week gifts | 36 | first pass |
+| national teacher day | 160 | first pass |
+| kentucky derby hat | 229 | first pass |
+| derby party supplies | 59 | first pass |
+| cozy reading corner | 149 | cozy reading corner teen girl |
+| cozy night in | 218 | cozy night in blanket, cozy night in christmas gift basket |
+| self care gift basket | 146 | self care gift basket for couple, self care gift basket for nurses, self care gift basket women blanket socks candle, self care gift basket women under 25 |
+| self care kit | 325 | self care kit coconut, self care kit light blue, self care kit multi pack, self care kit non gender, self care kit sandalwood, self care kit with cup |

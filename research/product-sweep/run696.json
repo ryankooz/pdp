@@ -1,0 +1,65 @@
+{
+ "run": 696,
+ "rows": [
+  {
+   "seed": "nurse gifts funny",
+   "count": 33,
+   "new": []
+  },
+  {
+   "seed": "teacher gifts funny",
+   "count": 69,
+   "new": []
+  },
+  {
+   "seed": "dad gifts funny",
+   "count": 79,
+   "new": []
+  },
+  {
+   "seed": "mom gifts funny",
+   "count": 43,
+   "new": []
+  },
+  {
+   "seed": "sister gifts funny",
+   "count": 42,
+   "new": []
+  },
+  {
+   "seed": "best friend gifts funny",
+   "count": 38,
+   "new": []
+  },
+  {
+   "seed": "coworker gifts funny",
+   "count": 64,
+   "new": []
+  },
+  {
+   "seed": "boss gifts funny",
+   "count": 55,
+   "new": []
+  },
+  {
+   "seed": "retirement gifts funny",
+   "count": 90,
+   "new": []
+  },
+  {
+   "seed": "birthday gifts funny",
+   "count": 148,
+   "new": []
+  },
+  {
+   "seed": "40th birthday gifts funny",
+   "count": 59,
+   "new": []
+  },
+  {
+   "seed": "50th birthday gifts funny",
+   "count": 57,
+   "new": []
+  }
+ ]
+}

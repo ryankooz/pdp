@@ -11813,3 +11813,37 @@
 | birthday board personalized | 10 | first pass |
 | birthday traditions for kids | 96 | first pass |
 | birthday banner reusable | 22 | first pass |
+
+## Sweep 696 (2026-12-16 14:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| nurse gifts funny | 33 | first pass |
+| teacher gifts funny | 69 | first pass |
+| dad gifts funny | 79 | first pass |
+| mom gifts funny | 43 | first pass |
+| sister gifts funny | 42 | first pass |
+| best friend gifts funny | 38 | first pass |
+| coworker gifts funny | 64 | first pass |
+| boss gifts funny | 55 | first pass |
+| retirement gifts funny | 90 | first pass |
+| birthday gifts funny | 148 | first pass |
+| 40th birthday gifts funny | 59 | first pass |
+| 50th birthday gifts funny | 57 | first pass |
+
+## Sweep 697 (2026-12-16 14:19 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dirty santa gifts | 326 | first pass |
+| yankee swap gifts | 217 | first pass |
+| funny tumbler | 202 | first pass |
+| funny doormat | 230 | first pass |
+| funny kitchen towels | 210 | first pass |
+| funny ornaments | 380 | first pass |
+| birthday plate personalized | 25 | first pass |
+| birthday interview kids | 24 | first pass |
+| birthday morning surprise | 50 | first pass |
+| birthday door decorations | 90 | first pass |
+| birthday box for kids | 56 | first pass |
+| 1st birthday keepsake | 170 | first pass |

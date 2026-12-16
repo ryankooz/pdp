@@ -11167,3 +11167,37 @@
 | paramedic gifts | 125 | first pass |
 | police officer gifts bulk | 3 | first pass |
 | firefighter appreciation | 84 | first pass |
+
+## Sweep 658 (2026-12-16 12:04 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| home office upgrade | 91 | first pass |
+| desk setup accessories | 60 | first pass |
+| cable management desk | 215 | first pass |
+| monitor stand with drawer | 144 | first pass |
+| under desk storage | 279 | first pass |
+| desk shelf organizer | 177 | first pass |
+| laptop stand aesthetic | 24 | first pass |
+| desk lamp aesthetic | 56 | first pass |
+| wireless charging desk pad | 70 | first pass |
+| desk plants fake | 44 | first pass |
+| office chair cushion | 304 | first pass |
+| small office decor | 192 | first pass |
+
+## Sweep 659 (2026-12-16 12:08 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cubicle organization | 44 | first pass |
+| office desk gifts | 170 | first pass |
+| desk name plate | 294 | first pass |
+| fidget toys for office | 56 | first pass |
+| stress relief gifts for coworkers | 62 | first pass |
+| self care gifts for coworkers | 158 | first pass |
+| office snacks organizer | 14 | first pass |
+| pregnancy care package | 92 | pregnancy care package for expecting mom |
+| gender reveal gifts | 216 | gender reveal gifts for mom to be, gender reveal gifts in spanish |
+| baby announcement ideas | 201 | first pass |
+| pregnancy announcement to husband | 98 | first pass |
+| pregnancy announcement to grandparents christmas | 5 | first pass |

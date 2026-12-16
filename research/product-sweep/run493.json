@@ -1,0 +1,83 @@
+{
+ "run": 493,
+ "rows": [
+  {
+   "seed": "pet portrait custom",
+   "count": 159,
+   "new": []
+  },
+  {
+   "seed": "wedding sign",
+   "count": 299,
+   "new": [
+    "easel for wedding sign",
+    "wedding sign book purple",
+    "wedding sign for car",
+    "wedding sign for ring bearer",
+    "wedding sign paper",
+    "wedding sign wood stand"
+   ]
+  },
+  {
+   "seed": "honeymoon essentials",
+   "count": 91,
+   "new": []
+  },
+  {
+   "seed": "first christmas married ornament",
+   "count": 172,
+   "new": [
+    "first christmas married ornament penguins",
+    "first christmas married ornament personalized rustic",
+    "first christmas married ornament with bears",
+    "first christmas married ornament2026"
+   ]
+  },
+  {
+   "seed": "anniversary gift by year",
+   "count": 148,
+   "new": []
+  },
+  {
+   "seed": "paper anniversary gift",
+   "count": 176,
+   "new": [
+    "paper anniversary gifts for couple"
+   ]
+  },
+  {
+   "seed": "wooden anniversary gift",
+   "count": 88,
+   "new": []
+  },
+  {
+   "seed": "blended family gifts",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "stepmom gifts",
+   "count": 54,
+   "new": [
+    "stepmom gifts from kids",
+    "stepmom gifts practical",
+    "stepmom gifts spanish"
+   ]
+  },
+  {
+   "seed": "stepdad gifts",
+   "count": 75,
+   "new": []
+  },
+  {
+   "seed": "bonus mom gift",
+   "count": 40,
+   "new": []
+  },
+  {
+   "seed": "bonus dad gift",
+   "count": 34,
+   "new": []
+  }
+ ]
+}

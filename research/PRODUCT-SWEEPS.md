@@ -8345,3 +8345,37 @@
 | wedding day gift for | 183 | first pass |
 | wedding guest book alternative | 86 | wedding guest book alternative 200 guests with message 150 guests |
 | unity ceremony | 212 | first pass |
+
+## Sweep 492 (2026-12-16 02:45 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cat lover gifts | 212 | first pass |
+| cat mom gifts | 64 | first pass |
+| cat tree aesthetic | 104 | first pass |
+| cat enrichment toys | 167 | first pass |
+| cat memorial | 325 | first pass |
+| dog enrichment toys | 246 | first pass |
+| dog bandana personalized | 36 | first pass |
+| dog tag personalized | 292 | first pass |
+| dog adoption announcement | 13 | first pass |
+| new puppy kit | 40 | first pass |
+| new puppy checklist | 77 | first pass |
+| new kitten kit | 17 | first pass |
+
+## Sweep 493 (2026-12-16 02:48 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pet portrait custom | 159 | first pass |
+| wedding sign | 299 | easel for wedding sign, wedding sign book purple, wedding sign for car, wedding sign for ring bearer, wedding sign paper, wedding sign wood stand |
+| honeymoon essentials | 91 | first pass |
+| first christmas married ornament | 172 | first christmas married ornament penguins, first christmas married ornament personalized rustic, first christmas married ornament with bears, first christmas married ornament2026 |
+| anniversary gift by year | 148 | first pass |
+| paper anniversary gift | 176 | paper anniversary gifts for couple |
+| wooden anniversary gift | 88 | first pass |
+| blended family gifts | 15 | first pass |
+| stepmom gifts | 54 | stepmom gifts from kids, stepmom gifts practical, stepmom gifts spanish |
+| stepdad gifts | 75 | first pass |
+| bonus mom gift | 40 | first pass |
+| bonus dad gift | 34 | first pass |

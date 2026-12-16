@@ -1,0 +1,65 @@
+{
+ "run": 492,
+ "rows": [
+  {
+   "seed": "cat lover gifts",
+   "count": 212,
+   "new": []
+  },
+  {
+   "seed": "cat mom gifts",
+   "count": 64,
+   "new": []
+  },
+  {
+   "seed": "cat tree aesthetic",
+   "count": 104,
+   "new": []
+  },
+  {
+   "seed": "cat enrichment toys",
+   "count": 167,
+   "new": []
+  },
+  {
+   "seed": "cat memorial",
+   "count": 325,
+   "new": []
+  },
+  {
+   "seed": "dog enrichment toys",
+   "count": 246,
+   "new": []
+  },
+  {
+   "seed": "dog bandana personalized",
+   "count": 36,
+   "new": []
+  },
+  {
+   "seed": "dog tag personalized",
+   "count": 292,
+   "new": []
+  },
+  {
+   "seed": "dog adoption announcement",
+   "count": 13,
+   "new": []
+  },
+  {
+   "seed": "new puppy kit",
+   "count": 40,
+   "new": []
+  },
+  {
+   "seed": "new puppy checklist",
+   "count": 77,
+   "new": []
+  },
+  {
+   "seed": "new kitten kit",
+   "count": 17,
+   "new": []
+  }
+ ]
+}

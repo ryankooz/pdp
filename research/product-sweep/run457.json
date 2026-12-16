@@ -1,0 +1,81 @@
+{
+ "run": 457,
+ "rows": [
+  {
+   "seed": "high school senior must haves",
+   "count": 4,
+   "new": []
+  },
+  {
+   "seed": "dorm room essentials for girls",
+   "count": 56,
+   "new": []
+  },
+  {
+   "seed": "dorm room decor",
+   "count": 242,
+   "new": []
+  },
+  {
+   "seed": "college move in day",
+   "count": 186,
+   "new": []
+  },
+  {
+   "seed": "college care package for boys",
+   "count": 50,
+   "new": []
+  },
+  {
+   "seed": "college student gifts for guys",
+   "count": 7,
+   "new": []
+  },
+  {
+   "seed": "off to college gifts",
+   "count": 34,
+   "new": []
+  },
+  {
+   "seed": "going away to college gift for daughter",
+   "count": 5,
+   "new": []
+  },
+  {
+   "seed": "college survival kit",
+   "count": 120,
+   "new": []
+  },
+  {
+   "seed": "screen free",
+   "count": 310,
+   "new": [
+    "screen free busy board",
+    "screen free coding for kids",
+    "screen free hobby for adult female",
+    "screen free lap desk",
+    "screen free light up toy",
+    "screen free logic toys for girls",
+    "screen free player",
+    "screen free racer car",
+    "screen free racer game",
+    "screen free racer toy",
+    "screen free shooting game",
+    "screen free society customizable planner",
+    "screen free workbook for kids"
+   ]
+  },
+  {
+   "seed": "screen free activities for",
+   "count": 101,
+   "new": []
+  },
+  {
+   "seed": "no screen",
+   "count": 282,
+   "new": [
+    "no screen digital camera vintage"
+   ]
+  }
+ ]
+}

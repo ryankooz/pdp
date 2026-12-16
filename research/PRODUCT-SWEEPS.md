@@ -8583,3 +8583,37 @@
 | hobbies for men | 188 | — |
 | hobbies to try | 196 | first pass |
 | new hobby ideas | 33 | first pass |
+
+## Sweep 506 (2026-12-16 03:32 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for seniors bulk | 7 | first pass |
+| assisted living gifts | 38 | first pass |
+| grandma birthday | 258 | first pass |
+| 50th birthday ideas for women | 174 | first pass |
+| 60th birthday party ideas | 155 | first pass |
+| 70th birthday party decorations | 110 | first pass |
+| 80th birthday party decorations | 116 | first pass |
+| 90th birthday decorations | 150 | first pass |
+| 50th birthday gift basket | 34 | first pass |
+| 60th birthday shirt | 128 | first pass |
+| milestone birthday sash | 35 | first pass |
+| birthday queen sash | 85 | first pass |
+
+## Sweep 507 (2026-12-16 03:35 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| birthday crown for women | 101 | first pass |
+| 40th birthday party favors | 81 | first pass |
+| 30th birthday decorations | 291 | first pass |
+| dirty 30 | 300 | first pass |
+| diy kit for adults | 127 | first pass |
+| craft kits for adults | 311 | craft kits for adults beach, craft kits for adults dog, craft kits for adults hello kitty, craft kits for adults older, jewelry craft kits for adults women |
+| painting kit for adults | 177 | painting kit for adults mini |
+| pottery kit | 246 | pottery kit with wheel adults, warehouse pottery kit |
+| air dry clay kit | 298 | air dry clay kit adults beginners, air dry clay kit big, air dry clay kit cars, air dry clay kit christmas 24 pack, air dry clay kit for kids 6-9, air dry clay kit teen, air dry clay kit with tools and storage |
+| candle making kit | 324 | candle making kit adults complete, candle making kit coffee scent, candle making kit good smells, candle making kit goth, candle making kit makesy, candle making kit no melter |
+| soap making kit | 298 | soap making kit no soap, soap making kit with electric melter, soap making kit with goat milk, soap making kit with natural ingredients, soap making kit with pukh |
+| resin kit | 311 | resin kit key chains, resin kit starter big heart, resin kit to make rings |

@@ -9773,3 +9773,37 @@
 | travel organizer | 335 | travel organizer hanging for clothes, travel organizer hanging toiletries, travel organizer leopard, travel organizer men tech, travel organizer pill, travel organizer pouches set, travel organizer set men |
 | flight essentials | 258 | flight essentials autism |
 | cruise must haves | 140 | cruise must haves msc |
+
+## Sweep 576 (2026-12-16 07:28 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sleepaway camp packing list | 32 | first pass |
+| camp care package | 81 | first pass |
+| reusable water balloons | 209 | first pass |
+| kids sprinkler | 176 | first pass |
+| bubble machine for kids | 214 | first pass |
+| summer bucket list for kids | 69 | first pass |
+| summer reading chart | 39 | first pass |
+| summer activity box for kids | 1 | first pass |
+| backyard camping for kids | 31 | first pass |
+| sand toys | 274 | first pass |
+| splash pad for toddlers | 144 | first pass |
+| summer survival kit for kids | 4 | first pass |
+
+## Sweep 577 (2026-12-16 07:31 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| water gun party | 50 | first pass |
+| summer birthday party | 150 | first pass |
+| last day of school gifts | 62 | first pass |
+| end of year class gifts | 91 | first pass |
+| summer teacher gifts | 47 | first pass |
+| kids summer journal | 24 | first pass |
+| cruise essentials list | 154 | first pass |
+| cruise lanyard | 260 | cruise lanyard for ship cards carnival, cruise lanyard luggage tag set family, cruise lanyard luggage tags, cruise lanyard pink purple, cruise lanyard princess, cruise lanyard retractable ncl, cruise lanyards new years |
+| magnetic hooks for cruise | 115 | metal magnetic hooks for cruise ships |
+| cruise outfit | 295 | cruise outfit white night, cruise outfits alternative, cruise outfits capri sets, petite cruise outfit |
+| girls trip | 377 | girls trip cups set of 6, girls trip flask set of 6, girls trip fund, girls trip heat transfer, girls trip matching shirts, girls trip road, girls trip window clings, girls trip wine cups |
+| girls trip gifts | 142 | — |

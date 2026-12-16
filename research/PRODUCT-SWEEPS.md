@@ -12833,3 +12833,37 @@
 | bunny gifts | 194 | bad bunny gifts for men, bunny gifts towels |
 | narwhal gifts | 16 | first pass |
 | penguin gifts | 201 | penguin gifts for christmas, penguin gifts for teacher, penguin gifts girl, penguin gifts plush, penguin gifts purple |
+
+## Sweep 756 (2026-12-16 17:47 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| hand lettering kit | 29 | first pass |
+| macrame kit for beginners | 34 | first pass |
+| needle felting kit for beginners | 141 | first pass |
+| paper quilling kit | 110 | first pass |
+| stained glass kit for beginners | 128 | first pass |
+| wood burning kit for beginners | 158 | first pass |
+| leather working kit | 209 | first pass |
+| bookbinding kit | 236 | first pass |
+| linocut kit | 155 | first pass |
+| block printing kit | 115 | first pass |
+| weaving loom kit | 178 | first pass |
+| punch needle kit for beginners | 279 | first pass |
+
+## Sweep 757 (2026-12-16 17:51 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| embroidery kit for beginners adults | 31 | first pass |
+| soap making kit for adults | 155 | first pass |
+| cat gifts for girls | 93 | cat gifts for girls 10, cat gifts for girls cheap |
+| dog gifts for kids | 84 | first pass |
+| octopus gifts | 95 | octopus gifts funny |
+| matcha whisk set | 321 | matcha whisk set bunny, matcha whisk set buucup, matcha whisk set girly, matcha whisk set japan original, matcha whisk set lotus, matcha whisk set mikasa, matcha whisk set no lead, matcha whisk set real bamboo |
+| coffee lover gifts | 128 | coffee lover gift set syrups, coffee lover gifts pour over, coffee lover gifts under $50 |
+| boba gifts | 105 | first pass |
+| latte art kit | 40 | first pass |
+| coffee bar accessories | 303 | coffee bar accessories antique, coffee bar accessories beans, coffee bar accessories cinnamon, coffee bar accessories highland cow, coffee bar accessories home decor, coffee bar accessories men, coffee bar accessories plant, coffee bar accessories sugar, coffee bar accessories trash can |
+| espresso accessories | 325 | espresso accessories and knock box, espresso accessories breville pro, espresso accessories cleaner, espresso accessories fellow, espresso accessories for breville barista, espresso accessories kit for ninja luxe cafe, espresso accessories marble, espresso accessories no plastic, espresso accessories pods, espresso accessories professional, espresso accessories sets 54, espresso accessories tamper kit |
+| pour over coffee set | 229 | pour over coffee set cup, pour over coffee set hand made, pour over coffee set kettle, pour over coffee set large |

@@ -9671,3 +9671,37 @@
 | moon gifts | 192 | first pass |
 | celestial gifts | 169 | celestial gifts christmas |
 | zodiac gifts | 135 | zodiac gift box one piece |
+
+## Sweep 570 (2026-12-16 07:07 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| phone crossbody strap | 199 | first pass |
+| phone charm strap | 247 | first pass |
+| magnetic phone wallet | 291 | first pass |
+| phone grip stand | 167 | first pass |
+| phone tripod with remote | 174 | first pass |
+| selfie light for phone | 106 | first pass |
+| phone holder for shower | 138 | first pass |
+| phone accessories for women | 69 | first pass |
+| phone accessories for teens | 34 | first pass |
+| phone case with card holder | 258 | first pass |
+| wireless charging station | 326 | first pass |
+| travel charger organizer | 88 | first pass |
+
+## Sweep 571 (2026-12-16 07:10 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cable organizer bag | 165 | first pass |
+| tech gifts for women | 81 | first pass |
+| tech gifts for teens | 72 | first pass |
+| tech gifts for dad | 73 | first pass |
+| gadget gifts for men | 125 | first pass |
+| cool gadgets 2027 | 8 | first pass |
+| tiktok gadgets | 98 | first pass |
+| smart gadgets for home | 72 | first pass |
+| cowgirl gifts | 116 | first pass |
+| western gifts | 218 | western gifts her, western gifts toddler |
+| coastal grandma | 231 | first pass |
+| cottagecore gifts | 50 | first pass |

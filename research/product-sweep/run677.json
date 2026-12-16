@@ -1,0 +1,75 @@
+{
+ "run": 677,
+ "rows": [
+  {
+   "seed": "hayride party",
+   "count": 11,
+   "new": []
+  },
+  {
+   "seed": "fall festival booth ideas",
+   "count": 32,
+   "new": []
+  },
+  {
+   "seed": "halloween party favors",
+   "count": 259,
+   "new": []
+  },
+  {
+   "seed": "day of the dead decorations",
+   "count": 165,
+   "new": []
+  },
+  {
+   "seed": "harvest party ideas",
+   "count": 133,
+   "new": []
+  },
+  {
+   "seed": "gifts for mail carrier",
+   "count": 46,
+   "new": []
+  },
+  {
+   "seed": "gifts for bus driver",
+   "count": 94,
+   "new": [
+    "gifts for bus driver aid"
+   ]
+  },
+  {
+   "seed": "gifts for pharmacist",
+   "count": 100,
+   "new": []
+  },
+  {
+   "seed": "gifts for realtors",
+   "count": 107,
+   "new": []
+  },
+  {
+   "seed": "employee appreciation gifts bulk",
+   "count": 158,
+   "new": [
+    "employee appreciation gifts bulk car diffuser",
+    "employee appreciation gifts bulk cards",
+    "employee appreciation gifts bulk mugs",
+    "employee appreciation gifts bulk set of 8",
+    "employee appreciation gifts bulk sticky notes"
+   ]
+  },
+  {
+   "seed": "gifts for clients christmas",
+   "count": 100,
+   "new": [
+    "gifts to get staff for christmas"
+   ]
+  },
+  {
+   "seed": "customer appreciation gifts",
+   "count": 77,
+   "new": []
+  }
+ ]
+}

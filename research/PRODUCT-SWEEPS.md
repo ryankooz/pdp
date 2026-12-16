@@ -11473,3 +11473,37 @@
 | hostess gift ideas | 196 | hostess gift ideas for christmas party |
 | gifts for hairstylist | 108 | — |
 | gifts for dental hygienist | 49 | first pass |
+
+## Sweep 676 (2026-12-16 13:07 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| thanksgiving centerpieces | 307 | first pass |
+| thankful tree | 249 | first pass |
+| gratitude jar | 217 | first pass |
+| thanksgiving games for family | 86 | first pass |
+| thanksgiving activities for kids | 173 | first pass |
+| thanksgiving place cards | 197 | first pass |
+| kids thanksgiving table | 91 | first pass |
+| fall wreath | 328 | first pass |
+| pumpkin decor | 311 | first pass |
+| fall candles | 296 | first pass |
+| fall throw blanket | 120 | first pass |
+| apple picking outfit | 82 | first pass |
+
+## Sweep 677 (2026-12-16 13:10 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| hayride party | 11 | first pass |
+| fall festival booth ideas | 32 | first pass |
+| halloween party favors | 259 | first pass |
+| day of the dead decorations | 165 | first pass |
+| harvest party ideas | 133 | first pass |
+| gifts for mail carrier | 46 | first pass |
+| gifts for bus driver | 94 | gifts for bus driver aid |
+| gifts for pharmacist | 100 | — |
+| gifts for realtors | 107 | first pass |
+| employee appreciation gifts bulk | 158 | employee appreciation gifts bulk car diffuser, employee appreciation gifts bulk cards, employee appreciation gifts bulk mugs, employee appreciation gifts bulk set of 8, employee appreciation gifts bulk sticky notes |
+| gifts for clients christmas | 100 | gifts to get staff for christmas |
+| customer appreciation gifts | 77 | first pass |

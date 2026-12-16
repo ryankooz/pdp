@@ -7903,3 +7903,37 @@
 | birthday party in a box | 72 | first pass |
 | milestone birthday sign | 62 | first pass |
 | analog | 358 | analog g shock watch, analog girls watch, analog hanging scale, analog kids clock, analog nvr, casio analog digital watch women |
+
+## Sweep 466 (2026-12-16 01:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| surprise party in a box | 21 | first pass |
+| care package for birthday | 38 | first pass |
+| birthday care package for her | 26 | first pass |
+| long distance birthday gift | 97 | first pass |
+| birthday box for best friend | 24 | first pass |
+| birthday in a box for adults | 44 | first pass |
+| send a birthday party | 35 | first pass |
+| quarantine birthday box | 0 | — |
+| virtual birthday party ideas | 13 | first pass |
+| birthday surprise for husband | 170 | first pass |
+| birthday surprise for wife | 135 | first pass |
+| birthday surprise ideas for boyfriend | 70 | first pass |
+
+## Sweep 467 (2026-12-16 01:19 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| birthday countdown calendar | 41 | first pass |
+| birthday week gifts | 34 | first pass |
+| birthday month gifts | 88 | first pass |
+| 21 days of birthday gifts | 11 | first pass |
+| 12 days of birthday gifts | 8 | first pass |
+| birthday letters from friends | 206 | first pass |
+| birthday memory jar | 26 | first pass |
+| birthday scrapbook | 168 | first pass |
+| birthday photo book | 129 | first pass |
+| birthday video gift | 72 | first pass |
+| birthday time capsule | 64 | first pass |
+| retro phone | 305 | retro phone clear, retro phone doc, retro phone gor android, retro phone guest book setup, retro phone lighting bundle, retro phone mount for wall, retro phone purse handset for iphone |

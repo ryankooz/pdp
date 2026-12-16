@@ -11677,3 +11677,37 @@
 | pick me up gifts | 66 | first pass |
 | valentines day gifts for boyfriend | 179 | first pass |
 | valentines gift basket for him | 41 | first pass |
+
+## Sweep 688 (2026-12-16 13:48 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| valentines gifts for him personalized | 18 | first pass |
+| valentines day gift basket for her | 10 | first pass |
+| valentines for kids class | 83 | first pass |
+| valentines cards for kids bulk | 5 | first pass |
+| valentines exchange gifts | 33 | first pass |
+| valentines party favors | 69 | first pass |
+| valentines day decorations | 292 | first pass |
+| valentine mailbox for school | 5 | first pass |
+| valentines day ideas for couples at home | 16 | first pass |
+| valentines date night box | 3 | first pass |
+| couples quiz game | 82 | first pass |
+| long distance valentines | 94 | first pass |
+
+## Sweep 689 (2026-12-16 13:51 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| valentines for grandkids | 37 | first pass |
+| valentines for dog | 168 | first pass |
+| valentines photo props | 51 | first pass |
+| heart balloon | 316 | first pass |
+| rose bear | 241 | first pass |
+| valentines for husband | 179 | first pass |
+| manly valentines gifts | 10 | first pass |
+| valentines gifts for men who have everything | 6 | first pass |
+| valentines day ideas for him | 182 | first pass |
+| valentines snack box | 31 | first pass |
+| couples valentines gifts | 131 | first pass |
+| first valentines day together | 126 | first pass |

@@ -10011,3 +10011,37 @@
 | grandkid sleepover activities | 1 | first pass |
 | grandparents gift basket | 21 | first pass |
 | grandma brag book | 24 | first pass |
+
+## Sweep 590 (2026-12-16 08:15 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| press on nails kit | 256 | first pass |
+| nail art kit | 302 | first pass |
+| lash clusters kit | 352 | first pass |
+| hair tools for women | 139 | first pass |
+| hair styling kit | 235 | first pass |
+| blowout brush | 302 | first pass |
+| bun maker | 279 | first pass |
+| hair accessories bulk | 134 | first pass |
+| makeup bag set | 290 | first pass |
+| makeup brush cleaner | 338 | first pass |
+| brow lamination kit | 284 | first pass |
+| teeth whitening kit | 291 | first pass |
+
+## Sweep 591 (2026-12-16 08:18 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| lip oil set | 210 | first pass |
+| lip gloss set | 315 | first pass |
+| perfume sampler set | 211 | first pass |
+| body spray gift set | 140 | first pass |
+| beauty gifts for teens | 53 | first pass |
+| vanity organizer | 323 | first pass |
+| prayer candle | 311 | prayer candle for men, prayer candle perpetual help, prayer candle plastic battery operated, prayer candle pop culture, prayer candle protection |
+| cross necklace | 332 | boys cross necklace ages 8-12 sterling silver, couples cross necklace set, cross necklace baseball, cross necklace blue, cross necklace chain for men, cross necklace etched sterling silver, cross necklace girls sterling silver, cross necklace heart, cross necklace hope, cross necklace iced out, cross necklace in silver, cross necklace set for men |
+| 50th anniversary gift | 224 | 50th anniversary gift for |
+| 50th birthday gift ideas | 192 | first pass |
+| 60th birthday gift ideas | 184 | first pass |
+| 70th birthday gift ideas | 164 | first pass |

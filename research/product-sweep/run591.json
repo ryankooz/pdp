@@ -1,0 +1,96 @@
+{
+ "run": 591,
+ "rows": [
+  {
+   "seed": "lip oil set",
+   "count": 210,
+   "new": []
+  },
+  {
+   "seed": "lip gloss set",
+   "count": 315,
+   "new": []
+  },
+  {
+   "seed": "perfume sampler set",
+   "count": 211,
+   "new": []
+  },
+  {
+   "seed": "body spray gift set",
+   "count": 140,
+   "new": []
+  },
+  {
+   "seed": "beauty gifts for teens",
+   "count": 53,
+   "new": []
+  },
+  {
+   "seed": "vanity organizer",
+   "count": 323,
+   "new": []
+  },
+  {
+   "seed": "prayer candle",
+   "count": 311,
+   "new": [
+    "prayer candle for men",
+    "prayer candle perpetual help",
+    "prayer candle plastic battery operated",
+    "prayer candle pop culture",
+    "prayer candle protection"
+   ]
+  },
+  {
+   "seed": "cross necklace",
+   "count": 332,
+   "new": [
+    "boys cross necklace ages 8-12 sterling silver",
+    "couples cross necklace set",
+    "cross necklace baseball",
+    "cross necklace blue",
+    "cross necklace chain for men",
+    "cross necklace etched sterling silver",
+    "cross necklace girls sterling silver",
+    "cross necklace heart",
+    "cross necklace hope",
+    "cross necklace iced out",
+    "cross necklace in silver",
+    "cross necklace set for men",
+    "cross necklace set for women",
+    "cross necklace tarnish free",
+    "cross necklace tarnish proof",
+    "cross necklace teen",
+    "cross necklace that holds ashes",
+    "cross necklace thick",
+    "cross necklace thick chain",
+    "cross necklace titanium",
+    "cross necklace turquoise",
+    "mens cross necklaces non tarnish"
+   ]
+  },
+  {
+   "seed": "50th anniversary gift",
+   "count": 224,
+   "new": [
+    "50th anniversary gift for"
+   ]
+  },
+  {
+   "seed": "50th birthday gift ideas",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "60th birthday gift ideas",
+   "count": 184,
+   "new": []
+  },
+  {
+   "seed": "70th birthday gift ideas",
+   "count": 164,
+   "new": []
+  }
+ ]
+}

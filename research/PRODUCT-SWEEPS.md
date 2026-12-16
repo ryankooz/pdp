@@ -8685,3 +8685,37 @@
 | long distance best friend | 206 | long distance best friend stuffed animal |
 | best friend birthday gift | 218 | best friend birthday gift card holder, best friend birthday gift funny |
 | gifts for best friend who has everything | 29 | first pass |
+
+## Sweep 512 (2026-12-16 03:52 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for gamers boyfriend | 53 | first pass |
+| gaming desk accessories | 190 | first pass |
+| retro gaming gifts | 26 | first pass |
+| board game lover gifts | 11 | first pass |
+| board game storage | 252 | first pass |
+| dice tray | 300 | first pass |
+| dnd gifts | 203 | first pass |
+| dungeon master gifts | 35 | first pass |
+| puzzle lover gifts | 17 | first pass |
+| puzzle board with drawers | 230 | first pass |
+| puzzle mat roll up | 132 | first pass |
+| jigsaw puzzle table | 250 | first pass |
+
+## Sweep 513 (2026-12-16 03:55 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| lego display case | 252 | first pass |
+| lego storage | 291 | first pass |
+| lego gifts for adults | 96 | first pass |
+| model kit for adults | 150 | first pass |
+| rubiks cube gifts | 35 | first pass |
+| chess set gift | 65 | first pass |
+| magic tricks kit | 69 | first pass |
+| escape room kit | 140 | first pass |
+| murder mystery party kit | 172 | first pass |
+| matching best friend | 260 | matching best friend bracelets gold, matching best friend gymnastics, matching best friend necklace silver and gold, matching best friend necklaces zodiac, matching best friend pajama pants, matching best friend pajamas kids, matching best friend ring, matching best friend socks, matching best friend things, matching best friends outfits |
+| friendship bracelet | 354 | friendship bracelet daughter, friendship bracelet embroidery thread kit, friendship bracelet for women friends, friendship bracelet glass beads, friendship bracelet hello kitty, friendship bracelet jewels, friendship bracelet string organizer, friendship bracelet weaving |
+| sister gifts | 367 | sister gifts artsy, sister gifts customized, sister gifts elephants, sister gifts lavender, sister gifts nice, sister gifts pajama, sister gifts pillow, sister gifts witchy, sister gifts with butterflies |

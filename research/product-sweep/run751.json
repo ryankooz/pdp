@@ -1,0 +1,67 @@
+{
+ "run": 751,
+ "rows": [
+  {
+   "seed": "pet first christmas ornament",
+   "count": 20,
+   "new": []
+  },
+  {
+   "seed": "grandkids ornament personalized",
+   "count": 12,
+   "new": []
+  },
+  {
+   "seed": "family ornament personalized",
+   "count": 189,
+   "new": []
+  },
+  {
+   "seed": "memorial christmas ornament",
+   "count": 195,
+   "new": []
+  },
+  {
+   "seed": "ornament display stand",
+   "count": 239,
+   "new": []
+  },
+  {
+   "seed": "ornament exchange ideas",
+   "count": 35,
+   "new": []
+  },
+  {
+   "seed": "christmas eve box filler",
+   "count": 81,
+   "new": []
+  },
+  {
+   "seed": "christmas morning traditions",
+   "count": 125,
+   "new": []
+  },
+  {
+   "seed": "elf arrival ideas",
+   "count": 118,
+   "new": []
+  },
+  {
+   "seed": "kindness elf",
+   "count": 51,
+   "new": []
+  },
+  {
+   "seed": "wedding planner gift",
+   "count": 48,
+   "new": [
+    "wedding planner gifts for bride"
+   ]
+  },
+  {
+   "seed": "gifts for bride from bridesmaids",
+   "count": 68,
+   "new": []
+  }
+ ]
+}

@@ -12731,3 +12731,37 @@
 | santa cam | 267 | first pass |
 | christmas countdown sign | 53 | first pass |
 | officiant gift | 98 | officiant gifts custom |
+
+## Sweep 750 (2026-12-16 17:27 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| nutcracker recital gifts | 6 | first pass |
+| ballet recital gifts | 29 | first pass |
+| dance recital bouquet | 45 | first pass |
+| recital gifts for girls | 36 | first pass |
+| ballerina gifts for girls | 38 | first pass |
+| christmas card display wall | 24 | first pass |
+| photo card holder | 299 | first pass |
+| holiday card display | 72 | first pass |
+| christmas photo ornament | 274 | first pass |
+| first christmas ornament baby | 220 | first pass |
+| our first christmas married ornament | 54 | first pass |
+| first christmas in new home ornament | 59 | first pass |
+
+## Sweep 751 (2026-12-16 17:30 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pet first christmas ornament | 20 | first pass |
+| grandkids ornament personalized | 12 | first pass |
+| family ornament personalized | 189 | first pass |
+| memorial christmas ornament | 195 | first pass |
+| ornament display stand | 239 | first pass |
+| ornament exchange ideas | 35 | first pass |
+| christmas eve box filler | 81 | first pass |
+| christmas morning traditions | 125 | first pass |
+| elf arrival ideas | 118 | first pass |
+| kindness elf | 51 | first pass |
+| wedding planner gift | 48 | wedding planner gifts for bride |
+| gifts for bride from bridesmaids | 68 | first pass |

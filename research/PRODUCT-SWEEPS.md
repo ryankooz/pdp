@@ -8923,3 +8923,37 @@
 | cold hands | 244 | cold hands cause |
 | always cold | 274 | always cold christmas gifts, always cold elf, always cold elf shirt, always cold hoodie for men |
 | feet always cold | 172 | first pass |
+
+## Sweep 526 (2026-12-16 04:39 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dorm room essentials | 271 | first pass |
+| dorm decor | 305 | first pass |
+| college move in | 196 | first pass |
+| dorm bedding twin xl | 50 | first pass |
+| dorm storage | 218 | first pass |
+| dorm room gifts | 56 | first pass |
+| college care package ideas | 79 | first pass |
+| graduation gift for her college | 13 | first pass |
+| graduation gift for him college | 49 | first pass |
+| med school graduation gift | 30 | first pass |
+| nursing school graduation gift | 37 | first pass |
+| law school graduation gift | 60 | first pass |
+
+## Sweep 527 (2026-12-16 04:42 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| phd graduation gift | 50 | first pass |
+| masters graduation gift | 80 | first pass |
+| senior year scrapbook | 27 | first pass |
+| high school graduation gift box | 12 | first pass |
+| ice scraper | 334 | ice scraper defrost, ice scraper disk, ice scraper electric rechargeable, ice scraper for semi truck, ice scraper girl, ice scraper gray, ice scraper heater, ice scraper in a glove, ice scraper knuckle, ice scraper mini, ice scraper only for car |
+| office gifts for | 293 | office gifts for daughter, office gifts for desk funny, office gifts for detectives, office gifts for direct reports, office gifts for directors, office gifts for dog lovers, office gifts for drummers, office gifts for husband from wife, office gifts for new employee, office gifts for new lawyers, office gifts for older women, office gifts for scientists |
+| desk gifts for | 265 | desk gifts for a mom, desk gifts for grandpa, desk gifts for me, desk gifts for men who have everything, desk gifts for son |
+| work from home gifts | 123 | super vip daily gifts work from home reviews, work from home gifts desk, work from home gifts fun |
+| home office essentials | 152 | home office essentials girly |
+| standing desk accessories | 106 | — |
+| under desk | 292 | putnen under desk elliptical machine for home, umay under desk elliptical machine, under desk bicycle peddler |
+| desk organizer | 319 | desk organizer kpop, desk organizer mail, desk organizer sets for women office, desk organizer teen boy, desk organizer with lamp, wooden desk organizer |

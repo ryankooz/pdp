@@ -12459,3 +12459,37 @@
 | stick on wall lights | 189 | — |
 | plug in pendant light | 285 | plug in pendant light multiple lights, plug in pendant light reading, plug in pendant light wood |
 | under cabinet lights rechargeable | 155 | under cabinet lights rechargeable 8, under cabinet lights rechargeable non motion, under cabinet lights rechargeable non motion sensor |
+
+## Sweep 734 (2026-12-16 16:30 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| laptop sleeve personalized | 24 | first pass |
+| charging station for multiple devices | 300 | first pass |
+| cable organizer | 320 | first pass |
+| mouse pad aesthetic | 51 | first pass |
+| webcam cover | 263 | first pass |
+| e reader cover | 85 | first pass |
+| e reader accessories | 47 | first pass |
+| e reader page turner | 60 | first pass |
+| book light rechargeable | 177 | first pass |
+| earbuds case cute | 38 | first pass |
+| watch band women | 221 | first pass |
+| smart watch charger stand | 37 | first pass |
+
+## Sweep 735 (2026-12-16 16:33 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| tech organizer pouch | 125 | first pass |
+| tech gifts for men | 186 | first pass |
+| desk gadgets | 249 | first pass |
+| desk cable management | 267 | first pass |
+| headphone stand | 320 | first pass |
+| picture light battery | 175 | picture light battery operated dimmable |
+| motion sensor closet light | 192 | first pass |
+| peel and stick backsplash | 316 | peel and stick backsplash border trim, peel and stick backsplash contact paper, peel and stick backsplash diamond plate, peel and stick backsplash girly, peel and stick backsplash ivory subway, peel and stick backsplash kitchen beige, peel and stick backsplash kitchen reddit, peel and stick backsplash lavender, peel and stick backsplash mediterranean, peel and stick backsplash outdoor, peel and stick backsplash target, subway tile peel and stick backsplash |
+| peel and stick wallpaper bedroom | 139 | — |
+| renter friendly lighting | 108 | first pass |
+| removable shelves | 190 | first pass |
+| cordless table lamp | 324 | cordless table lamp alexa, cordless table lamp brushed nickel, cordless table lamp country, cordless table lamp farmhouse style, cordless table lamp gothic, cordless table lamp green fabric shade, cordless table lamp night light, cordless table lamp rechargeable black, cordless table lamp tortoise shell, cordless table lamp touch light heyday, cordless table lamp with touch control |

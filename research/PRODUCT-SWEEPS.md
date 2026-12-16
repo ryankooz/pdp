@@ -9093,3 +9093,37 @@
 | memorial gift for | 263 | memorial gift for a loss of a brother, memorial gift for a son, memorial gift for friend who lost dad, memorial gift for husband passing, memorial gift for mom loss, memorial gift for parent loss, sympathy gift for man who lost mother |
 | memorial garden stone | 136 | dad memorial garden stone, memorial garden stone for cats |
 | memorial ornament | 308 | memorial ornament box, memorial ornament mo, memorial ornament nanny personalized, memorial ornament no picture, memorial ornament with picture frame, memorial ornament with title and name, memorial ornaments keepsake, memorial ornaments outdoor |
+
+## Sweep 536 (2026-12-16 05:13 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| teacher gifts bulk | 122 | first pass |
+| substitute teacher gifts | 23 | first pass |
+| student teacher gifts | 96 | first pass |
+| paraprofessional gifts | 56 | first pass |
+| teacher assistant gifts | 62 | first pass |
+| principal gifts | 207 | first pass |
+| school nurse gifts | 42 | first pass |
+| school secretary gifts | 29 | first pass |
+| cafeteria staff gifts | 19 | first pass |
+| custodian appreciation | 117 | first pass |
+| librarian gifts | 89 | first pass |
+| classroom gifts for students | 145 | first pass |
+
+## Sweep 537 (2026-12-16 05:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| end of year student gifts | 83 | first pass |
+| first day of school gifts for students | 87 | first pass |
+| back to school teacher gifts | 75 | first pass |
+| teacher survival kit | 162 | first pass |
+| teacher lanyard | 316 | first pass |
+| teacher bag | 331 | first pass |
+| teacher stamp personalized | 13 | first pass |
+| teacher name sign | 62 | first pass |
+| classroom decor 2027 | 4 | first pass |
+| cardinal gifts | 199 | cardinal gifts lunchbox for women, cardinal gifts not sympathy, cardinal gifts slippers |
+| urn for | 308 | urn for dog ashes pitbull, urn for grandfather, urn for large cat, urn for outdoor plant, urn for outside tree, urn for puppy ashes |
+| pet urn | 335 | pet urine absorber, pet urine odor eliminator tile floor cleaner, pet urine training spray, pet urn blue small, pet urn calico cat, pet urn name plate stick on, pet urn white |

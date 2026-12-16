@@ -1,0 +1,65 @@
+{
+ "run": 536,
+ "rows": [
+  {
+   "seed": "teacher gifts bulk",
+   "count": 122,
+   "new": []
+  },
+  {
+   "seed": "substitute teacher gifts",
+   "count": 23,
+   "new": []
+  },
+  {
+   "seed": "student teacher gifts",
+   "count": 96,
+   "new": []
+  },
+  {
+   "seed": "paraprofessional gifts",
+   "count": 56,
+   "new": []
+  },
+  {
+   "seed": "teacher assistant gifts",
+   "count": 62,
+   "new": []
+  },
+  {
+   "seed": "principal gifts",
+   "count": 207,
+   "new": []
+  },
+  {
+   "seed": "school nurse gifts",
+   "count": 42,
+   "new": []
+  },
+  {
+   "seed": "school secretary gifts",
+   "count": 29,
+   "new": []
+  },
+  {
+   "seed": "cafeteria staff gifts",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "custodian appreciation",
+   "count": 117,
+   "new": []
+  },
+  {
+   "seed": "librarian gifts",
+   "count": 89,
+   "new": []
+  },
+  {
+   "seed": "classroom gifts for students",
+   "count": 145,
+   "new": []
+  }
+ ]
+}

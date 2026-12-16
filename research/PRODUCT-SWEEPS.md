@@ -8821,3 +8821,37 @@
 | gifts for cowboy | 119 | gifts for cowboy ropers, gifts for cowboy teens |
 | gifts for trucker | 87 | first pass |
 | gifts for lineman | 55 | — |
+
+## Sweep 520 (2026-12-16 04:19 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| wedding party gifts bulk | 13 | first pass |
+| bridesmaid proposal box | 254 | first pass |
+| groomsmen gifts personalized | 20 | first pass |
+| ring bearer gift | 106 | first pass |
+| maid of honor gift | 180 | first pass |
+| mother of the bride gift | 187 | first pass |
+| father of the bride gift | 138 | first pass |
+| wedding emergency kit | 173 | first pass |
+| wedding day essentials | 55 | first pass |
+| wedding hangover kit | 36 | first pass |
+| something blue | 328 | first pass |
+| engagement gift for couple | 139 | first pass |
+
+## Sweep 521 (2026-12-16 04:22 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| just married sign | 183 | first pass |
+| honeymoon fund sign | 28 | first pass |
+| wedding photo booth props | 89 | first pass |
+| wedding sparklers | 211 | first pass |
+| gifts for plumber | 42 | first pass |
+| gifts for hvac tech | 23 | gifts for hvac technicians |
+| gifts for construction worker | 56 | — |
+| gifts for carpenter | 75 | first pass |
+| gifts for police officer | 121 | gifts for police officer retired, gifts for police officers wives |
+| hand warmers rechargeable | 368 | hand warmers rechargeable best rated, hand warmers rechargeable elegant, hand warmers rechargeable high quality, hand warmers rechargeable horse, hand warmers rechargeable kids cat, hand warmers rechargeable osmo, hand warmers rechargeable realtree, hand warmers rechargeable with clip, lee valley rechargeable hand warmers, portable hand warmers rechargeable for women |
+| heated jacket | 354 | heated jacket dual control zones, heated jacket electrician, heated jacket genovega, heated jacket gerbing, heated jacket girls 10-12, heated jacket gloves, heated jacket gor men, heated jacket gray, heated jacket green, heated jacket grey, heated jacket in pink, heated jacket men camo |
+| heated blanket | 346 | bedsure heated blanket king size, electric heated blankets, heated blanket bubble, heated blanket gift box, heated blanket minky, heated blankets, heated blankets and throws, heated blankets for adults, heated blankets full size, queen size heated blankets, wearable heated blankets, wearable heated blankets for women |

@@ -8787,3 +8787,37 @@
 | gifts for outdoorsy men | 86 | gifts for outdoorsy men clothes |
 | gifts for handyman | 83 | gifts for handymanklein |
 | gifts for mechanic | 183 | gifts for mechanic manager |
+
+## Sweep 518 (2026-12-16 04:12 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| car accessories for men | 230 | first pass |
+| car organizer front seat | 80 | first pass |
+| car phone mount | 346 | first pass |
+| car seat protector | 324 | first pass |
+| backseat organizer kids | 32 | first pass |
+| car tissue holder | 272 | first pass |
+| car hooks | 315 | first pass |
+| car coat hanger | 107 | first pass |
+| car mirror charm | 164 | first pass |
+| car vacuum cordless | 226 | first pass |
+| car detailing kit gift | 19 | first pass |
+| car wash kit | 281 | first pass |
+
+## Sweep 519 (2026-12-16 04:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| new car gift | 98 | first pass |
+| first car gift | 44 | first pass |
+| car keychain personalized | 20 | first pass |
+| license plate frame funny | 63 | first pass |
+| gifts for woodworker | 84 | gifts for woodworkers under 50 |
+| gifts for electrician | 88 | first pass |
+| gifts for welder | 63 | gifts for welder son, gifts for welding women |
+| gifts for farmer | 176 | first pass |
+| gifts for rancher | 54 | first pass |
+| gifts for cowboy | 119 | gifts for cowboy ropers, gifts for cowboy teens |
+| gifts for trucker | 87 | first pass |
+| gifts for lineman | 55 | — |

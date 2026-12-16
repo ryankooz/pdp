@@ -8277,3 +8277,37 @@
 | family recipe book | 180 | family recipe book blank large |
 | heirloom gift | 142 | first pass |
 | keepsake box for | 296 | keepsake box for grandpa, keepsake box for loss of husband, keepsake box for loss of mother, personalized keepsake box for men |
+
+## Sweep 488 (2026-12-16 02:31 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for teen girls 13-15 | 8 | first pass |
+| gifts for teen boys 13-15 | 6 | first pass |
+| gifts for tween girls | 303 | first pass |
+| stocking stuffers for teens | 323 | first pass |
+| led lights for bedroom | 336 | first pass |
+| sneakerhead gifts | 14 | first pass |
+| skincare fridge | 273 | first pass |
+| makeup kit for teens | 285 | first pass |
+| nail kit for girls | 150 | first pass |
+| claw clip set | 218 | first pass |
+| phone case and charm | 150 | first pass |
+| bag charm | 328 | first pass |
+
+## Sweep 489 (2026-12-16 02:34 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| keychain accessories | 308 | first pass |
+| stanley accessories | 318 | first pass |
+| water bottle stickers | 347 | first pass |
+| hoodie blanket | 334 | first pass |
+| heated blanket for teens | 33 | first pass |
+| bridal shower gift | 277 | bridal shower gift bag xl, bridal shower gift bags extra large, bridal shower gift bags for bride, bridal shower gift package, bridal shower gifts nearby, bridal shower gifts under 50, what is a bridal shower gift, what to spend on bridal shower gift |
+| bridal shower games | 279 | bridal shower games cherry, bridal shower games gingham |
+| bridal shower favors | 231 | first pass |
+| bachelorette party favors | 272 | bachelorette party favors chapstick, bachelorette party favors party of 8, bachelorette party favors set of 6 |
+| bachelorette party ideas | 199 | bachelorette party ideas jacksonville fl, bachelorette party ideas jamaica, bachelorette party ideas january, bachelorette party ideas jersey shore, bachelorette party ideas johannesburg, bachelorette party ideas new jersey, bachelorette party jeopardy ideas, hen party ideas jersey, hen party jenga ideas, joint bachelorette party ideas |
+| hen party | 208 | first pass |
+| bride gift from groom | 129 | first pass |

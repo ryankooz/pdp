@@ -9705,3 +9705,37 @@
 | western gifts | 218 | western gifts her, western gifts toddler |
 | coastal grandma | 231 | first pass |
 | cottagecore gifts | 50 | first pass |
+
+## Sweep 572 (2026-12-16 07:14 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| preppy gifts for teen girls | 7 | first pass |
+| western room decor | 210 | first pass |
+| granola girl gifts | 20 | first pass |
+| boho gifts for her | 13 | first pass |
+| vsco girl gifts | 1 | first pass |
+| cowboy party supplies | 123 | first pass |
+| rodeo birthday party | 118 | first pass |
+| disco cowgirl party | 72 | first pass |
+| space cowgirl bachelorette | 10 | first pass |
+| cowboy hat bar | 129 | first pass |
+| western baby shower | 199 | first pass |
+| first rodeo birthday | 186 | first pass |
+
+## Sweep 573 (2026-12-16 07:17 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| horse lover gifts for girls | 28 | first pass |
+| barn party decor | 36 | first pass |
+| western wedding decor | 81 | first pass |
+| dark academia gifts | 31 | first pass |
+| countdown to vacation | 122 | first pass |
+| vacation announcement | 155 | first pass |
+| surprise trip reveal | 87 | first pass |
+| disney trip surprise | 68 | first pass |
+| cruise gifts | 190 | cruise gifts pack |
+| cruise door decorations | 296 | cruise door decorations christian, cruise door decorations flamingo, cruise door decorations taylor swift, cruise door decorations turtle |
+| disney must haves | 114 | disney must haves men |
+| disney trip essentials | 84 | — |

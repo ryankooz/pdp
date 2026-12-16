@@ -10453,3 +10453,37 @@
 | sleepaway camp | 270 | sleepaway camp ii unhappy campers sandpiper pictures |
 | camp trunk | 226 | camo truck towel, camo truck trash can |
 | camp gifts | 197 | — |
+
+## Sweep 616 (2026-12-16 09:42 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| college dorm checklist | 91 | first pass |
+| dorm bedding set | 47 | first pass |
+| dorm shower caddy | 101 | first pass |
+| dorm room ideas for guys | 33 | first pass |
+| dorm room ideas for girls | 29 | first pass |
+| college bound gifts | 37 | first pass |
+| bed party ideas | 72 | first pass |
+| signing day gifts | 34 | first pass |
+| college send off party | 32 | first pass |
+| first year of college gifts | 9 | first pass |
+| sorority gifts | 178 | first pass |
+| big little reveal | 183 | first pass |
+
+## Sweep 617 (2026-12-16 09:45 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| big little basket | 101 | first pass |
+| sorority bid day | 116 | first pass |
+| fraternity gifts | 179 | first pass |
+| college roommate gifts | 13 | first pass |
+| camp name labels | 24 | first pass |
+| kids name labels | 164 | first pass |
+| clothing labels for kids | 66 | first pass |
+| school supplies | 368 | college school supplies essentials, school supplies expo, school supplies holder organizer bag, school supplies kit for college students, school supplies near, school supplies note books bulk clearance, school supplies ornament, school supplies white board |
+| back to school must haves | 31 | first pass |
+| first day of school | 307 | first day of school craft, first day of school diy sign, first day of school episodes for kids, first day of school flags, first day of school free printable, first day of school graphic novel, first day of school keychain, first day of school pre k, first day of school rhymes, first day of school rhymes for kindergarten, first day of school scrapbook stickers, first day of school sign in store |
+| first day of kindergarten | 210 | first day of kindergarten boy shirt, first day of kindergarten message from teacher, first day of kindergarten printables free pdf, first day of kindergarten worksheets, first day of school tips |
+| kindergarten gift | 179 | kindergarten gift boys |

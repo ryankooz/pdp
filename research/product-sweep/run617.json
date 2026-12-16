@@ -1,0 +1,99 @@
+{
+ "run": 617,
+ "rows": [
+  {
+   "seed": "big little basket",
+   "count": 101,
+   "new": []
+  },
+  {
+   "seed": "sorority bid day",
+   "count": 116,
+   "new": []
+  },
+  {
+   "seed": "fraternity gifts",
+   "count": 179,
+   "new": []
+  },
+  {
+   "seed": "college roommate gifts",
+   "count": 13,
+   "new": []
+  },
+  {
+   "seed": "camp name labels",
+   "count": 24,
+   "new": []
+  },
+  {
+   "seed": "kids name labels",
+   "count": 164,
+   "new": []
+  },
+  {
+   "seed": "clothing labels for kids",
+   "count": 66,
+   "new": []
+  },
+  {
+   "seed": "school supplies",
+   "count": 368,
+   "new": [
+    "college school supplies essentials",
+    "school supplies expo",
+    "school supplies holder organizer bag",
+    "school supplies kit for college students",
+    "school supplies near",
+    "school supplies note books bulk clearance",
+    "school supplies ornament",
+    "school supplies white board"
+   ]
+  },
+  {
+   "seed": "back to school must haves",
+   "count": 31,
+   "new": []
+  },
+  {
+   "seed": "first day of school",
+   "count": 307,
+   "new": [
+    "first day of school craft",
+    "first day of school diy sign",
+    "first day of school episodes for kids",
+    "first day of school flags",
+    "first day of school free printable",
+    "first day of school graphic novel",
+    "first day of school keychain",
+    "first day of school pre k",
+    "first day of school rhymes",
+    "first day of school rhymes for kindergarten",
+    "first day of school scrapbook stickers",
+    "first day of school sign in store",
+    "first day of school tiktok",
+    "first day of school tomorrow",
+    "first day of school worksheet",
+    "first day of school writing prompts high school"
+   ]
+  },
+  {
+   "seed": "first day of kindergarten",
+   "count": 210,
+   "new": [
+    "first day of kindergarten boy shirt",
+    "first day of kindergarten message from teacher",
+    "first day of kindergarten printables free pdf",
+    "first day of kindergarten worksheets",
+    "first day of school tips"
+   ]
+  },
+  {
+   "seed": "kindergarten gift",
+   "count": 179,
+   "new": [
+    "kindergarten gift boys"
+   ]
+  }
+ ]
+}

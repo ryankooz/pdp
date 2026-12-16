@@ -10385,3 +10385,37 @@
 | c section must haves | 27 | first pass |
 | broken arm must haves | 8 | first pass |
 | broken leg must haves | 11 | first pass |
+
+## Sweep 612 (2026-12-16 09:29 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| porch sign | 260 | first pass |
+| door hanger | 362 | first pass |
+| wreath for front door | 356 | first pass |
+| seasonal door decor | 59 | first pass |
+| interchangeable door sign | 94 | first pass |
+| welcome mat layered | 19 | first pass |
+| outdoor flag set | 16 | first pass |
+| house flag | 318 | first pass |
+| mailbox decor | 204 | first pass |
+| address sign | 290 | first pass |
+| garden stake | 318 | first pass |
+| yard sign custom | 113 | first pass |
+
+## Sweep 613 (2026-12-16 09:32 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| yard card rental | 23 | first pass |
+| birthday yard sign | 225 | first pass |
+| graduation yard sign | 173 | first pass |
+| it's a girl yard sign | 17 | first pass |
+| welcome home yard sign | 76 | first pass |
+| anniversary yard sign | 184 | first pass |
+| retirement yard sign | 20 | first pass |
+| lawn letters | 79 | first pass |
+| light up marquee letters | 79 | first pass |
+| photo booth props | 341 | first pass |
+| cast cover | 309 | — |
+| crutch accessories | 245 | crochet accessories for kids, crochet accessories horse, crochet accessories kit for adults, crochet accessories kit for kids, crochet accessories on the go, crochet accessories organizer case, crochet accessories personalized, crutch accessories pouch |

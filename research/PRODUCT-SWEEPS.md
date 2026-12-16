@@ -10249,3 +10249,37 @@
 | large piece puzzles | 187 | — |
 | simple tv remote | 88 | — |
 | easy to use | 338 | easy to use airbrush, easy to use glue dots, easy to use hand can opener, easy to use hard wax kit for at-home hair removal, easy to use jump rope, easy to use keychain, easy to use leaf blower for women, easy to use nebulizer, easy to use nutcracker, easy to use oral thermometer, easy to use outdoor timer for christmas lights, easy to use rollers |
+
+## Sweep 604 (2026-12-16 09:02 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pcs gifts | 73 | first pass |
+| pcs move essentials | 0 | — |
+| military homecoming | 128 | first pass |
+| homecoming sign | 157 | first pass |
+| deployment gifts for wife | 18 | first pass |
+| deployment gifts for husband | 11 | first pass |
+| military dad gifts | 10 | first pass |
+| navy mom gifts | 9 | first pass |
+| army mom gifts | 10 | first pass |
+| air force mom gifts | 4 | first pass |
+| marine mom gifts | 7 | first pass |
+| boot camp graduation gifts | 28 | first pass |
+
+## Sweep 605 (2026-12-16 09:05 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| military promotion gifts | 22 | first pass |
+| reenlistment gifts | 10 | first pass |
+| military family gifts | 10 | first pass |
+| veteran gifts for men | 35 | first pass |
+| challenge coin display | 274 | first pass |
+| for seniors | 222 | for seniors at home walker accessories, seniors in high school are how old |
+| elderly must haves | 50 | first pass |
+| remote control holder | 313 | remote control holder attachment, remote control holder dark blue, remote control holder in brown, remote control holder man cave, remote control holder retro, remote control holder roku, remote control holder rubber, remote control holder sticky, remote control holder to put on bed |
+| remote caddy | 268 | remote caddy with charger |
+| couch arm tray | 285 | couch arm tray angled, couch arm tray caddy, couch arm tray foldable, couch arm tray for thin arms, couch arm tray gold, couch arm tray with cupholder |
+| couch cup holder | 256 | couch cup holder back, couch cup holder bed, couch cup holder bed caddy, couch cup holder behind couch, couch cup holder beige, couch cup holder blue, couch cup holder extender tray, couch cup holder gaming, couch cup holder with pockets, couch cup holder with tray and dual sided storage, silicone couch cup holder |
+| sofa arm table | 205 | first pass |

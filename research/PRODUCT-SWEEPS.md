@@ -7699,3 +7699,37 @@
 | birthday money gift ideas | 48 | first pass |
 | cash gift box | 217 | first pass |
 | kids watch | 330 | kids watch age 5, kids watch boys digital, kids watch durable, kids watch horse, kids watch nice, kids watch old money, kids watch outdoors, pink kids watch for girl, timex kids watch digital |
+
+## Sweep 454 (2026-12-16 00:35 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| graduation stole personalized | 52 | first pass |
+| graduation gift box | 138 | first pass |
+| senior gifts for high school | 90 | first pass |
+| senior year gifts | 35 | first pass |
+| college acceptance gifts | 23 | first pass |
+| college decision day | 125 | first pass |
+| dorm gift basket | 13 | first pass |
+| masters degree graduation gifts | 40 | first pass |
+| 5th grade graduation gifts | 48 | first pass |
+| graduation cap decoration | 244 | first pass |
+| graduation photo props | 105 | first pass |
+| graduation sign 2027 | 6 | first pass |
+
+## Sweep 455 (2026-12-16 00:39 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| class of 2027 gifts | 29 | first pass |
+| class of 2027 shirts | 49 | first pass |
+| senior mom gifts | 40 | first pass |
+| graduation keepsake | 223 | first pass |
+| graduation shadow box | 102 | first pass |
+| graduation tassel holder | 22 | first pass |
+| kids headphones | 324 | kids headphones age 5-8, kids headphones c port, kids headphones cat, kids headphones character, kids headphones comfortable, kids headphones cord, kids headphones cord and bluetooth, kids headphones earbuds with cord, kids headphones good sound quality, kids headphones ipad a16, kids headphones kids headphones kids headphones, kids headphones long cord |
+| kids tablet case | 203 | kids tablet case for ipad a16, kids tablet case samsung a11 |
+| kids alarm clock | 304 | kids alarm clock cheap, kids alarm clock design, kids alarm clock ready to rise, kids alarm clock sonic, kids alarm clock task list, kids alarm clock to pee with no snooze easy turn off, kids alarm clock with weather and date |
+| kids water bottle | 337 | kids water bottle adapter, kids water bottle easy open, kids water bottle football, kids water bottle grosmimi, kids water bottle harry potter, kids water bottle purple, owala kids water bottle black |
+| kids lunch box | 334 | kids lunch box adidas, kids lunch box individual containers, kids lunch box multi pack, kids lunch box name labels, kids lunch box pack, kids lunch box pikachu with strap, kids lunch box sandwich container |
+| kids backpack | 343 | kids backpack and water bottle sets, kids backpack blue, kids backpack cars, kids backpack deuter, kids backpack girls disney, kids backpack girls with lunchbox, kids backpack harness with leash, kids backpack holder for wall, kids backpack in wheels, kids backpack insert, kids backpack new, kids backpack organized compartments |

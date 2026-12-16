@@ -10419,3 +10419,37 @@
 | photo booth props | 341 | first pass |
 | cast cover | 309 | — |
 | crutch accessories | 245 | crochet accessories for kids, crochet accessories horse, crochet accessories kit for adults, crochet accessories kit for kids, crochet accessories on the go, crochet accessories organizer case, crochet accessories personalized, crutch accessories pouch |
+
+## Sweep 614 (2026-12-16 09:36 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gender reveal party supplies | 104 | first pass |
+| pregnancy announcement to grandparents | 88 | first pass |
+| baby shower gifts for mom | 142 | first pass |
+| gender neutral baby shower | 215 | first pass |
+| baby shower prizes | 260 | first pass |
+| twins baby shower | 137 | first pass |
+| second baby gifts | 201 | first pass |
+| push present ideas | 130 | first pass |
+| welcome baby basket | 58 | first pass |
+| knee scooter accessories | 46 | first pass |
+| sling for arm | 214 | sling for arm baby |
+| boot cover | 345 | boot cover heels |
+
+## Sweep 615 (2026-12-16 09:39 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| leg rest | 275 | leg rest on the plane, leg rest pedicure |
+| wedge pillow | 320 | bedluxe wedge pillow set for after surgery, wedge pillow breast augmentation recovery, wedge pillow gor bed, wedge pillow recommendations reddit, wedge pillow set for after breast surgery, wedge pillow set for after surgery leg, wedge pillow side sleep |
+| ice pack | 326 | ice pack covers disposable, ice pack kids boo boo, ice pack kids lunch, ice pack kit, ice pack large for back, ice pack medicine travel, ice pack neck and back, ice pack nose surgery, ice pack old fashioned, ice pack organizer, ice pack tonsillectomy, ice pack travel case for medication |
+| hot cold pack | 230 | hot cold pack animal |
+| heating pad | 347 | dog heating pad indoor, heating pad burns on stomach, heating pad gloves for hands, heating pad leopard print, heating pad removable washable cover, heating pad teen girls |
+| neck pillow | 346 | neck pillow eye mask airplane, neck pillow gamer, neck pillow kids car seat, neck pillow korean, neck pillow minecraft, neck pillow recliner chair, travel neck pillow kids 8-14 boys |
+| summer camp | 337 | summer camp boston, summer camp chair, summer camp expo, summer camp jobs in california, summer camp ornament 2026, summer camp scrapbook stickers, summer camp shirts - walden fencing scout club shirt, summer camp theme, summer camp themed decorations |
+| summer camp packing list | 68 | first pass |
+| summer camp care package | 17 | first pass |
+| sleepaway camp | 270 | sleepaway camp ii unhappy campers sandpiper pictures |
+| camp trunk | 226 | camo truck towel, camo truck trash can |
+| camp gifts | 197 | — |

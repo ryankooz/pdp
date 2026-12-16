@@ -1,0 +1,73 @@
+{
+ "run": 611,
+ "rows": [
+  {
+   "seed": "toddler gifts 2 year old",
+   "count": 71,
+   "new": []
+  },
+  {
+   "seed": "toddler gifts 3 year old",
+   "count": 77,
+   "new": []
+  },
+  {
+   "seed": "gifts for 4 year old girl",
+   "count": 316,
+   "new": []
+  },
+  {
+   "seed": "gifts for 5 year old boy",
+   "count": 353,
+   "new": []
+  },
+  {
+   "seed": "after knee replacement must haves",
+   "count": 14,
+   "new": []
+  },
+  {
+   "seed": "after surgery must haves",
+   "count": 55,
+   "new": []
+  },
+  {
+   "seed": "recovery must haves",
+   "count": 115,
+   "new": []
+  },
+  {
+   "seed": "post surgery pillow",
+   "count": 198,
+   "new": [
+    "post heart surgery chest pillow",
+    "post surgery pillow face down",
+    "post surgery pillow shoulder"
+   ]
+  },
+  {
+   "seed": "mastectomy pillow",
+   "count": 201,
+   "new": [
+    "mastectomy pillow post surgery chest seat belt shoulder straps",
+    "mastectomy pillow red",
+    "mastectomy pillows for women"
+   ]
+  },
+  {
+   "seed": "c section must haves",
+   "count": 27,
+   "new": []
+  },
+  {
+   "seed": "broken arm must haves",
+   "count": 8,
+   "new": []
+  },
+  {
+   "seed": "broken leg must haves",
+   "count": 11,
+   "new": []
+  }
+ ]
+}

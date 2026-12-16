@@ -11881,3 +11881,37 @@
 | wall calendar personalized | 33 | first pass |
 | dog grooming kit at home | 24 | first pass |
 | dog nail grinder | 299 | dog nail grinder for dark nails |
+
+## Sweep 700 (2026-12-16 14:29 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| art storage for kids | 70 | first pass |
+| kids artwork display | 111 | first pass |
+| art portfolio for kids | 28 | first pass |
+| report card keepsake | 2 | first pass |
+| kids keepsake box | 166 | first pass |
+| memory box for kids | 66 | first pass |
+| keepsake box personalized | 93 | first pass |
+| hospital bracelet keepsake | 13 | first pass |
+| baby teeth holder | 44 | first pass |
+| first curl keepsake | 18 | first pass |
+| umbilical cord keepsake | 55 | first pass |
+| baby hand cast kit | 40 | first pass |
+
+## Sweep 701 (2026-12-16 14:32 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| couple hand casting kit | 34 | first pass |
+| family hand casting kit | 52 | first pass |
+| pet paw print kit | 127 | first pass |
+| clay ornament kit | 82 | first pass |
+| 3d hand mold | 153 | first pass |
+| baby shoe keepsake | 39 | first pass |
+| baby clothes memory quilt | 23 | first pass |
+| memory bear from clothes | 52 | first pass |
+| t shirt quilt kit | 31 | first pass |
+| shadow box for baby | 60 | first pass |
+| newborn keepsake frame | 19 | first pass |
+| deshedding glove | 51 | first pass |

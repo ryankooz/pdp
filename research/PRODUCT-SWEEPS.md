@@ -11371,3 +11371,37 @@
 | 40th birthday gifts for him | 173 | first pass |
 | 60th birthday gifts | 201 | first pass |
 | 70th birthday gifts | 213 | first pass |
+
+## Sweep 670 (2026-12-16 12:45 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pinning ceremony gifts | 32 | first pass |
+| white coat ceremony gifts | 80 | first pass |
+| capping ceremony | 140 | first pass |
+| nursing pinning ceremony decorations | 6 | first pass |
+| match day gifts | 66 | first pass |
+| bar exam gifts | 18 | first pass |
+| cpa exam gifts | 5 | first pass |
+| board exam gifts | 18 | first pass |
+| nclex gifts | 10 | first pass |
+| graduation sash | 315 | first pass |
+| graduation candy lei | 42 | first pass |
+| graduation centerpieces | 212 | first pass |
+
+## Sweep 671 (2026-12-16 12:48 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| graduation card box | 126 | first pass |
+| graduation guest book | 83 | first pass |
+| graduation balloon | 258 | first pass |
+| high school graduation gifts for boys | 155 | first pass |
+| college graduation gifts for her | 51 | first pass |
+| birthday countdown for adults | 44 | first pass |
+| open when birthday | 123 | first pass |
+| amazon must haves 2027 | 0 | — |
+| viral gadgets | 130 | first pass |
+| gadgets for women | 246 | fun gadgets for women |
+| home must haves | 218 | first pass |
+| apartment must haves | 129 | apartment must haves lighting |

@@ -1,0 +1,65 @@
+{
+ "run": 670,
+ "rows": [
+  {
+   "seed": "pinning ceremony gifts",
+   "count": 32,
+   "new": []
+  },
+  {
+   "seed": "white coat ceremony gifts",
+   "count": 80,
+   "new": []
+  },
+  {
+   "seed": "capping ceremony",
+   "count": 140,
+   "new": []
+  },
+  {
+   "seed": "nursing pinning ceremony decorations",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "match day gifts",
+   "count": 66,
+   "new": []
+  },
+  {
+   "seed": "bar exam gifts",
+   "count": 18,
+   "new": []
+  },
+  {
+   "seed": "cpa exam gifts",
+   "count": 5,
+   "new": []
+  },
+  {
+   "seed": "board exam gifts",
+   "count": 18,
+   "new": []
+  },
+  {
+   "seed": "nclex gifts",
+   "count": 10,
+   "new": []
+  },
+  {
+   "seed": "graduation sash",
+   "count": 315,
+   "new": []
+  },
+  {
+   "seed": "graduation candy lei",
+   "count": 42,
+   "new": []
+  },
+  {
+   "seed": "graduation centerpieces",
+   "count": 212,
+   "new": []
+  }
+ ]
+}

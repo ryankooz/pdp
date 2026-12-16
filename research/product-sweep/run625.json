@@ -1,0 +1,69 @@
+{
+ "run": 625,
+ "rows": [
+  {
+   "seed": "phd graduation gifts",
+   "count": 64,
+   "new": []
+  },
+  {
+   "seed": "law school graduation gifts",
+   "count": 48,
+   "new": []
+  },
+  {
+   "seed": "nursing school graduation gifts",
+   "count": 32,
+   "new": []
+  },
+  {
+   "seed": "medical school graduation gifts",
+   "count": 28,
+   "new": []
+  },
+  {
+   "seed": "police academy graduation gifts",
+   "count": 31,
+   "new": []
+  },
+  {
+   "seed": "military graduation gifts",
+   "count": 29,
+   "new": []
+  },
+  {
+   "seed": "money gift ideas",
+   "count": 188,
+   "new": [
+    "creative money gift ideas"
+   ]
+  },
+  {
+   "seed": "money cake",
+   "count": 247,
+   "new": [
+    "money cake gift box kit"
+   ]
+  },
+  {
+   "seed": "money box pull out",
+   "count": 38,
+   "new": []
+  },
+  {
+   "seed": "creative ways to give money",
+   "count": 158,
+   "new": []
+  },
+  {
+   "seed": "cash gift ideas",
+   "count": 182,
+   "new": []
+  },
+  {
+   "seed": "birthday money ideas",
+   "count": 82,
+   "new": []
+  }
+ ]
+}

@@ -10589,3 +10589,37 @@
 | grad party decorations | 203 | first pass |
 | graduation memory book | 38 | first pass |
 | 8th grade graduation gifts | 98 | first pass |
+
+## Sweep 624 (2026-12-16 10:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| hobby gifts for women | 52 | first pass |
+| gifts for sewers | 108 | first pass |
+| gifts for journalers | 18 | first pass |
+| gifts for gardeners women | 32 | first pass |
+| gifts for bird lovers | 124 | first pass |
+| gifts for book club | 107 | first pass |
+| gifts for crossword lovers | 26 | first pass |
+| gifts for candle lovers | 16 | first pass |
+| gifts for wine lovers non alcohol | 0 | — |
+| gifts for travelers women | 57 | first pass |
+| gifts for teachers retiring | 65 | first pass |
+| masters graduation gifts | 68 | first pass |
+
+## Sweep 625 (2026-12-16 10:13 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| phd graduation gifts | 64 | first pass |
+| law school graduation gifts | 48 | first pass |
+| nursing school graduation gifts | 32 | first pass |
+| medical school graduation gifts | 28 | first pass |
+| police academy graduation gifts | 31 | first pass |
+| military graduation gifts | 29 | first pass |
+| money gift ideas | 188 | creative money gift ideas |
+| money cake | 247 | money cake gift box kit |
+| money box pull out | 38 | first pass |
+| creative ways to give money | 158 | — |
+| cash gift ideas | 182 | first pass |
+| birthday money ideas | 82 | first pass |

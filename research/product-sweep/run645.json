@@ -1,0 +1,67 @@
+{
+ "run": 645,
+ "rows": [
+  {
+   "seed": "patriotic dog bandana",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "usa party decorations",
+   "count": 35,
+   "new": []
+  },
+  {
+   "seed": "bbq party decorations",
+   "count": 76,
+   "new": []
+  },
+  {
+   "seed": "summer party favors",
+   "count": 72,
+   "new": []
+  },
+  {
+   "seed": "outdoor movie night",
+   "count": 242,
+   "new": []
+  },
+  {
+   "seed": "lawn games",
+   "count": 235,
+   "new": []
+  },
+  {
+   "seed": "cornhole bags",
+   "count": 196,
+   "new": []
+  },
+  {
+   "seed": "mom must haves",
+   "count": 125,
+   "new": [
+    "mom must haves for kitchen"
+   ]
+  },
+  {
+   "seed": "toddler mom must haves",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "mom bag essentials",
+   "count": 57,
+   "new": []
+  },
+  {
+   "seed": "car organizer for moms",
+   "count": 59,
+   "new": []
+  },
+  {
+   "seed": "mom car essentials",
+   "count": 22,
+   "new": []
+  }
+ ]
+}

@@ -10929,3 +10929,37 @@
 | gifts for stay at home moms to relax | 1 | first pass |
 | mom survival kit | 82 | — |
 | tired mom gifts | 12 | first pass |
+
+## Sweep 644 (2026-12-16 11:17 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| july 4th party supplies | 18 | first pass |
+| 4th of july gifts | 79 | first pass |
+| patriotic decor | 212 | first pass |
+| america 250 gifts | 44 | first pass |
+| america 250 decorations | 69 | first pass |
+| labor day sale ideas | 14 | first pass |
+| flag day gifts | 31 | first pass |
+| fireworks safety kit | 26 | first pass |
+| glow sticks bulk | 164 | first pass |
+| sparkler alternatives | 22 | first pass |
+| red white and blue party favors | 14 | first pass |
+| patriotic wreath | 202 | first pass |
+
+## Sweep 645 (2026-12-16 11:20 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| patriotic dog bandana | 16 | first pass |
+| usa party decorations | 35 | first pass |
+| bbq party decorations | 76 | first pass |
+| summer party favors | 72 | first pass |
+| outdoor movie night | 242 | first pass |
+| lawn games | 235 | first pass |
+| cornhole bags | 196 | first pass |
+| mom must haves | 125 | mom must haves for kitchen |
+| toddler mom must haves | 6 | first pass |
+| mom bag essentials | 57 | first pass |
+| car organizer for moms | 59 | first pass |
+| mom car essentials | 22 | first pass |

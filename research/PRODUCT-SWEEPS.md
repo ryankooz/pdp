@@ -11303,3 +11303,37 @@
 | leprechaun gifts for kids | 16 | first pass |
 | tooth fairy kit | 115 | first pass |
 | tooth fairy gifts | 169 | tooth fairy gifts for dental hygienist |
+
+## Sweep 666 (2026-12-16 12:31 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| montessori toys 1 year old | 135 | first pass |
+| learning tower | 256 | first pass |
+| toddler activity table | 263 | first pass |
+| toddler art supplies | 170 | first pass |
+| mess free coloring | 263 | first pass |
+| toddler puzzles | 330 | first pass |
+| toddler backpack | 329 | first pass |
+| toddler travel toys | 158 | first pass |
+| toddler bath toys | 299 | first pass |
+| toddler books personalized | 24 | first pass |
+| toddler halloween costume | 268 | first pass |
+| first christmas toddler | 45 | first pass |
+
+## Sweep 667 (2026-12-16 12:35 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| easter bunny visit kit | 0 | — |
+| elf on the shelf alternative | 54 | first pass |
+| 100th day of school gifts | 11 | first pass |
+| first lost tooth | 119 | first pass |
+| kindness elves | 51 | first pass |
+| birthday fairy | 204 | first pass |
+| santa key | 229 | santa key for no chimney houses large |
+| north pole breakfast | 72 | first pass |
+| car accessories for women | 357 | car accessories for girls, car accessories for kia, car accessories for kia carens, car accessories for kia carens clavis, car accessories for kia seltos, car accessories for kia seltos 2026, car accessories for kia sonet, car accessories for kia sportage, car accessories for kids, car accessories for kids back seat, car accessories for kwid, car accessories for women arm rest |
+| first car gifts | 45 | first pass |
+| 16th birthday gifts | 201 | 16th birthday gift ideas for niece, 16th birthday gifts for boys from aunt, 16th birthday gifts for girls from aunt, 16th birthday gifts girls, 16th birthday ideas las vegas, 16th birthday ideas liverpool, 16th birthday ideas london, 16th birthday ideas london for girl, 16th birthday letter ideas, 16th birthday letterbox gifts, 16th birthday list ideas, 16th birthday lunch ideas |
+| car seat gap filler | 303 | car back seat gap filler inflatable, car seat gap filler large, car seat gap filler light up, car seat gap filler rav4 2022 |

@@ -11609,3 +11609,37 @@
 | employee appreciation day | 199 | first pass |
 | affirmation jar | 112 | affirmation jar animal, affirmation jar for daughter, affirmation jar for moms, affirmation jars diy |
 | affirmation cards | 292 | affirmation cards bilingual spanish english, affirmation cards black |
+
+## Sweep 684 (2026-12-16 13:34 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| stocking stuffers for toddlers | 256 | first pass |
+| stocking stuffers under 10 | 185 | first pass |
+| stocking stuffers for dogs | 68 | first pass |
+| stocking stuffers for coworkers | 250 | first pass |
+| personalized stocking | 332 | first pass |
+| stocking holder | 320 | first pass |
+| christmas pajamas family | 283 | first pass |
+| christmas morning tradition | 129 | first pass |
+| christmas eve tradition | 167 | first pass |
+| santa letter | 340 | first pass |
+| letter from santa personalized | 27 | first pass |
+| santa sack personalized | 31 | first pass |
+
+## Sweep 685 (2026-12-16 13:38 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| reindeer food | 281 | first pass |
+| nice list certificate | 97 | first pass |
+| elf door | 284 | first pass |
+| christmas jammies box | 11 | first pass |
+| christmas book basket | 38 | first pass |
+| tree collar | 350 | first pass |
+| ornament storage | 303 | first pass |
+| self love gifts | 45 | first pass |
+| self care gifts for her | 80 | first pass |
+| galentines day ideas | 159 | first pass |
+| best friend gift box | 57 | first pass |
+| just because gifts | 134 | first pass |

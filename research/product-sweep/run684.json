@@ -1,0 +1,65 @@
+{
+ "run": 684,
+ "rows": [
+  {
+   "seed": "stocking stuffers for toddlers",
+   "count": 256,
+   "new": []
+  },
+  {
+   "seed": "stocking stuffers under 10",
+   "count": 185,
+   "new": []
+  },
+  {
+   "seed": "stocking stuffers for dogs",
+   "count": 68,
+   "new": []
+  },
+  {
+   "seed": "stocking stuffers for coworkers",
+   "count": 250,
+   "new": []
+  },
+  {
+   "seed": "personalized stocking",
+   "count": 332,
+   "new": []
+  },
+  {
+   "seed": "stocking holder",
+   "count": 320,
+   "new": []
+  },
+  {
+   "seed": "christmas pajamas family",
+   "count": 283,
+   "new": []
+  },
+  {
+   "seed": "christmas morning tradition",
+   "count": 129,
+   "new": []
+  },
+  {
+   "seed": "christmas eve tradition",
+   "count": 167,
+   "new": []
+  },
+  {
+   "seed": "santa letter",
+   "count": 340,
+   "new": []
+  },
+  {
+   "seed": "letter from santa personalized",
+   "count": 27,
+   "new": []
+  },
+  {
+   "seed": "santa sack personalized",
+   "count": 31,
+   "new": []
+  }
+ ]
+}

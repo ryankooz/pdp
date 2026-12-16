@@ -11541,3 +11541,37 @@
 | gifts for staff | 272 | gifts for staff appreciation from boss, gifts for staff christmas men and women, gifts for staff notebook |
 | coworker gifts bulk | 109 | coworker gifts bulk christmas desk accessories, coworker gifts bulk finny, coworker gifts bulk for 20, coworker gifts bulk hand sanitizer, coworker gifts bulk healthcare christmas |
 | team gifts | 274 | team gift set of 4, team gifts administrators, team gifts christmas bulk, team gifts christmas set of 4, team gifts hand cream, team gifts in bulk 25 |
+
+## Sweep 680 (2026-12-16 13:21 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| winter gifts for her | 22 | first pass |
+| winter self care kit | 8 | first pass |
+| cozy gift basket | 119 | first pass |
+| snow day kit | 26 | first pass |
+| sledding gifts | 20 | first pass |
+| ice skating gifts | 59 | first pass |
+| hot cocoa bar kit | 55 | first pass |
+| winter wedding favors | 26 | first pass |
+| winter birthday party | 199 | first pass |
+| winter onederland | 344 | first pass |
+| snowflake decorations | 324 | first pass |
+| winter porch decor | 102 | first pass |
+
+## Sweep 681 (2026-12-16 13:24 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cabin decor | 308 | first pass |
+| lodge decor | 211 | first pass |
+| cozy reading nook | 183 | first pass |
+| electric throw blanket | 349 | first pass |
+| weighted blanket for kids | 260 | first pass |
+| emotional support pickle | 195 | first pass |
+| emotional support gifts | 57 | emotional support gifts for employees |
+| crochet emotional support | 240 | crochet emotional support goat, crochet emotional support grim reaper |
+| positive potato | 314 | positive potato enamel pin, positive potato gift bulk, positive potato graduation 2027 |
+| pocket hug | 325 | pocket hug free printable, pocket hug gift card set, pocket hug octopus, pocket hug plush keepsake tin tiny comfort gift |
+| desk buddy | 287 | desk buddies nurse, desk buddy middle finger, desk buddy pc, desk buddy small robot, desk buddy snoopy with middle finger |
+| worry pet | 128 | — |

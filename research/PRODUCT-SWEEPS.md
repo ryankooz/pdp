@@ -10521,3 +10521,37 @@
 | 100th day of school | 269 | 100th day of school dtf |
 | teacher first day | 146 | first pass |
 | classroom must haves | 235 | classroom must haves manipulatives, classroom must haves pastel colors |
+
+## Sweep 620 (2026-12-16 09:56 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| halloween costume ideas 2027 | 4 | first pass |
+| couples halloween costumes | 331 | first pass |
+| baby halloween costume | 326 | first pass |
+| group halloween costumes | 207 | first pass |
+| halloween party favors kids | 33 | first pass |
+| non candy halloween treats | 56 | first pass |
+| teal pumpkin treats | 29 | first pass |
+| halloween classroom party | 99 | first pass |
+| halloween teacher gifts | 39 | first pass |
+| halloween countdown | 192 | first pass |
+| halloween porch decor | 197 | first pass |
+| halloween tablescape | 97 | first pass |
+
+## Sweep 621 (2026-12-16 09:59 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| fall decor 2027 | 2 | first pass |
+| pumpkin decorating kit | 213 | first pass |
+| fall bucket list | 85 | first pass |
+| fall gift basket | 88 | first pass |
+| new teacher gifts | 43 | — |
+| high school graduation gifts | 195 | first pass |
+| college graduation gifts | 184 | first pass |
+| graduation money holder | 87 | first pass |
+| graduation lei | 272 | graduation lei blue and silver, graduation lei for nursing, graduation lei red and gold, graduation lei ribbon flowers |
+| graduation stole | 346 | graduation stole doctor, graduation stole for nurses, graduation stole healthcare, graduation stole law, graduation stole mexico usa, graduation stole nepal and usa, graduation stole red and white, graduation stole shadowbox frame, graduation stole sociology, graduation stole tassel, graduation stole teaching, graduation stole to decorate |
+| graduation cap topper | 286 | graduation cap topper christian to god be the glory, graduation cap topper proverbs |
+| graduation party ideas | 198 | first pass |

@@ -12187,3 +12187,37 @@
 | clean girl aesthetic gifts | 16 | first pass |
 | coastal granddaughter | 145 | first pass |
 | beachy room decor | 180 | first pass |
+
+## Sweep 718 (2026-12-16 15:33 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| coastal decor | 297 | first pass |
+| beach house decor | 220 | first pass |
+| mountain house decor | 37 | first pass |
+| farmhouse decor | 336 | first pass |
+| boho bedroom | 294 | first pass |
+| japandi decor | 201 | first pass |
+| mid century modern decor | 304 | first pass |
+| maximalist decor | 232 | first pass |
+| grandmillennial decor | 65 | first pass |
+| vintage decor | 346 | first pass |
+| retro kitchen decor | 116 | first pass |
+| cherry kitchen decor | 39 | first pass |
+
+## Sweep 719 (2026-12-16 15:36 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| strawberry decor | 242 | first pass |
+| lemon decor | 235 | first pass |
+| gingham decor | 161 | first pass |
+| toile decor | 228 | first pass |
+| chinoiserie | 317 | first pass |
+| blue and white decor | 226 | first pass |
+| heart decor | 250 | first pass |
+| disco ball decor | 240 | first pass |
+| aesthetic gifts for girls | 96 | first pass |
+| trendy accessories for girls | 61 | first pass |
+| mother daughter gifts | 168 | mother daughter gifts for little girls |
+| matching mother daughter bracelets | 39 | first pass |

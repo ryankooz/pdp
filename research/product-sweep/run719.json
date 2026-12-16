@@ -1,0 +1,67 @@
+{
+ "run": 719,
+ "rows": [
+  {
+   "seed": "strawberry decor",
+   "count": 242,
+   "new": []
+  },
+  {
+   "seed": "lemon decor",
+   "count": 235,
+   "new": []
+  },
+  {
+   "seed": "gingham decor",
+   "count": 161,
+   "new": []
+  },
+  {
+   "seed": "toile decor",
+   "count": 228,
+   "new": []
+  },
+  {
+   "seed": "chinoiserie",
+   "count": 317,
+   "new": []
+  },
+  {
+   "seed": "blue and white decor",
+   "count": 226,
+   "new": []
+  },
+  {
+   "seed": "heart decor",
+   "count": 250,
+   "new": []
+  },
+  {
+   "seed": "disco ball decor",
+   "count": 240,
+   "new": []
+  },
+  {
+   "seed": "aesthetic gifts for girls",
+   "count": 96,
+   "new": []
+  },
+  {
+   "seed": "trendy accessories for girls",
+   "count": 61,
+   "new": []
+  },
+  {
+   "seed": "mother daughter gifts",
+   "count": 168,
+   "new": [
+    "mother daughter gifts for little girls"
+   ]
+  },
+  {
+   "seed": "matching mother daughter bracelets",
+   "count": 39,
+   "new": []
+  }
+ ]
+}

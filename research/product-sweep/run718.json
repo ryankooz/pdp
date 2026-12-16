@@ -1,0 +1,65 @@
+{
+ "run": 718,
+ "rows": [
+  {
+   "seed": "coastal decor",
+   "count": 297,
+   "new": []
+  },
+  {
+   "seed": "beach house decor",
+   "count": 220,
+   "new": []
+  },
+  {
+   "seed": "mountain house decor",
+   "count": 37,
+   "new": []
+  },
+  {
+   "seed": "farmhouse decor",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "boho bedroom",
+   "count": 294,
+   "new": []
+  },
+  {
+   "seed": "japandi decor",
+   "count": 201,
+   "new": []
+  },
+  {
+   "seed": "mid century modern decor",
+   "count": 304,
+   "new": []
+  },
+  {
+   "seed": "maximalist decor",
+   "count": 232,
+   "new": []
+  },
+  {
+   "seed": "grandmillennial decor",
+   "count": 65,
+   "new": []
+  },
+  {
+   "seed": "vintage decor",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "retro kitchen decor",
+   "count": 116,
+   "new": []
+  },
+  {
+   "seed": "cherry kitchen decor",
+   "count": 39,
+   "new": []
+  }
+ ]
+}

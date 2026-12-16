@@ -10691,3 +10691,37 @@
 | gifts under 75 | 161 | first pass |
 | funny gifts for men | 293 | funny gifts for men food, funny gifts for men from friend, funny gifts for men hunters, funny gifts for men that want elegance, funny gifts for men trump |
 | funny gifts for women | 310 | funny gifts for women in 20s, funny gifts for women in education, funny gifts for women in the office |
+
+## Sweep 630 (2026-12-16 10:29 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| stroller organizer | 290 | first pass |
+| car seat accessories | 230 | first pass |
+| backseat mirror for baby | 39 | first pass |
+| diaper bag organizer | 204 | first pass |
+| diaper caddy | 324 | first pass |
+| nursery organization | 197 | first pass |
+| baby proofing kit | 123 | first pass |
+| cabinet locks | 316 | first pass |
+| outlet covers | 315 | first pass |
+| baby gate alternatives | 21 | first pass |
+| baby bath tub | 346 | first pass |
+| toddler snack containers | 195 | first pass |
+
+## Sweep 631 (2026-12-16 10:33 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| toddler cups | 329 | first pass |
+| toddler utensils | 328 | first pass |
+| baby food maker | 307 | first pass |
+| bottle drying rack | 288 | first pass |
+| baby carrier accessories | 59 | first pass |
+| baby registry must haves 2027 | 0 | — |
+| baby essentials list | 176 | first pass |
+| mom hacks products | 1 | first pass |
+| white elephant gift funny | 187 | white elephant gift funny christmas |
+| joke gifts | 226 | first pass |
+| funny christmas gifts | 295 | fun christmas alcohol gifts, funny christmas gifts gay |
+| funny birthday gifts | 213 | funny birthday gifts for best friend |

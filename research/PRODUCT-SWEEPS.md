@@ -12255,3 +12255,37 @@
 | puzzle mat | 333 | first pass |
 | puzzle sorting trays | 165 | first pass |
 | puzzle glue | 286 | first pass |
+
+## Sweep 722 (2026-12-16 15:47 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mahjong card holder | 202 | first pass |
+| mahjong tile pushers | 50 | first pass |
+| mahjong pajamas | 115 | first pass |
+| mahjong tote | 206 | first pass |
+| mahjong sweatshirt | 105 | first pass |
+| mahjong earrings | 97 | first pass |
+| mahjong coasters | 92 | first pass |
+| mahjong napkins | 111 | first pass |
+| mahjong cookies | 60 | first pass |
+| mahjong table | 325 | first pass |
+| mahjong lessons | 199 | first pass |
+| mahjong for beginners | 122 | first pass |
+
+## Sweep 723 (2026-12-16 15:50 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pickleball and mahjong | 56 | first pass |
+| canasta card holder | 69 | first pass |
+| bunco party | 156 | first pass |
+| bunco prizes | 108 | first pass |
+| bunco gifts | 79 | first pass |
+| bingo night prizes | 25 | first pass |
+| trivia night prizes | 25 | first pass |
+| game night trophy | 30 | first pass |
+| loser trophy | 75 | first pass |
+| funny trophies | 207 | first pass |
+| mommy and me matching | 298 | mommy and me matching hawaiian dresses, mommy and me matching travel sets |
+| to my daughter gifts | 26 | first pass |

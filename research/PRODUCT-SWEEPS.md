@@ -8957,3 +8957,37 @@
 | standing desk accessories | 106 | — |
 | under desk | 292 | putnen under desk elliptical machine for home, umay under desk elliptical machine, under desk bicycle peddler |
 | desk organizer | 319 | desk organizer kpop, desk organizer mail, desk organizer sets for women office, desk organizer teen boy, desk organizer with lamp, wooden desk organizer |
+
+## Sweep 528 (2026-12-16 04:46 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| rapid egg cooker | 172 | first pass |
+| avocado tool | 143 | first pass |
+| garlic press rocker | 64 | first pass |
+| pasta drainer clip on | 5 | first pass |
+| pot lid holder | 280 | first pass |
+| over the sink cutting board | 90 | first pass |
+| collapsible colander | 263 | first pass |
+| silicone stretch lids | 180 | first pass |
+| reusable food bags | 209 | first pass |
+| bento box adults | 146 | first pass |
+| lunch box for women | 373 | first pass |
+| salad container to go | 34 | first pass |
+
+## Sweep 529 (2026-12-16 04:49 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| snack containers for kids | 233 | first pass |
+| water bottle with time marker | 107 | first pass |
+| smoothie blender portable | 136 | first pass |
+| coffee frother | 333 | first pass |
+| cubicle decor | 287 | cubicle decor accessories for christmas, cubicle decor for guys |
+| office plant | 326 | office plant grow, office plant grow kit, office plant light clip on, office plant light with timer, office plant stand with light, office planter decor |
+| desk plant | 328 | desk plant christmas, desk plant for man, desk plant pothos, desk plant teacher, desk plant themed, desk planter cat, desk plants |
+| desk fan | 355 | bladeless desk fan, desk fan minimalist, desk fan strong, desk fan that rotates |
+| desk heater | 336 | desk heater motion sensor, desk heater pad for office, desk heater rechargeable usb, desk heater usb small |
+| footrest under desk | 252 | foot rest under desk boho |
+| lumbar pillow for office chair | 178 | first pass |
+| monitor stand | 325 | monitor stand aluminum, monitor stand desktop, monitor stand hp, monitor stand light |

@@ -10657,3 +10657,37 @@
 | gifts that ship fast | 11 | first pass |
 | prank gift | 318 | prank gift gif, prank gift teen boy, prank gift to hide gift card |
 | gag gifts for adults | 187 | first pass |
+
+## Sweep 628 (2026-12-16 10:23 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for women who have everything | 124 | first pass |
+| gifts for mom who has everything | 54 | first pass |
+| gifts for dad who has everything | 60 | first pass |
+| unique gifts for women | 336 | first pass |
+| unique gifts for men | 300 | first pass |
+| cool gifts for teens | 222 | first pass |
+| gifts that make people cry | 33 | first pass |
+| sentimental gifts for mom | 146 | first pass |
+| sentimental gifts for dad | 129 | first pass |
+| sentimental gifts for boyfriend | 152 | first pass |
+| sentimental gifts for girlfriend | 143 | first pass |
+| meaningful gifts for best friend | 69 | first pass |
+
+## Sweep 629 (2026-12-16 10:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| thoughtful gifts for her | 165 | first pass |
+| thoughtful gifts for him | 136 | first pass |
+| gifts that wow | 48 | first pass |
+| viral gifts 2027 | 1 | first pass |
+| trending gifts 2027 | 7 | first pass |
+| amazon finds 2027 | 3 | first pass |
+| gifts people actually use | 30 | first pass |
+| gifts under 30 | 312 | first pass |
+| gifts under 40 | 239 | first pass |
+| gifts under 75 | 161 | first pass |
+| funny gifts for men | 293 | funny gifts for men food, funny gifts for men from friend, funny gifts for men hunters, funny gifts for men that want elegance, funny gifts for men trump |
+| funny gifts for women | 310 | funny gifts for women in 20s, funny gifts for women in education, funny gifts for women in the office |

@@ -1,0 +1,65 @@
+{
+ "run": 628,
+ "rows": [
+  {
+   "seed": "gifts for women who have everything",
+   "count": 124,
+   "new": []
+  },
+  {
+   "seed": "gifts for mom who has everything",
+   "count": 54,
+   "new": []
+  },
+  {
+   "seed": "gifts for dad who has everything",
+   "count": 60,
+   "new": []
+  },
+  {
+   "seed": "unique gifts for women",
+   "count": 336,
+   "new": []
+  },
+  {
+   "seed": "unique gifts for men",
+   "count": 300,
+   "new": []
+  },
+  {
+   "seed": "cool gifts for teens",
+   "count": 222,
+   "new": []
+  },
+  {
+   "seed": "gifts that make people cry",
+   "count": 33,
+   "new": []
+  },
+  {
+   "seed": "sentimental gifts for mom",
+   "count": 146,
+   "new": []
+  },
+  {
+   "seed": "sentimental gifts for dad",
+   "count": 129,
+   "new": []
+  },
+  {
+   "seed": "sentimental gifts for boyfriend",
+   "count": 152,
+   "new": []
+  },
+  {
+   "seed": "sentimental gifts for girlfriend",
+   "count": 143,
+   "new": []
+  },
+  {
+   "seed": "meaningful gifts for best friend",
+   "count": 69,
+   "new": []
+  }
+ ]
+}

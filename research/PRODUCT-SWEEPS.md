@@ -8719,3 +8719,37 @@
 | matching best friend | 260 | matching best friend bracelets gold, matching best friend gymnastics, matching best friend necklace silver and gold, matching best friend necklaces zodiac, matching best friend pajama pants, matching best friend pajamas kids, matching best friend ring, matching best friend socks, matching best friend things, matching best friends outfits |
 | friendship bracelet | 354 | friendship bracelet daughter, friendship bracelet embroidery thread kit, friendship bracelet for women friends, friendship bracelet glass beads, friendship bracelet hello kitty, friendship bracelet jewels, friendship bracelet string organizer, friendship bracelet weaving |
 | sister gifts | 367 | sister gifts artsy, sister gifts customized, sister gifts elephants, sister gifts lavender, sister gifts nice, sister gifts pajama, sister gifts pillow, sister gifts witchy, sister gifts with butterflies |
+
+## Sweep 514 (2026-12-16 03:59 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| spring decor 2027 | 6 | first pass |
+| easter decorations 2027 | 0 | — |
+| easter tree | 227 | first pass |
+| easter basket personalized | 92 | first pass |
+| easter gifts for teens | 156 | first pass |
+| easter egg hunt kit | 79 | first pass |
+| easter bunny letter | 97 | first pass |
+| easter dress up | 84 | first pass |
+| first easter outfit | 71 | first pass |
+| easter table decor | 125 | first pass |
+| spring porch decor | 73 | first pass |
+| spring garden flag | 75 | first pass |
+
+## Sweep 515 (2026-12-16 04:02 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mothers day tea party | 64 | first pass |
+| tea party for adults | 163 | first pass |
+| garden party decor | 140 | first pass |
+| spring tablescape | 74 | first pass |
+| bunny tail favors | 0 | — |
+| carrot treat bags | 27 | first pass |
+| easter class gifts | 22 | first pass |
+| easter bulk toys | 9 | first pass |
+| brother gifts | 331 | brother gifts hat, brother gifts soccer, brother gifts stuffed animal, brother gifts travel, brother gifts weed smoker, brother gifts welder, brother gifts western, brother gifts whiskey, brother gifts who has everything, brother gifts who have everything, brother gifts wine, brother gifts with middle finger |
+| gifts for sister in law | 246 | gifts for sister in law black, gifts for sister in law disney, gifts for sister in law from a guy, gifts for sister in law from sister, gifts for sister in law goth, gifts for sister in law kid, gifts for sister in law mugs, gifts for sister in law teen |
+| gifts for daughter in law | 207 | gifts for daughter in law who likes to cook, gifts for daughter in law who likes to read |
+| gifts for son in law | 187 | gifts for son in law ornament, gifts for son in law truck, gifts for son in law who travels |

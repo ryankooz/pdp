@@ -1,0 +1,73 @@
+{
+ "run": 707,
+ "rows": [
+  {
+   "seed": "newborn photography props at home",
+   "count": 3,
+   "new": []
+  },
+  {
+   "seed": "baby first christmas ornament",
+   "count": 332,
+   "new": []
+  },
+  {
+   "seed": "baby first christmas outfit",
+   "count": 146,
+   "new": []
+  },
+  {
+   "seed": "coming home outfit",
+   "count": 236,
+   "new": []
+  },
+  {
+   "seed": "mom hospital bag",
+   "count": 162,
+   "new": []
+  },
+  {
+   "seed": "postpartum essentials",
+   "count": 286,
+   "new": []
+  },
+  {
+   "seed": "kids chemistry set",
+   "count": 77,
+   "new": []
+  },
+  {
+   "seed": "perfume making kit for kids",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "kids microscope",
+   "count": 303,
+   "new": [
+    "kids microscope ages 10-13",
+    "kids microscope for insects",
+    "kids microscope handheld red",
+    "kids microscope kit for ages 11-14",
+    "kids microscope notebook"
+   ]
+  },
+  {
+   "seed": "fossil dig kit",
+   "count": 145,
+   "new": [
+    "fossil dig kit for kids 5-7"
+   ]
+  },
+  {
+   "seed": "gem dig kit",
+   "count": 125,
+   "new": []
+  },
+  {
+   "seed": "kids science experiments kit",
+   "count": 32,
+   "new": []
+  }
+ ]
+}

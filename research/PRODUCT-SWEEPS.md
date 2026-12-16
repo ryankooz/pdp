@@ -11983,3 +11983,37 @@
 | sensory table | 327 | first pass |
 | crystal growing kit | 231 | first pass |
 | volcano kit for kids | 26 | first pass |
+
+## Sweep 706 (2026-12-16 14:52 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| baby casting kit | 144 | first pass |
+| newborn gifts unique | 51 | first pass |
+| newborn gift basket | 213 | first pass |
+| baby gift set personalized | 16 | first pass |
+| baby name puzzle | 74 | first pass |
+| hospital announcement sign | 27 | first pass |
+| birth announcement frame | 18 | first pass |
+| birth stats print | 19 | first pass |
+| baby book modern | 17 | first pass |
+| baby first year book | 73 | first pass |
+| baby photo album | 258 | first pass |
+| baby monthly sticker | 18 | first pass |
+
+## Sweep 707 (2026-12-16 14:55 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| newborn photography props at home | 3 | first pass |
+| baby first christmas ornament | 332 | first pass |
+| baby first christmas outfit | 146 | first pass |
+| coming home outfit | 236 | first pass |
+| mom hospital bag | 162 | first pass |
+| postpartum essentials | 286 | first pass |
+| kids chemistry set | 77 | first pass |
+| perfume making kit for kids | 16 | first pass |
+| kids microscope | 303 | kids microscope ages 10-13, kids microscope for insects, kids microscope handheld red, kids microscope kit for ages 11-14, kids microscope notebook |
+| fossil dig kit | 145 | fossil dig kit for kids 5-7 |
+| gem dig kit | 125 | first pass |
+| kids science experiments kit | 32 | first pass |

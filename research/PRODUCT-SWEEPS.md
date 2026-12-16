@@ -8515,3 +8515,37 @@
 | dog advent calendar | 295 | dog advent calendar mollys |
 | dog toy subscription | 113 | first pass |
 | dog treat dispenser | 245 | dog treat dispenser frozen, dog treat dispenser puperoni, dog treat dispenser puzzle toy interactive, dog treat dispenser slow, dog treat dispenser toy smart |
+
+## Sweep 502 (2026-12-16 03:18 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| new house checklist | 144 | first pass |
+| moving day kit | 7 | first pass |
+| moving announcement | 119 | first pass |
+| new neighbor gift | 42 | first pass |
+| welcome to the neighborhood gift | 39 | first pass |
+| closing day photo props | 3 | first pass |
+| new home sign | 62 | first pass |
+| house key ring personalized | 0 | — |
+| home address sign | 102 | first pass |
+| house number plaque | 226 | first pass |
+| doormat personalized | 139 | first pass |
+| welcome mat funny | 63 | first pass |
+
+## Sweep 503 (2026-12-16 03:21 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| porch planter | 289 | first pass |
+| front door wreath spring | 85 | first pass |
+| outdoor welcome sign | 146 | first pass |
+| house blessing | 259 | first pass |
+| home blessing kit | 14 | first pass |
+| house warming party | 280 | first pass |
+| apartment warming gift | 203 | first pass |
+| dog puzzle toys | 197 | — |
+| lick mat | 285 | lick mat and kong |
+| snuffle mat | 308 | snuffle mat beagle, snuffle mat dachshund, snuffle mat that sticks to floor, snuffle mat treats for puppies |
+| cat enrichment | 259 | cat enrichment frozen, cat enrichment pool, cat enrichment puze, cat enrichment set, cat enrichment toys for indoor cats treats |
+| bird toys | 295 | bird toys electronic, bird toys mids, bird toys rope perch with bell colorful bird chewing, bird toys sola balls, bird toys to make yourself, bird toys to shred, bird toys wicker balls, bird toys wooden blocks, cat bird toys for indoor cats |

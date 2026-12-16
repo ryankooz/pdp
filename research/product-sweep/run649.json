@@ -1,0 +1,83 @@
+{
+ "run": 649,
+ "rows": [
+  {
+   "seed": "mom of boys",
+   "count": 224,
+   "new": [
+    "mommy's boy i married your boss"
+   ]
+  },
+  {
+   "seed": "boy mom gifts",
+   "count": 88,
+   "new": [
+    "boy mom gifts trendy"
+   ]
+  },
+  {
+   "seed": "girl mom gifts",
+   "count": 82,
+   "new": [
+    "girl mom gifts christmas"
+   ]
+  },
+  {
+   "seed": "mom of 3",
+   "count": 205,
+   "new": [
+    "mom of 3 socks",
+    "mom of 3 stocking stuffer",
+    "mom of 3 t shirt"
+   ]
+  },
+  {
+   "seed": "mom of twins",
+   "count": 193,
+   "new": [
+    "mom of twins christmas ornament"
+   ]
+  },
+  {
+   "seed": "dad of girls",
+   "count": 207,
+   "new": []
+  },
+  {
+   "seed": "girl dad gifts",
+   "count": 99,
+   "new": [
+    "girl dad gifts men",
+    "girl dad gifts set",
+    "girl dad gifts socks"
+   ]
+  },
+  {
+   "seed": "dad survival kit",
+   "count": 57,
+   "new": []
+  },
+  {
+   "seed": "new dad must haves",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "dad car essentials",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "dad gadgets",
+   "count": 227,
+   "new": []
+  },
+  {
+   "seed": "mothers day gift basket",
+   "count": 135,
+   "new": [
+    "mothers day gift basket coffee"
+   ]
+  }
+ ]
+}

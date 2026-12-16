@@ -10997,3 +10997,37 @@
 | murder mystery party | 277 | first pass |
 | casino night party supplies | 21 | first pass |
 | mom life | 300 | mom life branded bills, mom life fun gifts, mom life glass cup, mom life graphic tees, mom life iron on transfers, mom life show |
+
+## Sweep 648 (2026-12-16 11:30 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| class reunion | 286 | first pass |
+| class reunion decorations | 68 | first pass |
+| 20 year reunion | 170 | first pass |
+| high school reunion gifts | 17 | first pass |
+| reunion name tags | 44 | first pass |
+| retirement gifts for men funny | 21 | first pass |
+| graduation party decorations | 236 | first pass |
+| masters degree gifts | 60 | first pass |
+| housewarming party | 236 | first pass |
+| engagement gifts for couples | 315 | first pass |
+| 50th anniversary gifts | 207 | first pass |
+| 25th anniversary gifts | 194 | first pass |
+
+## Sweep 649 (2026-12-16 11:34 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mom of boys | 224 | mommy's boy i married your boss |
+| boy mom gifts | 88 | boy mom gifts trendy |
+| girl mom gifts | 82 | girl mom gifts christmas |
+| mom of 3 | 205 | mom of 3 socks, mom of 3 stocking stuffer, mom of 3 t shirt |
+| mom of twins | 193 | mom of twins christmas ornament |
+| dad of girls | 207 | — |
+| girl dad gifts | 99 | girl dad gifts men, girl dad gifts set, girl dad gifts socks |
+| dad survival kit | 57 | first pass |
+| new dad must haves | 15 | first pass |
+| dad car essentials | 6 | first pass |
+| dad gadgets | 227 | first pass |
+| mothers day gift basket | 135 | mothers day gift basket coffee |

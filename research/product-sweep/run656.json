@@ -1,0 +1,65 @@
+{
+ "run": 656,
+ "rows": [
+  {
+   "seed": "hospital staff gifts",
+   "count": 28,
+   "new": []
+  },
+  {
+   "seed": "icu nurse gifts",
+   "count": 21,
+   "new": []
+  },
+  {
+   "seed": "er nurse gifts",
+   "count": 21,
+   "new": []
+  },
+  {
+   "seed": "nicu nurse gifts",
+   "count": 35,
+   "new": []
+  },
+  {
+   "seed": "cna gifts",
+   "count": 103,
+   "new": []
+  },
+  {
+   "seed": "medical assistant gifts",
+   "count": 119,
+   "new": []
+  },
+  {
+   "seed": "phlebotomist gifts",
+   "count": 32,
+   "new": []
+  },
+  {
+   "seed": "respiratory therapist gifts",
+   "count": 41,
+   "new": []
+  },
+  {
+   "seed": "radiology tech gifts",
+   "count": 51,
+   "new": []
+  },
+  {
+   "seed": "surgical tech gifts",
+   "count": 51,
+   "new": []
+  },
+  {
+   "seed": "anesthesiologist gifts",
+   "count": 28,
+   "new": []
+  },
+  {
+   "seed": "doctor gifts bulk",
+   "count": 6,
+   "new": []
+  }
+ ]
+}

@@ -11133,3 +11133,37 @@
 | expecting dad | 151 | expecting dad onesie |
 | dad to be gifts | 209 | dad to be gifts under 10 |
 | mom to be gifts | 205 | gifts for mom to be in south africa |
+
+## Sweep 656 (2026-12-16 11:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| hospital staff gifts | 28 | first pass |
+| icu nurse gifts | 21 | first pass |
+| er nurse gifts | 21 | first pass |
+| nicu nurse gifts | 35 | first pass |
+| cna gifts | 103 | first pass |
+| medical assistant gifts | 119 | first pass |
+| phlebotomist gifts | 32 | first pass |
+| respiratory therapist gifts | 41 | first pass |
+| radiology tech gifts | 51 | first pass |
+| surgical tech gifts | 51 | first pass |
+| anesthesiologist gifts | 28 | first pass |
+| doctor gifts bulk | 6 | first pass |
+
+## Sweep 657 (2026-12-16 12:01 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dentist office gifts | 24 | first pass |
+| chiropractor gifts | 54 | first pass |
+| massage therapist gifts | 30 | first pass |
+| social worker gifts | 115 | first pass |
+| case manager gifts | 21 | first pass |
+| hospice nurse gifts | 13 | first pass |
+| home health aide gifts | 11 | first pass |
+| caregiver appreciation | 98 | first pass |
+| emt gifts | 118 | first pass |
+| paramedic gifts | 125 | first pass |
+| police officer gifts bulk | 3 | first pass |
+| firefighter appreciation | 84 | first pass |

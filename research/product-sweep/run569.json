@@ -1,0 +1,75 @@
+{
+ "run": 569,
+ "rows": [
+  {
+   "seed": "sending love box",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "sunshine box",
+   "count": 187,
+   "new": []
+  },
+  {
+   "seed": "box of sunshine",
+   "count": 135,
+   "new": []
+  },
+  {
+   "seed": "happy mail",
+   "count": 261,
+   "new": [
+    "happy meal malaysia"
+   ]
+  },
+  {
+   "seed": "open when box",
+   "count": 203,
+   "new": []
+  },
+  {
+   "seed": "lemon gifts",
+   "count": 162,
+   "new": []
+  },
+  {
+   "seed": "yellow gift basket",
+   "count": 69,
+   "new": []
+  },
+  {
+   "seed": "mushroom gifts",
+   "count": 137,
+   "new": [
+    "mushroom gifts girl"
+   ]
+  },
+  {
+   "seed": "bee gifts",
+   "count": 193,
+   "new": [
+    "bee gifts set of 12"
+   ]
+  },
+  {
+   "seed": "moon gifts",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "celestial gifts",
+   "count": 169,
+   "new": [
+    "celestial gifts christmas"
+   ]
+  },
+  {
+   "seed": "zodiac gifts",
+   "count": 135,
+   "new": [
+    "zodiac gift box one piece"
+   ]
+  }
+ ]
+}

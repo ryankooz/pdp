@@ -9637,3 +9637,37 @@
 | finals care package | 110 | finals care package for college students not food |
 | sick care package | 145 | first pass |
 | cheer up gift | 94 | first pass |
+
+## Sweep 568 (2026-12-16 07:00 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pottery kit for adults | 60 | first pass |
+| resin art kit | 228 | first pass |
+| origami kit for adults | 37 | first pass |
+| lino printing kit | 94 | first pass |
+| watercolor kit for adults | 60 | first pass |
+| tufting gun kit | 42 | first pass |
+| jewelry making kit for adults | 210 | first pass |
+| hobby kits for adults | 106 | first pass |
+| craft kits for women | 122 | first pass |
+| date night craft kit | 15 | first pass |
+| encouragement gift | 81 | — |
+| hug in a box | 218 | hug in a box disney |
+
+## Sweep 569 (2026-12-16 07:04 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sending love box | 6 | first pass |
+| sunshine box | 187 | first pass |
+| box of sunshine | 135 | first pass |
+| happy mail | 261 | happy meal malaysia |
+| open when box | 203 | first pass |
+| lemon gifts | 162 | — |
+| yellow gift basket | 69 | first pass |
+| mushroom gifts | 137 | mushroom gifts girl |
+| bee gifts | 193 | bee gifts set of 12 |
+| moon gifts | 192 | first pass |
+| celestial gifts | 169 | celestial gifts christmas |
+| zodiac gifts | 135 | zodiac gift box one piece |

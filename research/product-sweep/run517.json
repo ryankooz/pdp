@@ -1,0 +1,85 @@
+{
+ "run": 517,
+ "rows": [
+  {
+   "seed": "mug warmer",
+   "count": 338,
+   "new": []
+  },
+  {
+   "seed": "candle warmer lamp",
+   "count": 342,
+   "new": []
+  },
+  {
+   "seed": "wax melt warmer",
+   "count": 339,
+   "new": []
+  },
+  {
+   "seed": "gifts for niece",
+   "count": 214,
+   "new": [
+    "funny gifts for niece",
+    "gifts for niece age 7",
+    "gifts for niece and boyfriend"
+   ]
+  },
+  {
+   "seed": "gifts for nephew",
+   "count": 215,
+   "new": [
+    "gifts for nephew age 4",
+    "gifts for nephew boys",
+    "gifts for nephew building",
+    "gifts for nephew car",
+    "gifts for nephew teenage"
+   ]
+  },
+  {
+   "seed": "aunt gifts",
+   "count": 274,
+   "new": [
+    "aunt gifts taylor swift"
+   ]
+  },
+  {
+   "seed": "gifts for men who want nothing",
+   "count": 61,
+   "new": [
+    "gifts for men who want nothing under 15"
+   ]
+  },
+  {
+   "seed": "gifts for boyfriend who has everything",
+   "count": 24,
+   "new": []
+  },
+  {
+   "seed": "gifts for dad who wants nothing",
+   "count": 107,
+   "new": []
+  },
+  {
+   "seed": "gifts for outdoorsy men",
+   "count": 86,
+   "new": [
+    "gifts for outdoorsy men clothes"
+   ]
+  },
+  {
+   "seed": "gifts for handyman",
+   "count": 83,
+   "new": [
+    "gifts for handymanklein"
+   ]
+  },
+  {
+   "seed": "gifts for mechanic",
+   "count": 183,
+   "new": [
+    "gifts for mechanic manager"
+   ]
+  }
+ ]
+}

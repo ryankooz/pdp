@@ -8753,3 +8753,37 @@
 | gifts for sister in law | 246 | gifts for sister in law black, gifts for sister in law disney, gifts for sister in law from a guy, gifts for sister in law from sister, gifts for sister in law goth, gifts for sister in law kid, gifts for sister in law mugs, gifts for sister in law teen |
 | gifts for daughter in law | 207 | gifts for daughter in law who likes to cook, gifts for daughter in law who likes to read |
 | gifts for son in law | 187 | gifts for son in law ornament, gifts for son in law truck, gifts for son in law who travels |
+
+## Sweep 516 (2026-12-16 04:06 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| hygge gifts | 91 | first pass |
+| reading nook essentials | 19 | first pass |
+| weighted blanket gift | 22 | first pass |
+| sherpa blanket personalized | 30 | first pass |
+| microwavable slippers | 208 | first pass |
+| heated neck wrap | 255 | first pass |
+| foot warmer under desk | 76 | first pass |
+| desk heater small | 96 | first pass |
+| electric hand warmer rechargeable | 25 | first pass |
+| heated vest women | 367 | first pass |
+| rain sounds machine | 71 | first pass |
+| cozy reading socks | 18 | first pass |
+
+## Sweep 517 (2026-12-16 04:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mug warmer | 338 | first pass |
+| candle warmer lamp | 342 | first pass |
+| wax melt warmer | 339 | first pass |
+| gifts for niece | 214 | funny gifts for niece, gifts for niece age 7, gifts for niece and boyfriend |
+| gifts for nephew | 215 | gifts for nephew age 4, gifts for nephew boys, gifts for nephew building, gifts for nephew car, gifts for nephew teenage |
+| aunt gifts | 274 | aunt gifts taylor swift |
+| gifts for men who want nothing | 61 | gifts for men who want nothing under 15 |
+| gifts for boyfriend who has everything | 24 | first pass |
+| gifts for dad who wants nothing | 107 | — |
+| gifts for outdoorsy men | 86 | gifts for outdoorsy men clothes |
+| gifts for handyman | 83 | gifts for handymanklein |
+| gifts for mechanic | 183 | gifts for mechanic manager |

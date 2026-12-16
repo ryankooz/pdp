@@ -1,0 +1,65 @@
+{
+ "run": 560,
+ "rows": [
+  {
+   "seed": "coin collecting supplies",
+   "count": 75,
+   "new": []
+  },
+  {
+   "seed": "coin collection display",
+   "count": 42,
+   "new": []
+  },
+  {
+   "seed": "stamp collecting kit",
+   "count": 40,
+   "new": []
+  },
+  {
+   "seed": "rock collection display",
+   "count": 75,
+   "new": []
+  },
+  {
+   "seed": "crystal collection display",
+   "count": 12,
+   "new": []
+  },
+  {
+   "seed": "trading card storage box",
+   "count": 265,
+   "new": []
+  },
+  {
+   "seed": "card binder for collectors",
+   "count": 29,
+   "new": []
+  },
+  {
+   "seed": "sneaker display case",
+   "count": 105,
+   "new": []
+  },
+  {
+   "seed": "lego display shelf",
+   "count": 269,
+   "new": []
+  },
+  {
+   "seed": "vinyl record display",
+   "count": 207,
+   "new": []
+  },
+  {
+   "seed": "record storage crate",
+   "count": 153,
+   "new": []
+  },
+  {
+   "seed": "shadow box frame",
+   "count": 327,
+   "new": []
+  }
+ ]
+}

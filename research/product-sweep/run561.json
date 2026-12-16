@@ -1,0 +1,65 @@
+{
+ "run": 561,
+ "rows": [
+  {
+   "seed": "jersey display case",
+   "count": 212,
+   "new": []
+  },
+  {
+   "seed": "baseball display case",
+   "count": 218,
+   "new": []
+  },
+  {
+   "seed": "collector gifts",
+   "count": 158,
+   "new": []
+  },
+  {
+   "seed": "hobby gifts for men",
+   "count": 48,
+   "new": []
+  },
+  {
+   "seed": "model train gifts",
+   "count": 27,
+   "new": []
+  },
+  {
+   "seed": "bird watching gifts",
+   "count": 54,
+   "new": []
+  },
+  {
+   "seed": "fishing lure display",
+   "count": 61,
+   "new": []
+  },
+  {
+   "seed": "pressed penny book",
+   "count": 106,
+   "new": []
+  },
+  {
+   "seed": "keychain display board",
+   "count": 25,
+   "new": []
+  },
+  {
+   "seed": "enamel pin display",
+   "count": 141,
+   "new": []
+  },
+  {
+   "seed": "patch display board",
+   "count": 46,
+   "new": []
+  },
+  {
+   "seed": "funko display shelf",
+   "count": 72,
+   "new": []
+  }
+ ]
+}

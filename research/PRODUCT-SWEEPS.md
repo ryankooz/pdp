@@ -9501,3 +9501,37 @@
 | camping with kids essentials | 25 | first pass |
 | camping bucket list | 21 | first pass |
 | state park passport | 204 | first pass |
+
+## Sweep 560 (2026-12-16 06:34 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| coin collecting supplies | 75 | first pass |
+| coin collection display | 42 | first pass |
+| stamp collecting kit | 40 | first pass |
+| rock collection display | 75 | first pass |
+| crystal collection display | 12 | first pass |
+| trading card storage box | 265 | first pass |
+| card binder for collectors | 29 | first pass |
+| sneaker display case | 105 | first pass |
+| lego display shelf | 269 | first pass |
+| vinyl record display | 207 | first pass |
+| record storage crate | 153 | first pass |
+| shadow box frame | 327 | first pass |
+
+## Sweep 561 (2026-12-16 06:37 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| jersey display case | 212 | first pass |
+| baseball display case | 218 | first pass |
+| collector gifts | 158 | first pass |
+| hobby gifts for men | 48 | first pass |
+| model train gifts | 27 | first pass |
+| bird watching gifts | 54 | first pass |
+| fishing lure display | 61 | first pass |
+| pressed penny book | 106 | first pass |
+| keychain display board | 25 | first pass |
+| enamel pin display | 141 | first pass |
+| patch display board | 46 | first pass |
+| funko display shelf | 72 | first pass |

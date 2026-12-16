@@ -11643,3 +11643,37 @@
 | galentines day ideas | 159 | first pass |
 | best friend gift box | 57 | first pass |
 | just because gifts | 134 | first pass |
+
+## Sweep 686 (2026-12-16 13:41 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| new years eve party kit | 124 | first pass |
+| new years eve for kids | 180 | first pass |
+| noon years eve | 203 | first pass |
+| new years countdown bags | 8 | first pass |
+| new years resolution gifts | 7 | first pass |
+| goal planner 2027 | 21 | first pass |
+| fitness journal | 241 | first pass |
+| 50 book challenge | 30 | first pass |
+| one line a day journal | 162 | first pass |
+| memory jar | 215 | first pass |
+| year in review | 224 | first pass |
+| family time capsule | 32 | first pass |
+
+## Sweep 687 (2026-12-16 13:44 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| time capsule kit | 41 | first pass |
+| letter to future self | 181 | first pass |
+| baby time capsule | 67 | first pass |
+| wedding time capsule | 43 | first pass |
+| anniversary time capsule | 53 | first pass |
+| cheer up gifts | 84 | first pass |
+| encouragement gifts | 110 | first pass |
+| gifts to make someone smile | 24 | first pass |
+| little gifts for friends | 68 | — |
+| pick me up gifts | 66 | first pass |
+| valentines day gifts for boyfriend | 179 | first pass |
+| valentines gift basket for him | 41 | first pass |

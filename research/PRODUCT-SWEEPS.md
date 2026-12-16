@@ -10963,3 +10963,37 @@
 | mom bag essentials | 57 | first pass |
 | car organizer for moms | 59 | first pass |
 | mom car essentials | 22 | first pass |
+
+## Sweep 646 (2026-12-16 11:24 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| wedding send off ideas | 58 | first pass |
+| led wands bulk | 5 | first pass |
+| bubble wands wedding | 22 | first pass |
+| ribbon wands | 226 | first pass |
+| wedding exit ideas | 72 | first pass |
+| neon party supplies | 118 | first pass |
+| glow in the dark party | 281 | first pass |
+| light up party favors | 70 | first pass |
+| led foam sticks | 107 | first pass |
+| light up balloons | 211 | first pass |
+| glow birthday party | 114 | first pass |
+| silent disco party | 151 | first pass |
+
+## Sweep 647 (2026-12-16 11:27 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| karaoke party | 278 | first pass |
+| dance party supplies | 63 | first pass |
+| disco party decorations | 223 | first pass |
+| 70s party decorations | 100 | first pass |
+| 80s party supplies | 119 | first pass |
+| 90s party decorations | 150 | first pass |
+| 2000s party theme | 121 | first pass |
+| y2k party decorations | 80 | first pass |
+| decades party | 117 | first pass |
+| murder mystery party | 277 | first pass |
+| casino night party supplies | 21 | first pass |
+| mom life | 300 | mom life branded bills, mom life fun gifts, mom life glass cup, mom life graphic tees, mom life iron on transfers, mom life show |

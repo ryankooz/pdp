@@ -1,0 +1,72 @@
+{
+ "run": 497,
+ "rows": [
+  {
+   "seed": "cocktail kit gift",
+   "count": 87,
+   "new": []
+  },
+  {
+   "seed": "coffee lover gift basket",
+   "count": 28,
+   "new": []
+  },
+  {
+   "seed": "matcha kit",
+   "count": 332,
+   "new": []
+  },
+  {
+   "seed": "foster care bag for kids",
+   "count": 3,
+   "new": []
+  },
+  {
+   "seed": "single mom gifts",
+   "count": 21,
+   "new": []
+  },
+  {
+   "seed": "gifts for single dad",
+   "count": 25,
+   "new": []
+  },
+  {
+   "seed": "co-parenting",
+   "count": 197,
+   "new": [
+    "co-parenting with a toxic x"
+   ]
+  },
+  {
+   "seed": "gifts for divorced friend",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "divorce party",
+   "count": 234,
+   "new": [
+    "divorce party bag"
+   ]
+  },
+  {
+   "seed": "breakup care package",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "new beginnings gift",
+   "count": 126,
+   "new": [
+    "new beginnings gift basket for women",
+    "new beginnings gifts set for women"
+   ]
+  },
+  {
+   "seed": "fresh start gift",
+   "count": 35,
+   "new": []
+  }
+ ]
+}

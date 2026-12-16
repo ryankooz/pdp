@@ -8413,3 +8413,37 @@
 | adoption day gift | 38 | adoption day gifts stepdad |
 | gotcha day | 243 | gotcha day christmas ornament, gotcha day hat and bandana, gotcha day t shirt |
 | foster parent gifts | 27 | first pass |
+
+## Sweep 496 (2026-12-16 02:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| baking kit for kids | 100 | first pass |
+| cupcake kit | 222 | first pass |
+| banneton set | 48 | first pass |
+| gifts for home cooks | 51 | first pass |
+| gifts for grill master | 20 | first pass |
+| taco night kit | 26 | first pass |
+| charcuterie board personalized | 125 | first pass |
+| cheese board set | 226 | first pass |
+| butter board | 218 | first pass |
+| salt and pepper grinder set | 333 | first pass |
+| spice gift set | 211 | first pass |
+| hot sauce making kit | 48 | first pass |
+
+## Sweep 497 (2026-12-16 03:01 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cocktail kit gift | 87 | first pass |
+| coffee lover gift basket | 28 | first pass |
+| matcha kit | 332 | first pass |
+| foster care bag for kids | 3 | first pass |
+| single mom gifts | 21 | first pass |
+| gifts for single dad | 25 | first pass |
+| co-parenting | 197 | co-parenting with a toxic x |
+| gifts for divorced friend | 15 | first pass |
+| divorce party | 234 | divorce party bag |
+| breakup care package | 19 | first pass |
+| new beginnings gift | 126 | new beginnings gift basket for women, new beginnings gifts set for women |
+| fresh start gift | 35 | first pass |

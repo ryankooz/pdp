@@ -7869,3 +7869,37 @@
 | dad to be shirt | 200 | first pass |
 | baby shower corsage | 105 | first pass |
 | flip phone for | 233 | flip phone for babies, flip phone for seniors att |
+
+## Sweep 464 (2026-12-16 01:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| first birthday decorations boy | 134 | first pass |
+| first birthday decorations girl | 119 | first pass |
+| one year old birthday theme | 127 | first pass |
+| wild one birthday | 252 | first pass |
+| onederful birthday | 147 | first pass |
+| first trip around the sun birthday | 117 | first pass |
+| two cool birthday | 81 | first pass |
+| two wild birthday | 175 | first pass |
+| three rex birthday | 147 | first pass |
+| fourever young birthday | 42 | first pass |
+| half birthday | 322 | first pass |
+| birthday party kit all in one | 5 | first pass |
+
+## Sweep 465 (2026-12-16 01:12 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| kids birthday party theme ideas | 21 | first pass |
+| birthday backdrop | 325 | first pass |
+| balloon arch kit | 325 | first pass |
+| birthday sash for women | 170 | first pass |
+| birthday tiara for women | 55 | first pass |
+| 30th birthday decorations for her | 129 | first pass |
+| 40th birthday decorations for him | 111 | first pass |
+| 50th birthday decorations | 321 | first pass |
+| dirty 30 decorations | 27 | first pass |
+| birthday party in a box | 72 | first pass |
+| milestone birthday sign | 62 | first pass |
+| analog | 358 | analog g shock watch, analog girls watch, analog hanging scale, analog kids clock, analog nvr, casio analog digital watch women |

@@ -1,0 +1,65 @@
+{
+ "run": 704,
+ "rows": [
+  {
+   "seed": "puppy shower",
+   "count": 241,
+   "new": []
+  },
+  {
+   "seed": "gotcha day gifts",
+   "count": 48,
+   "new": []
+  },
+  {
+   "seed": "dog adoption gifts",
+   "count": 26,
+   "new": []
+  },
+  {
+   "seed": "rescue dog gifts",
+   "count": 25,
+   "new": []
+  },
+  {
+   "seed": "senior dog gifts",
+   "count": 35,
+   "new": []
+  },
+  {
+   "seed": "bird lover gifts",
+   "count": 76,
+   "new": []
+  },
+  {
+   "seed": "frog lover gifts",
+   "count": 11,
+   "new": []
+  },
+  {
+   "seed": "cat self groomer",
+   "count": 158,
+   "new": []
+  },
+  {
+   "seed": "dog toothbrush finger",
+   "count": 88,
+   "new": []
+  },
+  {
+   "seed": "dog grooming table",
+   "count": 290,
+   "new": []
+  },
+  {
+   "seed": "pet grooming vacuum",
+   "count": 248,
+   "new": []
+  },
+  {
+   "seed": "dog bath brush",
+   "count": 226,
+   "new": []
+  }
+ ]
+}

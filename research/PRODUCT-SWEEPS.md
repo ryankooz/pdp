@@ -11949,3 +11949,37 @@
 | portable dog bath tub | 37 | first pass |
 | pet shower sprayer | 90 | first pass |
 | dog hair dryer | 279 | — |
+
+## Sweep 704 (2026-12-16 14:43 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| puppy shower | 241 | first pass |
+| gotcha day gifts | 48 | first pass |
+| dog adoption gifts | 26 | first pass |
+| rescue dog gifts | 25 | first pass |
+| senior dog gifts | 35 | first pass |
+| bird lover gifts | 76 | first pass |
+| frog lover gifts | 11 | first pass |
+| cat self groomer | 158 | first pass |
+| dog toothbrush finger | 88 | first pass |
+| dog grooming table | 290 | first pass |
+| pet grooming vacuum | 248 | first pass |
+| dog bath brush | 226 | first pass |
+
+## Sweep 705 (2026-12-16 14:46 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mud kitchen | 319 | mud kitchen dishes for kids, mud kitchen for boys outdoor, mud kitchen hose connection, mud kitchen mocka |
+| water table for toddlers | 197 | first pass |
+| outdoor toys for toddlers | 216 | outdoor toys for toddlers 2-5 |
+| backyard games for kids | 188 | first pass |
+| sidewalk chalk paint | 116 | sidewalk chalk paint set for kids |
+| kids bug catching kit | 45 | kids bug catching kit for toddlers |
+| kids camping set | 172 | kids camping set large |
+| outdoor playhouse accessories | 35 | first pass |
+| backyard obstacle course kids | 38 | first pass |
+| sensory table | 327 | first pass |
+| crystal growing kit | 231 | first pass |
+| volcano kit for kids | 26 | first pass |

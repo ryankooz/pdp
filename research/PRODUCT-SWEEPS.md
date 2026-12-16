@@ -7563,3 +7563,37 @@
 | dress up clothes for | 277 | bulk dress up clothes for kids, dress up clothes for boys 3t, dress up clothes for boys 4t, dress up clothes for career, dress up clothes for four-year-old girls, dress up clothes for girls 6-8, dress up clothes for sisters, princess dress up clothes for little girls 3 4 5 6 year old |
 | costume trunk | 139 | costume truck hitch, trunk outfit bug gta 6, trunk outfit glitch gta 6 |
 | afraid of the dark | 217 | first pass |
+
+## Sweep 446 (2026-12-16 00:08 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pretend play toys | 222 | first pass |
+| doctor kit for kids | 215 | first pass |
+| kids tool set real | 134 | first pass |
+| toy cash register | 252 | first pass |
+| kids karaoke machine | 273 | first pass |
+| magic kit for kids | 127 | first pass |
+| dress up trunk for girls | 34 | first pass |
+| dress up clothes for boys | 61 | first pass |
+| career dress up costumes | 46 | first pass |
+| kids vet kit | 63 | first pass |
+| kids makeup vanity | 186 | first pass |
+| toy kitchen accessories | 242 | first pass |
+
+## Sweep 447 (2026-12-16 00:11 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| play food set | 273 | first pass |
+| kids grocery store playset | 46 | first pass |
+| toy camera for kids | 100 | first pass |
+| detective kit for kids | 40 | first pass |
+| spy kit for kids | 78 | first pass |
+| kids metal detector | 219 | first pass |
+| kids gardening set | 197 | first pass |
+| kids baking set real | 85 | first pass |
+| kids science lab | 173 | first pass |
+| kids wont stay in bed | 36 | first pass |
+| toddler wont stay in bed | 102 | toddler won't stay in bed in morning |
+| kids bedtime routine | 54 | first pass |

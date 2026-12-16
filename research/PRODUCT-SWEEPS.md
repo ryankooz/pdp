@@ -7597,3 +7597,37 @@
 | kids wont stay in bed | 36 | first pass |
 | toddler wont stay in bed | 102 | toddler won't stay in bed in morning |
 | kids bedtime routine | 54 | first pass |
+
+## Sweep 448 (2026-12-16 00:15 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sleep headphones | 293 | first pass |
+| sleep headband | 268 | first pass |
+| mouth tape for sleeping | 332 | first pass |
+| cooling sheets | 328 | first pass |
+| body pillow | 347 | first pass |
+| bed fan | 252 | first pass |
+| under bed light | 104 | first pass |
+| ear plugs for sleeping | 313 | first pass |
+| blackout sleep mask | 223 | first pass |
+| silk sleep set | 198 | first pass |
+| satin bonnet | 332 | first pass |
+| silk scrunchies | 315 | first pass |
+
+## Sweep 449 (2026-12-16 00:18 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pillow spray | 274 | first pass |
+| sleep kit gift | 26 | first pass |
+| bedtime gift basket | 13 | first pass |
+| cozy night in basket | 21 | first pass |
+| breakfast in bed tray | 171 | first pass |
+| reading pillow with arms | 182 | first pass |
+| bed wedge pillow | 287 | first pass |
+| lap desk for bed | 237 | first pass |
+| bedside caddy | 319 | first pass |
+| bed sheet clips | 211 | first pass |
+| kids morning routine | 170 | first pass |
+| chore chart for kids | 229 | chore chart for kids poster |

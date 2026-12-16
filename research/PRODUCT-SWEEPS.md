@@ -11235,3 +11235,37 @@
 | nursery decor | 303 | nursery decor alphabet, nursery decor boho, nursery decor circus, nursery decor girl boho, nursery decor in taupe color with storage bag, nursery decor pond, nursery decor rustic boys, nursery decor stars |
 | murder mystery game for adults | 196 | first pass |
 | murder mystery date night | 91 | first pass |
+
+## Sweep 662 (2026-12-16 12:18 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| laundry room organization | 335 | first pass |
+| laundry basket aesthetic | 55 | first pass |
+| drying rack | 344 | first pass |
+| lint roller | 347 | first pass |
+| sweater shaver | 300 | first pass |
+| clothes steamer | 341 | first pass |
+| stain remover pen | 243 | first pass |
+| sock organizer | 232 | first pass |
+| closet organization ideas | 189 | first pass |
+| purse organizer for closet | 141 | first pass |
+| jewelry organizer wall | 192 | first pass |
+| kitchen drawer organizer | 317 | first pass |
+
+## Sweep 663 (2026-12-16 12:21 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| escape room in a box | 192 | escape room in a box for couples, escape room in a box nph |
+| escape room kit for adults | 51 | first pass |
+| cold case files game | 51 | first pass |
+| true crime gifts | 127 | true crime gifts bulk |
+| detective kit for adults | 14 | first pass |
+| mystery box for couples | 68 | first pass |
+| puzzle game for couples | 154 | first pass |
+| scavenger hunt for adults | 188 | first pass |
+| treasure hunt kit | 61 | first pass |
+| cipher puzzle box | 12 | first pass |
+| irish gifts for dad | 13 | first pass |
+| family crest gifts | 44 | first pass |

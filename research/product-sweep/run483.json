@@ -1,0 +1,81 @@
+{
+ "run": 483,
+ "rows": [
+  {
+   "seed": "hospital bag for mom",
+   "count": 149,
+   "new": []
+  },
+  {
+   "seed": "labor and delivery gift",
+   "count": 63,
+   "new": []
+  },
+  {
+   "seed": "postpartum gift box",
+   "count": 84,
+   "new": []
+  },
+  {
+   "seed": "chemo care package",
+   "count": 105,
+   "new": []
+  },
+  {
+   "seed": "care package for teen",
+   "count": 64,
+   "new": []
+  },
+  {
+   "seed": "care package for cancer patient",
+   "count": 56,
+   "new": []
+  },
+  {
+   "seed": "recovery gift box",
+   "count": 81,
+   "new": []
+  },
+  {
+   "seed": "just because gift box",
+   "count": 14,
+   "new": []
+  },
+  {
+   "seed": "thinking of you gift box",
+   "count": 39,
+   "new": []
+  },
+  {
+   "seed": "calligraphy kit",
+   "count": 216,
+   "new": [
+    "calligraphy set plotube"
+   ]
+  },
+  {
+   "seed": "wax seal kit",
+   "count": 330,
+   "new": [
+    "wax seal kit a stamp",
+    "wax seal kit botanical",
+    "wax seal kit cross",
+    "wax seal kit for girls",
+    "wax seal kit gift set",
+    "wax seal kit initial k",
+    "wax seal kit letter a",
+    "wax seal kit letter t",
+    "wax seal kit letter v",
+    "wax seal kit rose",
+    "wax seal kit with warming spoon"
+   ]
+  },
+  {
+   "seed": "letter writing set",
+   "count": 219,
+   "new": [
+    "letter writing set girls cats"
+   ]
+  }
+ ]
+}

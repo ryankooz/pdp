@@ -1,0 +1,65 @@
+{
+ "run": 482,
+ "rows": [
+  {
+   "seed": "hostess gift",
+   "count": 312,
+   "new": []
+  },
+  {
+   "seed": "housewarming gift basket",
+   "count": 118,
+   "new": []
+  },
+  {
+   "seed": "thank you gift basket",
+   "count": 200,
+   "new": []
+  },
+  {
+   "seed": "sympathy gift basket alternative",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "get well soon gift basket",
+   "count": 94,
+   "new": []
+  },
+  {
+   "seed": "care package for her",
+   "count": 126,
+   "new": []
+  },
+  {
+   "seed": "care package for him",
+   "count": 36,
+   "new": []
+  },
+  {
+   "seed": "self care package",
+   "count": 212,
+   "new": []
+  },
+  {
+   "seed": "finals week care package",
+   "count": 42,
+   "new": []
+  },
+  {
+   "seed": "missionary care package",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "care package for new mom",
+   "count": 83,
+   "new": []
+  },
+  {
+   "seed": "care package for someone after surgery",
+   "count": 62,
+   "new": []
+  }
+ ]
+}

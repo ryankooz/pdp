@@ -8175,3 +8175,37 @@
 | sticker book | 344 | puffy sticker book melissa and doug, sticker book little, sticker book my little pony, sticker book with letters |
 | stationery set | 334 | stationery set black cat, stationery set ducks, stationery set lisa frank, stationery set monogram a, stationery set witchy |
 | fountain pen | 344 | fountain pen jinhao 9019, fountain pen mini |
+
+## Sweep 482 (2026-12-16 02:11 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| hostess gift | 312 | first pass |
+| housewarming gift basket | 118 | first pass |
+| thank you gift basket | 200 | first pass |
+| sympathy gift basket alternative | 0 | — |
+| get well soon gift basket | 94 | first pass |
+| care package for her | 126 | first pass |
+| care package for him | 36 | first pass |
+| self care package | 212 | first pass |
+| finals week care package | 42 | first pass |
+| missionary care package | 15 | first pass |
+| care package for new mom | 83 | first pass |
+| care package for someone after surgery | 62 | first pass |
+
+## Sweep 483 (2026-12-16 02:14 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| hospital bag for mom | 149 | first pass |
+| labor and delivery gift | 63 | first pass |
+| postpartum gift box | 84 | first pass |
+| chemo care package | 105 | first pass |
+| care package for teen | 64 | first pass |
+| care package for cancer patient | 56 | first pass |
+| recovery gift box | 81 | first pass |
+| just because gift box | 14 | first pass |
+| thinking of you gift box | 39 | first pass |
+| calligraphy kit | 216 | calligraphy set plotube |
+| wax seal kit | 330 | wax seal kit a stamp, wax seal kit botanical, wax seal kit cross, wax seal kit for girls, wax seal kit gift set, wax seal kit initial k, wax seal kit letter a, wax seal kit letter t, wax seal kit letter v, wax seal kit rose, wax seal kit with warming spoon |
+| letter writing set | 219 | letter writing set girls cats |

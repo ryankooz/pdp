@@ -8855,3 +8855,37 @@
 | hand warmers rechargeable | 368 | hand warmers rechargeable best rated, hand warmers rechargeable elegant, hand warmers rechargeable high quality, hand warmers rechargeable horse, hand warmers rechargeable kids cat, hand warmers rechargeable osmo, hand warmers rechargeable realtree, hand warmers rechargeable with clip, lee valley rechargeable hand warmers, portable hand warmers rechargeable for women |
 | heated jacket | 354 | heated jacket dual control zones, heated jacket electrician, heated jacket genovega, heated jacket gerbing, heated jacket girls 10-12, heated jacket gloves, heated jacket gor men, heated jacket gray, heated jacket green, heated jacket grey, heated jacket in pink, heated jacket men camo |
 | heated blanket | 346 | bedsure heated blanket king size, electric heated blankets, heated blanket bubble, heated blanket gift box, heated blanket minky, heated blankets, heated blankets and throws, heated blankets for adults, heated blankets full size, queen size heated blankets, wearable heated blankets, wearable heated blankets for women |
+
+## Sweep 522 (2026-12-16 04:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for him under 25 | 78 | first pass |
+| gifts for her under 25 | 105 | first pass |
+| gifts under 10 dollars | 208 | first pass |
+| gifts under 20 for coworkers | 116 | first pass |
+| white elephant gifts 2026 | 38 | first pass |
+| white elephant gifts under 25 | 210 | first pass |
+| yankee swap gift | 210 | first pass |
+| dirty santa gift | 261 | first pass |
+| funny gag gifts | 306 | first pass |
+| prank gifts | 271 | first pass |
+| funny mugs | 319 | first pass |
+| funny socks | 356 | first pass |
+
+## Sweep 523 (2026-12-16 04:29 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| secret santa gift ideas | 204 | first pass |
+| stocking stuffers for adults | 371 | first pass |
+| stocking stuffers for men | 351 | first pass |
+| stocking stuffers for women | 377 | first pass |
+| stocking stuffers for kids | 378 | first pass |
+| gift card holder ideas | 74 | first pass |
+| money gift ideas creative | 19 | first pass |
+| heated seat cushion | 294 | heated seat cushion bmw 2014 435, heated seat cushion homedics, heated seat cushion pad for car, thaw heated seat pad instructions |
+| heated hat | 284 | heated hat for bald men, heated hat gloves and scarf for women, heated hat gloves for men, heated hat woman |
+| heated scarf | 342 | dreamland heated scarf review, heated scarf cheap, heated scarf for men and women, heated scarf gift set, heated scarf gray, heated scarf hand warmer, heated scarf hat gloves, heated scarf men rechargeable, heated scarf rechargeable men, heated scarf with pockets for women, heated shawl made in usa, warm infinity scarf |
+| heated mouse pad | 134 | heated mouse pad hand warmer, usb mouse hand warmer for desk office |
+| heated slippers | 318 | heated otter slippers, heated slippers arch support, heated slippers battery pack, heated slippers for men size 12, heated slippers for woman, heated slippers men size 14, heated slippers neuropathy, heated slippers rechargeable mens 12, heated slippers remote, heated slippers temu, plug-in heated slippers women |

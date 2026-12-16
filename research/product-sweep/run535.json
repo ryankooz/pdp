@@ -1,0 +1,85 @@
+{
+ "run": 535,
+ "rows": [
+  {
+   "seed": "golf bag tag personalized",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "golf birthday party",
+   "count": 181,
+   "new": []
+  },
+  {
+   "seed": "golf retirement gift",
+   "count": 37,
+   "new": []
+  },
+  {
+   "seed": "hole in one gift",
+   "count": 50,
+   "new": []
+  },
+  {
+   "seed": "golf ball display case",
+   "count": 169,
+   "new": []
+  },
+  {
+   "seed": "golf score counter",
+   "count": 127,
+   "new": []
+  },
+  {
+   "seed": "pickleball bag",
+   "count": 316,
+   "new": []
+  },
+  {
+   "seed": "tennis bag women",
+   "count": 102,
+   "new": []
+  },
+  {
+   "seed": "padel racket",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "memorial gift for",
+   "count": 263,
+   "new": [
+    "memorial gift for a loss of a brother",
+    "memorial gift for a son",
+    "memorial gift for friend who lost dad",
+    "memorial gift for husband passing",
+    "memorial gift for mom loss",
+    "memorial gift for parent loss",
+    "sympathy gift for man who lost mother"
+   ]
+  },
+  {
+   "seed": "memorial garden stone",
+   "count": 136,
+   "new": [
+    "dad memorial garden stone",
+    "memorial garden stone for cats"
+   ]
+  },
+  {
+   "seed": "memorial ornament",
+   "count": 308,
+   "new": [
+    "memorial ornament box",
+    "memorial ornament mo",
+    "memorial ornament nanny personalized",
+    "memorial ornament no picture",
+    "memorial ornament with picture frame",
+    "memorial ornament with title and name",
+    "memorial ornaments keepsake",
+    "memorial ornaments outdoor"
+   ]
+  }
+ ]
+}

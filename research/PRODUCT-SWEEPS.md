@@ -9059,3 +9059,37 @@
 | loss of child gift | 41 | first pass |
 | miscarriage gift | 125 | miscarriage gift for grandparents |
 | in memory of | 347 | in memory of a brother, in memory of daughter gifts, in memory of dom brown, in memory of dom brown gofundme, in memory of friend gifts, in memory of grandpa necklace, in memory of punch, in memory of son ornament, in memory of window decal custom |
+
+## Sweep 534 (2026-12-16 05:06 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| golf gifts for men | 275 | first pass |
+| golf gifts for women | 210 | first pass |
+| golf ball personalized | 149 | first pass |
+| golf towel personalized | 49 | first pass |
+| golf divot tool | 255 | first pass |
+| golf accessories gift set | 19 | first pass |
+| golf putting mat | 262 | first pass |
+| golf ball marker | 334 | first pass |
+| golf cart cooler | 207 | first pass |
+| golf headcovers | 291 | first pass |
+| golf tee holder | 216 | first pass |
+| golf trip essentials | 34 | first pass |
+
+## Sweep 535 (2026-12-16 05:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| golf bag tag personalized | 15 | first pass |
+| golf birthday party | 181 | first pass |
+| golf retirement gift | 37 | first pass |
+| hole in one gift | 50 | first pass |
+| golf ball display case | 169 | first pass |
+| golf score counter | 127 | first pass |
+| pickleball bag | 316 | first pass |
+| tennis bag women | 102 | first pass |
+| padel racket | 324 | first pass |
+| memorial gift for | 263 | memorial gift for a loss of a brother, memorial gift for a son, memorial gift for friend who lost dad, memorial gift for husband passing, memorial gift for mom loss, memorial gift for parent loss, sympathy gift for man who lost mother |
+| memorial garden stone | 136 | dad memorial garden stone, memorial garden stone for cats |
+| memorial ornament | 308 | memorial ornament box, memorial ornament mo, memorial ornament nanny personalized, memorial ornament no picture, memorial ornament with picture frame, memorial ornament with title and name, memorial ornaments keepsake, memorial ornaments outdoor |

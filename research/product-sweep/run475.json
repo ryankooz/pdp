@@ -1,0 +1,79 @@
+{
+ "run": 475,
+ "rows": [
+  {
+   "seed": "leprechaun gifts",
+   "count": 102,
+   "new": []
+  },
+  {
+   "seed": "st patricks day class gifts",
+   "count": 8,
+   "new": []
+  },
+  {
+   "seed": "lucky charm bracelet",
+   "count": 190,
+   "new": []
+  },
+  {
+   "seed": "shamrock earrings",
+   "count": 197,
+   "new": []
+  },
+  {
+   "seed": "st patricks day hat",
+   "count": 171,
+   "new": []
+  },
+  {
+   "seed": "irish blessing sign",
+   "count": 18,
+   "new": []
+  },
+  {
+   "seed": "march madness bracket board",
+   "count": 10,
+   "new": []
+  },
+  {
+   "seed": "bracket challenge trophy",
+   "count": 24,
+   "new": []
+  },
+  {
+   "seed": "mp3 player",
+   "count": 329,
+   "new": [
+    "mp3 player built in speaker",
+    "mp3 player digital music player",
+    "mp3 player high sound quality",
+    "mp3 player mighty",
+    "mp3 player parental controls",
+    "mp3 player radio fm",
+    "mp3 player tf card",
+    "mp3 player that connects to phone"
+   ]
+  },
+  {
+   "seed": "alarm clock without phone",
+   "count": 9,
+   "new": []
+  },
+  {
+   "seed": "new years resolution",
+   "count": 256,
+   "new": [
+    "new years resolution bulk",
+    "new years resolution shirt baby"
+   ]
+  },
+  {
+   "seed": "new year new me",
+   "count": 209,
+   "new": [
+    "new year new me decorations 2027"
+   ]
+  }
+ ]
+}

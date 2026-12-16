@@ -8039,3 +8039,37 @@
 | polaroid | 310 | polaroid onestep sx-70 camera, polaroid ornaments, polaroid room decor, polaroid snap touch, polaroid sx 70 film |
 | instant camera | 337 | instant camera camera, instant camera kids color photos, instant camera refill roll, instant camera selfie, polaroid instant camera film |
 | cassette player | 318 | cassette player mini, cassette player radio portable, cassette player with belt clip, sony cd cassette player am/fm radio |
+
+## Sweep 474 (2026-12-16 01:43 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| football squares board | 66 | first pass |
+| super bowl squares board | 37 | first pass |
+| game day party decorations | 14 | first pass |
+| football party decorations | 277 | first pass |
+| football party supplies | 125 | first pass |
+| tailgate party kit | 10 | first pass |
+| fantasy football last place punishment | 20 | first pass |
+| football snack stadium | 64 | first pass |
+| game day banner | 52 | first pass |
+| st patricks day shirt | 217 | first pass |
+| st patricks day decorations | 186 | first pass |
+| st patricks day kids | 177 | first pass |
+
+## Sweep 475 (2026-12-16 01:46 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| leprechaun gifts | 102 | first pass |
+| st patricks day class gifts | 8 | first pass |
+| lucky charm bracelet | 190 | first pass |
+| shamrock earrings | 197 | first pass |
+| st patricks day hat | 171 | first pass |
+| irish blessing sign | 18 | first pass |
+| march madness bracket board | 10 | first pass |
+| bracket challenge trophy | 24 | first pass |
+| mp3 player | 329 | mp3 player built in speaker, mp3 player digital music player, mp3 player high sound quality, mp3 player mighty, mp3 player parental controls, mp3 player radio fm, mp3 player tf card, mp3 player that connects to phone |
+| alarm clock without phone | 9 | first pass |
+| new years resolution | 256 | new years resolution bulk, new years resolution shirt baby |
+| new year new me | 209 | new year new me decorations 2027 |

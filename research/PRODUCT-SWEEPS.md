@@ -8549,3 +8549,37 @@
 | snuffle mat | 308 | snuffle mat beagle, snuffle mat dachshund, snuffle mat that sticks to floor, snuffle mat treats for puppies |
 | cat enrichment | 259 | cat enrichment frozen, cat enrichment pool, cat enrichment puze, cat enrichment set, cat enrichment toys for indoor cats treats |
 | bird toys | 295 | bird toys electronic, bird toys mids, bird toys rope perch with bell colorful bird chewing, bird toys sola balls, bird toys to make yourself, bird toys to shred, bird toys wicker balls, bird toys wooden blocks, cat bird toys for indoor cats |
+
+## Sweep 504 (2026-12-16 03:25 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| kids reward chart | 176 | first pass |
+| sticker chart for kids | 185 | first pass |
+| potty training reward | 141 | first pass |
+| potty training watch | 170 | first pass |
+| toddler busy board | 234 | first pass |
+| toddler learning tablet | 133 | first pass |
+| alphabet flash cards | 242 | first pass |
+| sight word games | 199 | first pass |
+| reading games for kindergarten | 93 | first pass |
+| math games for kids | 220 | first pass |
+| handwriting practice | 282 | first pass |
+| kids desk organizer | 151 | first pass |
+
+## Sweep 505 (2026-12-16 03:28 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| kids planner | 246 | first pass |
+| kids journal | 302 | first pass |
+| kids allowance jar | 9 | first pass |
+| piggy bank personalized | 96 | first pass |
+| kids wallet | 337 | first pass |
+| kids karaoke | 287 | first pass |
+| kids microphone | 284 | first pass |
+| things to do when bored at home | 162 | first pass |
+| hobbies for women | 198 | first pass |
+| hobbies for men | 188 | — |
+| hobbies to try | 196 | first pass |
+| new hobby ideas | 33 | first pass |

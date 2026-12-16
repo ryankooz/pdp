@@ -12017,3 +12017,37 @@
 | fossil dig kit | 145 | fossil dig kit for kids 5-7 |
 | gem dig kit | 125 | first pass |
 | kids science experiments kit | 32 | first pass |
+
+## Sweep 708 (2026-12-16 14:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| grandparent gifts from grandkids personalized | 3 | first pass |
+| grandma gifts personalized | 42 | first pass |
+| grandpa shirt | 292 | first pass |
+| grandparents day gifts | 138 | first pass |
+| grandparents photo gift | 20 | first pass |
+| grandma bracelet | 194 | first pass |
+| grandma necklace with grandkids names | 20 | first pass |
+| grandma ornament | 221 | first pass |
+| grandma mug | 271 | first pass |
+| grandpa mug | 232 | first pass |
+| grandparent journal | 78 | first pass |
+| story of my life journal | 41 | first pass |
+
+## Sweep 709 (2026-12-16 15:02 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| memoir journal | 86 | first pass |
+| ask grandpa journal | 0 | — |
+| storyworth alternative | 14 | first pass |
+| potion kit for kids | 76 | first pass |
+| kids slime kit | 70 | first pass |
+| kids terrarium kit | 59 | first pass |
+| stem kits for kids | 192 | first pass |
+| kids craft kits | 282 | first pass |
+| jewelry making kit for girls | 71 | jewelry making kit for girls barbie |
+| friendship bracelet kit | 312 | friendship bracelet kit glow in the dark |
+| nail polish kit for kids | 45 | first pass |
+| makeup kit for girls | 287 | makeup kit for girls age 4, makeup kit for girls bluey, makeup kit for girls for vanity |

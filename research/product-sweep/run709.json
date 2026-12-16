@@ -1,0 +1,73 @@
+{
+ "run": 709,
+ "rows": [
+  {
+   "seed": "memoir journal",
+   "count": 86,
+   "new": []
+  },
+  {
+   "seed": "ask grandpa journal",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "storyworth alternative",
+   "count": 14,
+   "new": []
+  },
+  {
+   "seed": "potion kit for kids",
+   "count": 76,
+   "new": []
+  },
+  {
+   "seed": "kids slime kit",
+   "count": 70,
+   "new": []
+  },
+  {
+   "seed": "kids terrarium kit",
+   "count": 59,
+   "new": []
+  },
+  {
+   "seed": "stem kits for kids",
+   "count": 192,
+   "new": []
+  },
+  {
+   "seed": "kids craft kits",
+   "count": 282,
+   "new": []
+  },
+  {
+   "seed": "jewelry making kit for girls",
+   "count": 71,
+   "new": [
+    "jewelry making kit for girls barbie"
+   ]
+  },
+  {
+   "seed": "friendship bracelet kit",
+   "count": 312,
+   "new": [
+    "friendship bracelet kit glow in the dark"
+   ]
+  },
+  {
+   "seed": "nail polish kit for kids",
+   "count": 45,
+   "new": []
+  },
+  {
+   "seed": "makeup kit for girls",
+   "count": 287,
+   "new": [
+    "makeup kit for girls age 4",
+    "makeup kit for girls bluey",
+    "makeup kit for girls for vanity"
+   ]
+  }
+ ]
+}

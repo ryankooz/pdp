@@ -9229,3 +9229,37 @@
 | cat wall shelves | 269 | cat wall shelves stars |
 | cat tree for large cats | 204 | cat tree for large cat extra wide stable base, cat tree for large cats tan |
 | cat bed heated | 236 | — |
+
+## Sweep 544 (2026-12-16 05:39 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| first communion gifts | 199 | first pass |
+| godmother gifts | 163 | first pass |
+| confirmation gifts for boys | 116 | first pass |
+| rosary personalized | 95 | first pass |
+| cross necklace for boys | 270 | first pass |
+| prayer journal for teens | 32 | first pass |
+| bible case for kids | 22 | first pass |
+| kids bible personalized | 21 | first pass |
+| vacation bible school decorations | 7 | first pass |
+| church volunteer gifts | 20 | first pass |
+| christian t shirts | 269 | first pass |
+| cat cave | 334 | cat cave coffee table, cat cave egg, cat cave for extra large cats, cat cave legs, cat cave natural wool self-warming hideaway for indoor cats, cat cave organic, cat cave scratch, cat cave with cover |
+
+## Sweep 545 (2026-12-16 05:42 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cat backpack | 304 | cat backpack strap, cat backpack stuffed, cat backpack theme, cat backpack toy for toddler |
+| cat stroller | 293 | first pass |
+| cat harness | 329 | cat harness camera, cat harness ducks, cat harness escape proof kitten, cat harness for large cats, cat harness guy, cat harness halypet, cat harness n leash, cat harness roman, cat harness snoopy |
+| cat leash training | 47 | first pass |
+| cat grass kit | 117 | first pass |
+| cat litter box furniture | 267 | cat litter box furniture beige, cat litter box furniture hidden 25 length, cat litter box furniture small opening, cat litter box furniture snap together, cat litter box furniture wicker |
+| self cleaning litter box | 319 | self cleaning litter box brown, self cleaning litter box deep, self cleaning litter box doel, self cleaning litter box odor, self cleaning litter box slim, self cleaning litter box whisker |
+| litter box enclosure | 301 | cat litter box enclosure dog proof, cat litter box enclosure two boxes, double cat litter box enclosure furniture, litter box enclosure decorative, litter box enclosure door, litter box enclosure entry way, litter box enclosure left side entry, litter box enclosure on legs |
+| cat feeding station | 217 | cat feeding station buffet, cat feeding station dresser |
+| automatic cat feeder | 326 | automatic cat feeder blue, automatic cat feeder extra bowl, automatic cat feeder gallon, automatic cat feeder gravity pink, automatic cat feeder plastic, automatic cat feeder sensor, outdoor automatic cat feeder raccoon proof |
+| multi pet household | 22 | first pass |
+| dog and cat | 374 | dog and cat blanket for couch, dog and cat blankets, dog and cat encyclopedia, dog and cat food bowls, dog and cat hologram toy, dog and cat inflatable, dog and cat keychains 2 friend, dog and cat matching sweaters, dog and cat nail grinder, dog and cat pens, dog and cat repellent granules, dog and cat water fountain filters |

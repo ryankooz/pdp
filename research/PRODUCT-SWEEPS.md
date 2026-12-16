@@ -9977,3 +9977,37 @@
 | christian home decor | 173 | christian home decor painting |
 | christian wall art | 291 | christian wall art eagle, christian wall art mural, christian wall art subtle, christian wall art with turquoise |
 | prayer box | 258 | prayer box necklace jewish |
+
+## Sweep 588 (2026-12-16 08:08 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cousin camp ideas | 20 | first pass |
+| grandparent camp | 69 | first pass |
+| cousin camp shirts | 14 | first pass |
+| grandkids sleepover kit | 0 | — |
+| grandma's house rules sign | 4 | first pass |
+| grandkids room ideas | 17 | first pass |
+| grandparents activity box | 0 | — |
+| grandma camp activities | 9 | first pass |
+| grandpa and me activities | 3 | first pass |
+| grandkids gifts from grandparents | 19 | first pass |
+| long distance grandparent ideas | 3 | first pass |
+| grandparents day crafts | 129 | first pass |
+
+## Sweep 589 (2026-12-16 08:11 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| grandparent kit for visits | 0 | — |
+| grandma's toy box | 16 | first pass |
+| grandkids photo frame | 83 | first pass |
+| grandkids handprint art | 10 | first pass |
+| nana and me book | 35 | first pass |
+| papa and me book | 50 | first pass |
+| grandkids memory jar | 0 | — |
+| grandma bag for grandkids | 1 | first pass |
+| grandparent bucket list | 3 | first pass |
+| grandkid sleepover activities | 1 | first pass |
+| grandparents gift basket | 21 | first pass |
+| grandma brag book | 24 | first pass |

@@ -11099,3 +11099,37 @@
 | fathers day for stepdad | 90 | first pass |
 | fathers day memorial | 50 | first pass |
 | dad birthday gift | 327 | dad birthday gift dog, dad birthday gift gaming, dad birthday gift garden, dad birthday gift harley davidson, dad birthday gift harry potter, dad birthday gift kitchen, dad birthday gift multitool, dad birthday gift pickleball, dad birthday gift smoker, dad birthday gift under 3 |
+
+## Sweep 654 (2026-12-16 11:51 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pta gifts | 58 | first pass |
+| school staff appreciation | 81 | first pass |
+| bus driver gifts | 140 | first pass |
+| crossing guard gifts | 26 | first pass |
+| school counselor gifts | 61 | first pass |
+| speech therapist gifts | 51 | first pass |
+| occupational therapist gifts | 45 | first pass |
+| physical therapist gifts | 72 | first pass |
+| dental hygienist gifts | 71 | first pass |
+| pharmacist gifts | 165 | first pass |
+| vet tech gifts | 99 | first pass |
+| dispatcher gifts | 53 | first pass |
+
+## Sweep 655 (2026-12-16 11:54 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| 911 dispatcher week | 32 | first pass |
+| correctional officer gifts | 31 | first pass |
+| mail carrier gifts | 44 | first pass |
+| ups driver gifts | 10 | first pass |
+| gifts for dad from daughter | 218 | gifts for dad from daughter and grandkids, gifts for dad from daughter crochet, gifts for dad from daughter in heaven, gifts for dad from daughter runner |
+| gifts for dad from son | 128 | — |
+| gifts for father in law | 242 | gifts for father in law christmas who hunts, gifts for father in law from son in law christmas, gifts for father in law garage, gifts for father in law gun |
+| grandpa gifts from grandkids | 36 | first pass |
+| papa gifts | 237 | papa gifts alcohol, papa gifts beanie, papa gifts beer, papa gifts bookmark, papa gifts cars, papa gifts coffee, papa gifts cooking, papa gifts español, papa gifts for xmas, papa gifts kitchen, papa gifts mechanic |
+| expecting dad | 151 | expecting dad onesie |
+| dad to be gifts | 209 | dad to be gifts under 10 |
+| mom to be gifts | 205 | gifts for mom to be in south africa |

@@ -11031,3 +11031,37 @@
 | dad car essentials | 6 | first pass |
 | dad gadgets | 227 | first pass |
 | mothers day gift basket | 135 | mothers day gift basket coffee |
+
+## Sweep 650 (2026-12-16 11:37 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| daughter in law gifts | 206 | first pass |
+| son in law gifts | 173 | first pass |
+| mother in law gifts | 286 | first pass |
+| father in law gifts | 236 | first pass |
+| bonus mom gifts | 51 | first pass |
+| little brother gifts | 96 | first pass |
+| twin gifts | 191 | first pass |
+| sibling gifts | 223 | first pass |
+| grandson gifts | 139 | first pass |
+| granddaughter gifts | 168 | first pass |
+| great grandma gifts | 160 | first pass |
+| first mothers day gift | 152 | first pass |
+
+## Sweep 651 (2026-12-16 11:40 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mothers day gifts for mother in law | 51 | first pass |
+| mothers day gifts for sister | 67 | first pass |
+| mothers day gifts for aunt | 17 | first pass |
+| mothers day flowers alternative | 2 | first pass |
+| mothers day jewelry | 185 | first pass |
+| mothers day blanket | 62 | first pass |
+| mothers day personalized | 154 | first pass |
+| mothers day crafts for kids | 165 | first pass |
+| mothers day brunch | 205 | first pass |
+| mothers day for dog mom | 62 | first pass |
+| mothers day for cat mom | 24 | first pass |
+| mothers day for stepmom | 63 | first pass |

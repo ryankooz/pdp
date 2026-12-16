@@ -12391,3 +12391,37 @@
 | easter bunny footprints | 104 | first pass |
 | baby's first easter | 142 | first pass |
 | easter gifts for grandkids | 21 | first pass |
+
+## Sweep 730 (2026-12-16 16:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| flight attendant gifts | 101 | first pass |
+| pilot gifts for men | 24 | first pass |
+| luggage tags personalized | 145 | first pass |
+| national park gifts | 163 | first pass |
+| national park passport book | 115 | first pass |
+| baker gifts | 249 | first pass |
+| chef gifts for men | 25 | first pass |
+| tea lover gift set | 33 | first pass |
+| barista gifts | 201 | first pass |
+| bbq gifts for men | 52 | first pass |
+| cast iron accessories | 176 | first pass |
+| charcuterie board accessories | 96 | first pass |
+
+## Sweep 731 (2026-12-16 16:19 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| grilling apron personalized | 12 | first pass |
+| beach bag accessories | 55 | first pass |
+| easter basket for husband | 104 | first pass |
+| easter activities for kids | 194 | first pass |
+| kids art display | 189 | first pass |
+| kids artwork storage | 61 | first pass |
+| toy storage ideas | 170 | first pass |
+| stuffed animal storage | 307 | stuffed animal storage canada, stuffed animal storage lights, stuffed animal storage macrame blue, stuffed animal storage moving |
+| playroom organization | 201 | first pass |
+| book display for kids | 40 | first pass |
+| kids closet organizer | 154 | kids closet organizer days of the week |
+| toy rotation | 173 | first pass |

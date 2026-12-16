@@ -1,0 +1,65 @@
+{
+ "run": 730,
+ "rows": [
+  {
+   "seed": "flight attendant gifts",
+   "count": 101,
+   "new": []
+  },
+  {
+   "seed": "pilot gifts for men",
+   "count": 24,
+   "new": []
+  },
+  {
+   "seed": "luggage tags personalized",
+   "count": 145,
+   "new": []
+  },
+  {
+   "seed": "national park gifts",
+   "count": 163,
+   "new": []
+  },
+  {
+   "seed": "national park passport book",
+   "count": 115,
+   "new": []
+  },
+  {
+   "seed": "baker gifts",
+   "count": 249,
+   "new": []
+  },
+  {
+   "seed": "chef gifts for men",
+   "count": 25,
+   "new": []
+  },
+  {
+   "seed": "tea lover gift set",
+   "count": 33,
+   "new": []
+  },
+  {
+   "seed": "barista gifts",
+   "count": 201,
+   "new": []
+  },
+  {
+   "seed": "bbq gifts for men",
+   "count": 52,
+   "new": []
+  },
+  {
+   "seed": "cast iron accessories",
+   "count": 176,
+   "new": []
+  },
+  {
+   "seed": "charcuterie board accessories",
+   "count": 96,
+   "new": []
+  }
+ ]
+}

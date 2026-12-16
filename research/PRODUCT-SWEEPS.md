@@ -8005,3 +8005,37 @@
 | milestone cards for baby | 31 | first pass |
 | baby first year photo frame | 52 | first pass |
 | first birthday time capsule | 45 | first pass |
+
+## Sweep 472 (2026-12-16 01:36 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| valentines gifts for coworkers bulk | 3 | first pass |
+| valentines class gifts | 57 | first pass |
+| galentines party kit | 8 | first pass |
+| valentine card box kit | 5 | first pass |
+| valentines gift for boyfriend personalized | 9 | first pass |
+| valentines gift for wife personalized | 7 | first pass |
+| couples game night | 132 | first pass |
+| long distance relationship gift | 153 | first pass |
+| love coupon book | 36 | first pass |
+| reasons why i love you jar | 64 | first pass |
+| custom star map | 158 | first pass |
+| custom song plaque | 42 | first pass |
+
+## Sweep 473 (2026-12-16 01:40 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| spotify plaque | 211 | first pass |
+| our song frame | 8 | first pass |
+| personalized couple puzzle | 7 | first pass |
+| first valentines day baby | 73 | first pass |
+| landline phone for | 247 | landline phone for seniors with pictures |
+| typewriter | 359 | typewriter diamond art, typewriter drawband, typewriter for tablet, typewriter gloves, typewriter ibm selectric, typewriter light up keyboard, typewriter non electric, typewriter ornament blue, typewriter wooden puzzle |
+| record player | 328 | record player dresser, record player earrings, record player electric, record player emerald green, record player equipment, vintage record player stand, vinyl record player lego set |
+| film camera | 349 | film camera black and white, film camera paper |
+| disposable camera | 346 | disposable camera adult, disposable camera blind box, disposable camera cameras for parties, disposable camera camp snap, disposable camera for kids 8-12, disposable camera holiday, disposable camera non disposable, disposable camera photo book, disposable camera silver, disposable camera with filter, disposable camera with strap |
+| polaroid | 310 | polaroid onestep sx-70 camera, polaroid ornaments, polaroid room decor, polaroid snap touch, polaroid sx 70 film |
+| instant camera | 337 | instant camera camera, instant camera kids color photos, instant camera refill roll, instant camera selfie, polaroid instant camera film |
+| cassette player | 318 | cassette player mini, cassette player radio portable, cassette player with belt clip, sony cd cassette player am/fm radio |

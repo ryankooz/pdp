@@ -12153,3 +12153,37 @@
 | bow gifts | 205 | how to make a simple bow for gift |
 | coquette gifts | 66 | coquette gifts for girlfriend, coquette gifts girls |
 | smiley face decor | 114 | first pass |
+
+## Sweep 716 (2026-12-16 15:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| baby shower backdrop | 274 | first pass |
+| gender reveal backdrop | 213 | first pass |
+| bridal shower backdrop | 144 | first pass |
+| graduation backdrop | 232 | first pass |
+| retirement backdrop | 130 | first pass |
+| sweet 16 backdrop | 114 | first pass |
+| quinceanera decorations | 199 | first pass |
+| baptism decorations | 235 | first pass |
+| first communion decorations | 167 | first pass |
+| eid decorations | 200 | first pass |
+| diwali decorations | 303 | first pass |
+| kwanzaa decorations | 106 | first pass |
+
+## Sweep 717 (2026-12-16 15:29 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| juneteenth decorations | 69 | first pass |
+| pride decorations | 138 | first pass |
+| mardi gras party | 211 | first pass |
+| luau party decorations | 147 | first pass |
+| fiesta decorations | 191 | first pass |
+| western party decorations | 203 | first pass |
+| camo party decorations | 36 | first pass |
+| fishing party decorations | 56 | first pass |
+| racing party decorations | 45 | first pass |
+| clean girl aesthetic gifts | 16 | first pass |
+| coastal granddaughter | 145 | first pass |
+| beachy room decor | 180 | first pass |

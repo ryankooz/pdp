@@ -11779,3 +11779,37 @@
 | travel activity kit for kids | 16 | first pass |
 | road trip activities for kids | 109 | first pass |
 | travel bingo | 196 | — |
+
+## Sweep 694 (2026-12-16 14:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| pickleball bag women | 65 | first pass |
+| pickleball party | 204 | first pass |
+| padel gifts | 122 | first pass |
+| golf party decorations | 120 | first pass |
+| bowling gifts | 155 | first pass |
+| bowling party | 281 | first pass |
+| cornhole gifts | 6 | first pass |
+| running gifts | 202 | first pass |
+| hiking gifts for women | 68 | first pass |
+| cycling gifts | 180 | first pass |
+| yoga gifts | 181 | first pass |
+| climbing gifts | 139 | first pass |
+
+## Sweep 695 (2026-12-16 14:12 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| toddler travel bag | 224 | — |
+| tablet holder for car kids | 14 | first pass |
+| busy book toddler | 179 | busy book toddlers 1-3 spanish & english |
+| sticker activity book | 291 | sticker activity book by number, sticker activity book classroom sets ages 5-8, sticker activity book for 6 year old girl, sticker activity book hot wheels, sticker activity book pipsticks |
+| water wow | 318 | water wow moana, water wow sticker |
+| reusable sticker book | 324 | reusable sticker book age 6, reusable sticker book sesame street, reusable sticker book with release paper |
+| half birthday ideas | 107 | first pass |
+| birthday crown for kids | 74 | first pass |
+| birthday sash | 333 | birthday sash lesbian, birthday sash only for girls, birthday sash running |
+| birthday board personalized | 10 | first pass |
+| birthday traditions for kids | 96 | first pass |
+| birthday banner reusable | 22 | first pass |

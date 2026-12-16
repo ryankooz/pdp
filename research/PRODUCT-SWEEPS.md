@@ -10283,3 +10283,37 @@
 | couch arm tray | 285 | couch arm tray angled, couch arm tray caddy, couch arm tray foldable, couch arm tray for thin arms, couch arm tray gold, couch arm tray with cupholder |
 | couch cup holder | 256 | couch cup holder back, couch cup holder bed, couch cup holder bed caddy, couch cup holder behind couch, couch cup holder beige, couch cup holder blue, couch cup holder extender tray, couch cup holder gaming, couch cup holder with pockets, couch cup holder with tray and dual sided storage, silicone couch cup holder |
 | sofa arm table | 205 | first pass |
+
+## Sweep 606 (2026-12-16 09:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gamer gifts for boys | 121 | first pass |
+| gamer gifts for men | 84 | first pass |
+| gamer room decor | 239 | first pass |
+| gaming room ideas | 191 | first pass |
+| controller charging station | 202 | first pass |
+| retro game console | 325 | first pass |
+| gamer snack box | 34 | first pass |
+| gamer birthday party | 195 | first pass |
+| video game party supplies | 52 | first pass |
+| gamer tumbler | 62 | first pass |
+| gamer pillow | 261 | first pass |
+| gamer blanket | 249 | first pass |
+
+## Sweep 607 (2026-12-16 09:12 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| level up birthday | 160 | first pass |
+| gaming setup for kids | 30 | first pass |
+| gamer girl gifts | 36 | first pass |
+| cozy gaming setup | 68 | first pass |
+| gaming advent calendar | 160 | first pass |
+| recliner accessories | 75 | first pass |
+| tv tray for recliner | 35 | first pass |
+| bed tray | 324 | bed desk amazon, bed tray dark, bed tray keyboard and mouse, bed tray laptop desk, bed tray sturdy |
+| lap desk | 314 | lap desk emf blocker, lap desk kids pink, lap desk large adjustable, lap desk non skid, lap desk onejiafu, lap desk rainbow |
+| over bed table | 264 | over bed table gold |
+| reading stand for bed | 59 | first pass |
+| tablet holder for bed | 139 | tablet holder for bed side, tablet holder for bed sturdy |

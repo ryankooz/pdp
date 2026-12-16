@@ -10215,3 +10215,37 @@
 | gifts for grandma in nursing home | 13 | first pass |
 | gifts for someone in assisted living | 31 | first pass |
 | gifts for elderly with dementia | 26 | first pass |
+
+## Sweep 602 (2026-12-16 08:55 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| apartment essentials | 326 | first pass |
+| moving out gifts | 82 | first pass |
+| going away party | 258 | first pass |
+| farewell gifts for colleagues | 163 | first pass |
+| new job gifts for him | 19 | first pass |
+| congratulations gifts | 193 | first pass |
+| congratulations basket | 58 | first pass |
+| new business owner gifts | 27 | first pass |
+| grand opening gifts | 63 | first pass |
+| small business owner gifts | 65 | first pass |
+| boss gifts | 302 | first pass |
+| bosses day gifts | 145 | first pass |
+
+## Sweep 603 (2026-12-16 08:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts from boss to employees | 25 | first pass |
+| office manager gifts | 28 | first pass |
+| gifts for elderly man | 156 | gifts for elderly men dementia |
+| gifts for elderly woman | 211 | gifts for elderly women with alzheimers |
+| gifts for elderly who have everything | 29 | first pass |
+| gifts for someone with alzheimer's | 28 | first pass |
+| twiddle muff | 90 | first pass |
+| memory games for seniors | 178 | first pass |
+| puzzles for seniors | 238 | puzzles for seniors big pieces 100 pieces, puzzles for seniors in nursing home, puzzles for seniors with dementia 100 piece |
+| large piece puzzles | 187 | — |
+| simple tv remote | 88 | — |
+| easy to use | 338 | easy to use airbrush, easy to use glue dots, easy to use hand can opener, easy to use hard wax kit for at-home hair removal, easy to use jump rope, easy to use keychain, easy to use leaf blower for women, easy to use nebulizer, easy to use nutcracker, easy to use oral thermometer, easy to use outdoor timer for christmas lights, easy to use rollers |

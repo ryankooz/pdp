@@ -12425,3 +12425,37 @@
 | book display for kids | 40 | first pass |
 | kids closet organizer | 154 | kids closet organizer days of the week |
 | toy rotation | 173 | first pass |
+
+## Sweep 732 (2026-12-16 16:23 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| elopement gifts | 28 | first pass |
+| elopement keepsake | 9 | first pass |
+| rehearsal dinner decorations | 152 | first pass |
+| rehearsal dinner favors | 50 | first pass |
+| flower girl gifts | 133 | first pass |
+| flower girl basket | 286 | first pass |
+| ring bearer gifts | 87 | first pass |
+| ring bearer box | 126 | first pass |
+| wedding guest favors bulk | 12 | first pass |
+| wedding sparkler alternatives | 6 | first pass |
+| wedding toasting flutes personalized | 7 | first pass |
+| wedding cake topper personalized | 31 | first pass |
+
+## Sweep 733 (2026-12-16 16:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mother of the groom gifts | 173 | first pass |
+| officiant gifts | 66 | first pass |
+| wedding planner gifts | 27 | first pass |
+| vow books | 267 | first pass |
+| montessori shelf | 245 | montessori shelf for kids room, montessori shelf short, montessori shelf, wooden toy storage organizer for books toys |
+| kids art frame | 240 | kids art frame brass, kids art frame with pivot hanging, kids art frame with storage large |
+| plush storage | 249 | plush storage tower xl, plush storage wall shelf, plush storage wall shelves |
+| kids room shelves | 166 | first pass |
+| rechargeable wall sconce | 308 | rechargeable wall sconce antique, rechargeable wall sconce battery, rechargeable wall sconce champagne, rechargeable wall sconce cottage core, rechargeable wall sconce farmhouse style, rechargeable wall sconce no motion sensor, rechargeable wall sconce planter, rechargeable wall sconce replacement bulb, rechargeable wall sconce set of 2 black, rechargeable wall sconces set of two |
+| stick on wall lights | 189 | — |
+| plug in pendant light | 285 | plug in pendant light multiple lights, plug in pendant light reading, plug in pendant light wood |
+| under cabinet lights rechargeable | 155 | under cabinet lights rechargeable 8, under cabinet lights rechargeable non motion, under cabinet lights rechargeable non motion sensor |

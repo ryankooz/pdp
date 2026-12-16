@@ -1,0 +1,65 @@
+{
+ "run": 494,
+ "rows": [
+  {
+   "seed": "lunar new year 2027",
+   "count": 234,
+   "new": []
+  },
+  {
+   "seed": "year of the goat",
+   "count": 341,
+   "new": []
+  },
+  {
+   "seed": "chinese new year decorations",
+   "count": 222,
+   "new": []
+  },
+  {
+   "seed": "red envelopes",
+   "count": 302,
+   "new": []
+  },
+  {
+   "seed": "diwali gifts",
+   "count": 270,
+   "new": []
+  },
+  {
+   "seed": "hanukkah gifts",
+   "count": 301,
+   "new": []
+  },
+  {
+   "seed": "hanukkah decorations",
+   "count": 315,
+   "new": []
+  },
+  {
+   "seed": "kwanzaa gifts",
+   "count": 66,
+   "new": []
+  },
+  {
+   "seed": "eid gifts",
+   "count": 201,
+   "new": []
+  },
+  {
+   "seed": "ramadan decorations",
+   "count": 246,
+   "new": []
+  },
+  {
+   "seed": "ramadan calendar for kids",
+   "count": 33,
+   "new": []
+  },
+  {
+   "seed": "juneteenth shirts",
+   "count": 157,
+   "new": []
+  }
+ ]
+}

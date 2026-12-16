@@ -8379,3 +8379,20 @@
 | stepdad gifts | 75 | first pass |
 | bonus mom gift | 40 | first pass |
 | bonus dad gift | 34 | first pass |
+
+## Sweep 494 (2026-12-16 02:51 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| lunar new year 2027 | 234 | first pass |
+| year of the goat | 341 | first pass |
+| chinese new year decorations | 222 | first pass |
+| red envelopes | 302 | first pass |
+| diwali gifts | 270 | first pass |
+| hanukkah gifts | 301 | first pass |
+| hanukkah decorations | 315 | first pass |
+| kwanzaa gifts | 66 | first pass |
+| eid gifts | 201 | first pass |
+| ramadan decorations | 246 | first pass |
+| ramadan calendar for kids | 33 | first pass |
+| juneteenth shirts | 157 | first pass |

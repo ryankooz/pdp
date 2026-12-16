@@ -9875,3 +9875,37 @@
 | his and hers gifts | 129 | his and hers gifts watches |
 | mr and mrs gifts | 154 | mr and mrs gifts cats, mr and mrs gifts robes |
 | newlywed christmas gifts | 28 | first pass |
+
+## Sweep 582 (2026-12-16 07:48 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| church picnic supplies | 0 | — |
+| block party supplies | 29 | first pass |
+| neighborhood block party | 104 | first pass |
+| company picnic ideas | 54 | first pass |
+| company picnic games | 24 | first pass |
+| staff appreciation week | 206 | first pass |
+| office olympics | 144 | first pass |
+| office birthday celebration ideas | 25 | first pass |
+| new employee welcome kit | 48 | first pass |
+| onboarding swag box | 2 | first pass |
+| remote team gifts | 9 | first pass |
+| volunteer gifts bulk | 12 | first pass |
+
+## Sweep 583 (2026-12-16 07:51 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| coach appreciation gifts | 197 | first pass |
+| booster club fundraiser | 23 | first pass |
+| pta fundraiser ideas | 18 | first pass |
+| fundraiser items to sell | 29 | first pass |
+| school spirit wear | 181 | first pass |
+| spirit week ideas | 195 | first pass |
+| honeymoon gifts | 180 | first pass |
+| christian gifts for women | 303 | christian gifts for women bag, christian gifts for women daughter, christian gifts for women decorations, christian gifts for women decorative, christian gifts for women god says you are, christian gifts for women home decor african american, christian gifts for women jesus, christian gifts for women jewelry box, christian gifts for women jewelry tray, christian gifts for women jinhong, christian gifts for women john 3 16, christian gifts for women mason jar |
+| christian gifts for men | 220 | christian gift set for men and women, christian gift set for men spanish, christian gifts for men faith in spanish, christian gifts for men mini, christian gifts for men set, christian gifts for men shirts |
+| bible study kit | 276 | bible study kit cover with tabs for women, bible study kit espanol, bible study kit for man, pink bible study kit |
+| bible journaling kit | 167 | bible journaling kit and tabs, bible journaling kit with transparent sticky notes |
+| bible cover | 364 | bible cover and bag for women, bible cover boho, bible cover designer, bible cover he restores my soul, bible cover jesus fish, bible cover knight, bible cover ladies, bible cover large print, bible cover nabre, bible cover nylon, bible cover organizer for men, bible cover red cardinal |

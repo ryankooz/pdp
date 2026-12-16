@@ -10555,3 +10555,37 @@
 | graduation stole | 346 | graduation stole doctor, graduation stole for nurses, graduation stole healthcare, graduation stole law, graduation stole mexico usa, graduation stole nepal and usa, graduation stole red and white, graduation stole shadowbox frame, graduation stole sociology, graduation stole tassel, graduation stole teaching, graduation stole to decorate |
 | graduation cap topper | 286 | graduation cap topper christian to god be the glory, graduation cap topper proverbs |
 | graduation party ideas | 198 | first pass |
+
+## Sweep 622 (2026-12-16 10:03 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| christmas 2027 gift ideas | 5 | first pass |
+| secret santa gifts under 25 | 120 | first pass |
+| christmas eve box | 263 | first pass |
+| christmas pajamas family 2027 | 4 | first pass |
+| elf on the shelf ideas | 204 | first pass |
+| christmas countdown calendar | 330 | first pass |
+| christmas village | 341 | first pass |
+| christmas tree topper | 331 | first pass |
+| christmas ornament personalized 2027 | 0 | — |
+| first christmas ornament | 323 | first pass |
+| our first christmas married | 105 | first pass |
+| christmas gifts for coworkers | 342 | first pass |
+
+## Sweep 623 (2026-12-16 10:06 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| christmas gifts for neighbors | 154 | first pass |
+| christmas gifts for clients | 153 | first pass |
+| christmas gifts for employees | 257 | first pass |
+| christmas teacher gifts | 230 | first pass |
+| christmas gifts for grandparents | 205 | first pass |
+| christmas cookie exchange | 165 | first pass |
+| ugly sweater party | 291 | first pass |
+| christmas party games | 283 | first pass |
+| graduation party favors | 216 | first pass |
+| grad party decorations | 203 | first pass |
+| graduation memory book | 38 | first pass |
+| 8th grade graduation gifts | 98 | first pass |

@@ -12663,3 +12663,37 @@
 | wedding shoe stickers | 15 | first pass |
 | wedding vow books | 132 | wedding vow books his and hers blue, wedding vow books purple and green |
 | maid of honor proposal | 197 | — |
+
+## Sweep 746 (2026-12-16 17:13 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| room mom gifts | 25 | first pass |
+| room mom supplies | 5 | first pass |
+| booster club fundraiser ideas | 15 | first pass |
+| booster club gifts | 12 | first pass |
+| referee gifts | 97 | first pass |
+| umpire gifts | 42 | first pass |
+| drill team gifts | 16 | first pass |
+| drill team accessories | 12 | first pass |
+| color guard gifts | 39 | first pass |
+| color guard bag | 62 | first pass |
+| marching band mom | 52 | first pass |
+| orchestra gifts | 60 | first pass |
+
+## Sweep 747 (2026-12-16 17:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| theater gifts for actors | 4 | first pass |
+| robotics team gifts | 6 | first pass |
+| debate team gifts | 4 | first pass |
+| ffa gifts | 60 | first pass |
+| 4-h gifts | 26 | first pass |
+| show livestock supplies | 35 | first pass |
+| stock show gifts | 16 | first pass |
+| dance competition gifts | 26 | first pass |
+| dance mom bag | 20 | first pass |
+| best man gifts | 182 | — |
+| best man proposal | 95 | first pass |
+| ring bearer proposal | 101 | — |

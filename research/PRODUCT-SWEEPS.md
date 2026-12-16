@@ -7631,3 +7631,37 @@
 | bed sheet clips | 211 | first pass |
 | kids morning routine | 170 | first pass |
 | chore chart for kids | 229 | chore chart for kids poster |
+
+## Sweep 450 (2026-12-16 00:22 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| new year gifts | 210 | first pass |
+| new year gift basket | 55 | first pass |
+| new years eve party favors | 90 | first pass |
+| new years eve kids | 209 | first pass |
+| new year countdown bags | 6 | first pass |
+| new years eve decorations 2027 | 27 | first pass |
+| 2027 planner | 333 | first pass |
+| 2027 calendar | 375 | first pass |
+| goal setting journal | 69 | first pass |
+| vision board supplies | 192 | first pass |
+| habit tracker journal | 154 | first pass |
+| self care kit for women | 168 | first pass |
+
+## Sweep 451 (2026-12-16 00:25 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| self care advent | 77 | first pass |
+| new year new me gift basket | 1 | first pass |
+| reading challenge 2027 | 28 | first pass |
+| fitness journal for women | 27 | first pass |
+| budget planner | 360 | first pass |
+| cash envelope wallet | 130 | first pass |
+| savings challenge binder | 55 | first pass |
+| money saving box | 245 | first pass |
+| reward chart for | 213 | reward chart for kids adhd |
+| kids allowance | 203 | — |
+| kids screen time | 172 | first pass |
+| kids first phone | 54 | first pass |

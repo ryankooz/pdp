@@ -1,0 +1,65 @@
+{
+ "run": 752,
+ "rows": [
+  {
+   "seed": "esthetician gifts",
+   "count": 58,
+   "new": []
+  },
+  {
+   "seed": "esthetician room decor",
+   "count": 20,
+   "new": []
+  },
+  {
+   "seed": "nail tech gifts",
+   "count": 79,
+   "new": []
+  },
+  {
+   "seed": "nail tech desk setup",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "hairstylist gifts",
+   "count": 108,
+   "new": []
+  },
+  {
+   "seed": "hairstylist tool organizer",
+   "count": 21,
+   "new": []
+  },
+  {
+   "seed": "barber gifts",
+   "count": 105,
+   "new": []
+  },
+  {
+   "seed": "tattoo artist gifts",
+   "count": 39,
+   "new": []
+  },
+  {
+   "seed": "lash tech gifts",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "lash tech room decor",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "salon suite decor",
+   "count": 33,
+   "new": []
+  },
+  {
+   "seed": "small business packaging supplies",
+   "count": 53,
+   "new": []
+  }
+ ]
+}

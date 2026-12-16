@@ -12765,3 +12765,37 @@
 | kindness elf | 51 | first pass |
 | wedding planner gift | 48 | wedding planner gifts for bride |
 | gifts for bride from bridesmaids | 68 | first pass |
+
+## Sweep 752 (2026-12-16 17:33 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| esthetician gifts | 58 | first pass |
+| esthetician room decor | 20 | first pass |
+| nail tech gifts | 79 | first pass |
+| nail tech desk setup | 6 | first pass |
+| hairstylist gifts | 108 | first pass |
+| hairstylist tool organizer | 21 | first pass |
+| barber gifts | 105 | first pass |
+| tattoo artist gifts | 39 | first pass |
+| lash tech gifts | 16 | first pass |
+| lash tech room decor | 6 | first pass |
+| salon suite decor | 33 | first pass |
+| small business packaging supplies | 53 | first pass |
+
+## Sweep 753 (2026-12-16 17:37 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| small business thank you stickers | 18 | first pass |
+| etsy seller supplies | 1 | first pass |
+| craft fair display | 168 | first pass |
+| market booth display | 76 | first pass |
+| vendor booth setup | 43 | first pass |
+| home builder closing gift | 0 | — |
+| contractor gifts | 85 | first pass |
+| sloth gifts | 117 | sloth gifts plush stuffed animal |
+| red panda gifts | 46 | red panda gifts under 5 dollars |
+| otter gifts | 122 | funny otter gifts, otter gifts office |
+| shark gifts for kids | 32 | first pass |
+| dinosaur gifts for girls | 52 | first pass |

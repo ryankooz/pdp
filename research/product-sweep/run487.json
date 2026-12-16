@@ -1,0 +1,77 @@
+{
+ "run": 487,
+ "rows": [
+  {
+   "seed": "hunting season gifts",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "outdoorsman gifts",
+   "count": 50,
+   "new": []
+  },
+  {
+   "seed": "mens bathrobe personalized",
+   "count": 7,
+   "new": []
+  },
+  {
+   "seed": "mens slippers gift",
+   "count": 26,
+   "new": []
+  },
+  {
+   "seed": "dad joke book",
+   "count": 127,
+   "new": []
+  },
+  {
+   "seed": "dad tell me your story",
+   "count": 103,
+   "new": [
+    "dad tell me your story polish"
+   ]
+  },
+  {
+   "seed": "recordable storybook",
+   "count": 63,
+   "new": [
+    "recordable storybook baby",
+    "recordable storybook grandpa"
+   ]
+  },
+  {
+   "seed": "voice recording gift",
+   "count": 78,
+   "new": []
+  },
+  {
+   "seed": "legacy journal",
+   "count": 145,
+   "new": []
+  },
+  {
+   "seed": "family recipe book",
+   "count": 180,
+   "new": [
+    "family recipe book blank large"
+   ]
+  },
+  {
+   "seed": "heirloom gift",
+   "count": 142,
+   "new": []
+  },
+  {
+   "seed": "keepsake box for",
+   "count": 296,
+   "new": [
+    "keepsake box for grandpa",
+    "keepsake box for loss of husband",
+    "keepsake box for loss of mother",
+    "personalized keepsake box for men"
+   ]
+  }
+ ]
+}

@@ -8243,3 +8243,37 @@
 | pregnancy announcement to parents | 107 | first pass |
 | memory book for grandma | 15 | first pass |
 | grandma tell me your story | 66 | first pass |
+
+## Sweep 486 (2026-12-16 02:24 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mens gift basket | 243 | first pass |
+| gift for husband personalized | 55 | first pass |
+| fathers day gift from kids | 114 | first pass |
+| grandpa gift personalized | 16 | first pass |
+| pops gifts | 159 | first pass |
+| boyfriend gift basket | 59 | first pass |
+| mens leather gift | 57 | first pass |
+| mens grooming kit | 273 | first pass |
+| whiskey glass set personalized | 18 | first pass |
+| mens desk accessories | 72 | first pass |
+| mens bracelet personalized | 125 | first pass |
+| fishing gifts for men | 160 | first pass |
+
+## Sweep 487 (2026-12-16 02:27 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| hunting season gifts | 6 | first pass |
+| outdoorsman gifts | 50 | first pass |
+| mens bathrobe personalized | 7 | first pass |
+| mens slippers gift | 26 | first pass |
+| dad joke book | 127 | first pass |
+| dad tell me your story | 103 | dad tell me your story polish |
+| recordable storybook | 63 | recordable storybook baby, recordable storybook grandpa |
+| voice recording gift | 78 | — |
+| legacy journal | 145 | first pass |
+| family recipe book | 180 | family recipe book blank large |
+| heirloom gift | 142 | first pass |
+| keepsake box for | 296 | keepsake box for grandpa, keepsake box for loss of husband, keepsake box for loss of mother, personalized keepsake box for men |

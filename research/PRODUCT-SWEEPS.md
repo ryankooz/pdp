@@ -12578,3 +12578,20 @@
 | mermaid room decor | 50 | first pass |
 | butterfly room decor | 99 | first pass |
 | rainbow room decor | 87 | first pass |
+
+## Sweep 741 (2026-12-16 16:55 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| horse room decor | 68 | first pass |
+| soccer room decor | 79 | first pass |
+| baseball room decor | 78 | first pass |
+| nursery wall decor | 271 | first pass |
+| nursery name sign | 211 | first pass |
+| playroom wall decor | 128 | first pass |
+| kids wall art prints | 16 | first pass |
+| kids room makeover | 151 | first pass |
+| big kid room decor | 22 | first pass |
+| airbnb guest book | 69 | first pass |
+| wedding morning gift for bride | 66 | first pass |
+| wedding day gift for groom | 72 | first pass |

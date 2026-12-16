@@ -7971,3 +7971,37 @@
 | neon party decorations | 148 | first pass |
 | pajama party for kids | 102 | first pass |
 | game night party supplies | 16 | first pass |
+
+## Sweep 470 (2026-12-16 01:29 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| party favors for kids bulk | 20 | first pass |
+| goodie bag fillers | 232 | first pass |
+| pinata | 360 | first pass |
+| pinata filler | 153 | first pass |
+| piñata for kids | 108 | first pass |
+| party bags for kids | 192 | first pass |
+| party hats for kids | 111 | first pass |
+| balloon garland kit | 251 | first pass |
+| birthday banner personalized | 98 | first pass |
+| cake topper personalized | 116 | first pass |
+| custom birthday shirt | 139 | first pass |
+| birthday shirt for mom | 30 | first pass |
+
+## Sweep 471 (2026-12-16 01:32 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| family birthday shirts | 133 | first pass |
+| birthday outfit for boy | 175 | first pass |
+| birthday outfit girl 1st | 108 | first pass |
+| smash cake outfit | 138 | first pass |
+| cake smash set | 63 | first pass |
+| first birthday crown | 129 | first pass |
+| high chair banner | 260 | first pass |
+| first birthday photo props | 23 | first pass |
+| monthly baby milestone blanket | 38 | first pass |
+| milestone cards for baby | 31 | first pass |
+| baby first year photo frame | 52 | first pass |
+| first birthday time capsule | 45 | first pass |

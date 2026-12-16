@@ -11269,3 +11269,37 @@
 | cipher puzzle box | 12 | first pass |
 | irish gifts for dad | 13 | first pass |
 | family crest gifts | 44 | first pass |
+
+## Sweep 664 (2026-12-16 12:25 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| car decor aesthetic | 18 | first pass |
+| car snow brush | 221 | first pass |
+| car organizer backseat | 160 | first pass |
+| kids car activity | 81 | first pass |
+| road trip snacks organizer | 7 | first pass |
+| car camping accessories | 132 | first pass |
+| truck accessories | 380 | first pass |
+| car keychain | 313 | first pass |
+| car charm rear view mirror | 29 | first pass |
+| license plate frame | 332 | first pass |
+| surname history gift | 10 | first pass |
+| heritage gifts | 158 | first pass |
+
+## Sweep 665 (2026-12-16 12:28 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| ancestry gifts | 134 | first pass |
+| dna test results gift | 0 | — |
+| st patricks day gifts | 190 | st patricks day gifts for teen girls |
+| claddagh gifts | 34 | first pass |
+| italian american gifts | 9 | first pass |
+| polish gifts | 161 | first pass |
+| german heritage gifts | 6 | first pass |
+| scottish clan gifts | 20 | first pass |
+| leprechaun trap kit | 21 | first pass |
+| leprechaun gifts for kids | 16 | first pass |
+| tooth fairy kit | 115 | first pass |
+| tooth fairy gifts | 169 | tooth fairy gifts for dental hygienist |

@@ -11201,3 +11201,37 @@
 | baby announcement ideas | 201 | first pass |
 | pregnancy announcement to husband | 98 | first pass |
 | pregnancy announcement to grandparents christmas | 5 | first pass |
+
+## Sweep 660 (2026-12-16 12:11 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| shower caddy aesthetic | 14 | first pass |
+| towel storage | 301 | first pass |
+| hair tool organizer | 258 | first pass |
+| kids bathroom decor | 245 | first pass |
+| bath toy storage | 268 | first pass |
+| toothbrush holder aesthetic | 17 | first pass |
+| bathroom shelf over toilet | 252 | first pass |
+| shower curtain aesthetic | 77 | first pass |
+| bath mat aesthetic | 30 | first pass |
+| guest bathroom essentials | 87 | first pass |
+| guest basket | 167 | first pass |
+| airbnb essentials | 104 | first pass |
+
+## Sweep 661 (2026-12-16 12:14 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| airbnb host gifts | 7 | first pass |
+| hotel style bedding | 188 | first pass |
+| pregnancy announcement shirt | 169 | pregnancy announcement shirt christmas theme, pregnancy announcement shirt for mom and dad, pregnancy announcement shirts for uncle |
+| pregnancy countdown | 194 | pregnancy calendar boy or girl |
+| baby bump journal | 19 | first pass |
+| pregnancy journal | 289 | pregnancy journal and first year, pregnancy journal kmart australia, pregnancy journal with polaroid camera, pregnancy journal with ultrasound photo pocket |
+| pregnancy pillow | 343 | pregnancy pillow as nursing pillow, pregnancy pillow back sleeper, pregnancy pillow ergonomic, pregnancy pillow hips, pregnancy pillow j shape cover, pregnancy pillow laying on stomach, pregnancy pillow on jumia, pregnancy pillow portable, pregnancy pillow with detachable pillow |
+| belly bump photo | 126 | first pass |
+| nursery ideas | 202 | first pass |
+| nursery decor | 303 | nursery decor alphabet, nursery decor boho, nursery decor circus, nursery decor girl boho, nursery decor in taupe color with storage bag, nursery decor pond, nursery decor rustic boys, nursery decor stars |
+| murder mystery game for adults | 196 | first pass |
+| murder mystery date night | 91 | first pass |

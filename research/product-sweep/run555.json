@@ -1,0 +1,80 @@
+{
+ "run": 555,
+ "rows": [
+  {
+   "seed": "married 2027",
+   "count": 103,
+   "new": []
+  },
+  {
+   "seed": "retired 2027",
+   "count": 154,
+   "new": []
+  },
+  {
+   "seed": "grandma 2027",
+   "count": 116,
+   "new": []
+  },
+  {
+   "seed": "new year 2027",
+   "count": 324,
+   "new": []
+  },
+  {
+   "seed": "2027 goals",
+   "count": 111,
+   "new": []
+  },
+  {
+   "seed": "2027 bucket list",
+   "count": 29,
+   "new": []
+  },
+  {
+   "seed": "2027 word of the year",
+   "count": 11,
+   "new": []
+  },
+  {
+   "seed": "2027 vision board",
+   "count": 122,
+   "new": []
+  },
+  {
+   "seed": "2027 travel",
+   "count": 224,
+   "new": []
+  },
+  {
+   "seed": "puppy biting",
+   "count": 213,
+   "new": [
+    "puppy biting non stop"
+   ]
+  },
+  {
+   "seed": "dog keeps",
+   "count": 215,
+   "new": [
+    "dog keeps hacking",
+    "dog keeps hacking and gagging",
+    "dog keeps hacking up white foam",
+    "dog keeps having diarrhea",
+    "dog keeps having diarrhea at night",
+    "dog keeps having diarrhea in the house",
+    "dog keeps having seizures",
+    "dog keeps hiccuping",
+    "dog keeps huffing",
+    "dog keeps huffing and gagging"
+   ]
+  },
+  {
+   "seed": "cat keeps",
+   "count": 212,
+   "new": [
+    "cat keepsake kit"
+   ]
+  }
+ ]
+}

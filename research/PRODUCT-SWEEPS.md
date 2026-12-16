@@ -9399,3 +9399,37 @@
 | dog hair everywhere | 85 | — |
 | dog muddy paws | 152 | muddy paws dog grooming dickson |
 | dog scratching door | 136 | first pass |
+
+## Sweep 554 (2026-12-16 06:13 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| st patricks day 2027 | 153 | first pass |
+| valentines day 2027 | 122 | first pass |
+| fathers day 2027 | 131 | first pass |
+| easter 2027 | 196 | first pass |
+| graduation 2027 | 296 | first pass |
+| 4th of july 2027 | 81 | first pass |
+| halloween 2027 | 185 | first pass |
+| christmas 2027 | 221 | first pass |
+| 2027 ornament | 109 | first pass |
+| class of 2027 | 359 | first pass |
+| est 2027 | 142 | first pass |
+| baby due 2027 | 76 | first pass |
+
+## Sweep 555 (2026-12-16 06:16 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| married 2027 | 103 | first pass |
+| retired 2027 | 154 | first pass |
+| grandma 2027 | 116 | first pass |
+| new year 2027 | 324 | first pass |
+| 2027 goals | 111 | first pass |
+| 2027 bucket list | 29 | first pass |
+| 2027 word of the year | 11 | first pass |
+| 2027 vision board | 122 | first pass |
+| 2027 travel | 224 | first pass |
+| puppy biting | 213 | puppy biting non stop |
+| dog keeps | 215 | dog keeps hacking, dog keeps hacking and gagging, dog keeps hacking up white foam, dog keeps having diarrhea, dog keeps having diarrhea at night, dog keeps having diarrhea in the house, dog keeps having seizures, dog keeps hiccuping, dog keeps huffing, dog keeps huffing and gagging |
+| cat keeps | 212 | cat keepsake kit |

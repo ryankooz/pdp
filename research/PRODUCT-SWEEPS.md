@@ -12561,3 +12561,20 @@
 | houseguest gifts | 130 | first pass |
 | overnight guest kit | 1 | first pass |
 | guest wifi sign | 58 | guest wifi sign 2 |
+
+## Sweep 740 (2026-12-16 16:51 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| girls room decor | 321 | first pass |
+| toddler girl room decor | 98 | first pass |
+| teen girl room makeover | 28 | first pass |
+| sports room decor | 107 | first pass |
+| fishing room decor | 42 | first pass |
+| camo room decor | 29 | first pass |
+| truck room decor | 56 | first pass |
+| construction room decor | 44 | first pass |
+| ocean room decor | 94 | first pass |
+| mermaid room decor | 50 | first pass |
+| butterfly room decor | 99 | first pass |
+| rainbow room decor | 87 | first pass |

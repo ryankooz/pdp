@@ -9263,3 +9263,37 @@
 | automatic cat feeder | 326 | automatic cat feeder blue, automatic cat feeder extra bowl, automatic cat feeder gallon, automatic cat feeder gravity pink, automatic cat feeder plastic, automatic cat feeder sensor, outdoor automatic cat feeder raccoon proof |
 | multi pet household | 22 | first pass |
 | dog and cat | 374 | dog and cat blanket for couch, dog and cat blankets, dog and cat encyclopedia, dog and cat food bowls, dog and cat hologram toy, dog and cat inflatable, dog and cat keychains 2 friend, dog and cat matching sweaters, dog and cat nail grinder, dog and cat pens, dog and cat repellent granules, dog and cat water fountain filters |
+
+## Sweep 546 (2026-12-16 05:46 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for 3 year old girl | 296 | first pass |
+| gifts for 4 year old boy | 353 | first pass |
+| gifts for 5 year old girl | 250 | first pass |
+| gifts for 6 year old boy | 365 | first pass |
+| gifts for 7 year old girl | 290 | first pass |
+| gifts for 8 year old boy | 317 | first pass |
+| gifts for 9 year old girl | 255 | first pass |
+| gifts for 12 year old girl | 322 | first pass |
+| toys for 2 year old girl | 326 | first pass |
+| toys for 3 year old boy | 374 | first pass |
+| ride on toys for toddlers | 198 | first pass |
+| balance bike | 344 | first pass |
+
+## Sweep 547 (2026-12-16 05:49 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| scooter for kids | 322 | first pass |
+| kids bike accessories | 157 | first pass |
+| bike basket for kids | 112 | first pass |
+| kids helmet cute | 6 | first pass |
+| kids tent indoor | 229 | first pass |
+| play tent for girls | 106 | first pass |
+| ball pit | 357 | first pass |
+| kids teepee | 244 | first pass |
+| dollhouse furniture | 336 | first pass |
+| dog eats cat food | 140 | first pass |
+| dog eating cat poop | 153 | — |
+| keep dog out of litter box | 51 | first pass |

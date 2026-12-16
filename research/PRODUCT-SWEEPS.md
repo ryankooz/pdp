@@ -11065,3 +11065,37 @@
 | mothers day for dog mom | 62 | first pass |
 | mothers day for cat mom | 24 | first pass |
 | mothers day for stepmom | 63 | first pass |
+
+## Sweep 652 (2026-12-16 11:44 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sunday school crafts | 193 | first pass |
+| church gifts bulk | 22 | first pass |
+| church anniversary gifts | 70 | first pass |
+| pastor appreciation month | 135 | first pass |
+| bible study gifts | 100 | first pass |
+| easter gifts for church | 10 | first pass |
+| faith based gifts | 107 | first pass |
+| cross wall decor | 263 | first pass |
+| church nursery supplies | 5 | first pass |
+| mothers day memorial | 64 | first pass |
+| fathers day gifts from kids | 127 | first pass |
+| fathers day gifts for grandpa | 82 | first pass |
+
+## Sweep 653 (2026-12-16 11:47 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| fathers day gifts for husband | 111 | first pass |
+| first fathers day gift | 148 | first fathers day gifts for dad to be |
+| fathers day gift basket | 75 | first pass |
+| fathers day personalized | 166 | first pass |
+| fathers day grill gifts | 21 | first pass |
+| fathers day golf gifts | 51 | first pass |
+| fathers day fishing gifts | 27 | first pass |
+| fathers day crafts for kids | 140 | first pass |
+| fathers day for dog dad | 39 | first pass |
+| fathers day for stepdad | 90 | first pass |
+| fathers day memorial | 50 | first pass |
+| dad birthday gift | 327 | dad birthday gift dog, dad birthday gift gaming, dad birthday gift garden, dad birthday gift harley davidson, dad birthday gift harry potter, dad birthday gift kitchen, dad birthday gift multitool, dad birthday gift pickleball, dad birthday gift smoker, dad birthday gift under 3 |

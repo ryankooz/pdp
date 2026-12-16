@@ -1,0 +1,65 @@
+{
+ "run": 714,
+ "rows": [
+  {
+   "seed": "backdrop stand",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "balloon arch stand",
+   "count": 293,
+   "new": []
+  },
+  {
+   "seed": "arch cover",
+   "count": 346,
+   "new": []
+  },
+  {
+   "seed": "chiara wall backdrop",
+   "count": 8,
+   "new": []
+  },
+  {
+   "seed": "shimmer wall backdrop",
+   "count": 151,
+   "new": []
+  },
+  {
+   "seed": "photo booth backdrop",
+   "count": 283,
+   "new": []
+  },
+  {
+   "seed": "selfie frame",
+   "count": 201,
+   "new": []
+  },
+  {
+   "seed": "neon sign custom",
+   "count": 204,
+   "new": []
+  },
+  {
+   "seed": "neon sign for party",
+   "count": 43,
+   "new": []
+  },
+  {
+   "seed": "party in a box",
+   "count": 204,
+   "new": []
+  },
+  {
+   "seed": "party decorations kit",
+   "count": 182,
+   "new": []
+  },
+  {
+   "seed": "birthday decorations kit for women",
+   "count": 44,
+   "new": []
+  }
+ ]
+}

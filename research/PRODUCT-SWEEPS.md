@@ -12119,3 +12119,37 @@
 | gifts for teenage son | 151 | first pass |
 | preppy room decor | 148 | preppy room decor slay |
 | preppy stuff | 238 | preppy stuff men |
+
+## Sweep 714 (2026-12-16 15:19 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| backdrop stand | 346 | first pass |
+| balloon arch stand | 293 | first pass |
+| arch cover | 346 | first pass |
+| chiara wall backdrop | 8 | first pass |
+| shimmer wall backdrop | 151 | first pass |
+| photo booth backdrop | 283 | first pass |
+| selfie frame | 201 | first pass |
+| neon sign custom | 204 | first pass |
+| neon sign for party | 43 | first pass |
+| party in a box | 204 | first pass |
+| party decorations kit | 182 | first pass |
+| birthday decorations kit for women | 44 | first pass |
+
+## Sweep 715 (2026-12-16 15:22 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| birthday decorations for men | 333 | first pass |
+| table runner personalized | 61 | first pass |
+| centerpiece kit | 33 | first pass |
+| custom banner | 332 | first pass |
+| yard card rental alternative | 0 | — |
+| marquee letters | 314 | first pass |
+| light up numbers | 226 | first pass |
+| party backdrop rental alternative | 0 | — |
+| coquette room decor | 108 | first pass |
+| bow gifts | 205 | how to make a simple bow for gift |
+| coquette gifts | 66 | coquette gifts for girlfriend, coquette gifts girls |
+| smiley face decor | 114 | first pass |

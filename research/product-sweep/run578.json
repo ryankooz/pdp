@@ -1,0 +1,65 @@
+{
+ "run": 578,
+ "rows": [
+  {
+   "seed": "custom caricature gift",
+   "count": 18,
+   "new": []
+  },
+  {
+   "seed": "custom photo keychain",
+   "count": 112,
+   "new": []
+  },
+  {
+   "seed": "custom photo pillow",
+   "count": 133,
+   "new": []
+  },
+  {
+   "seed": "custom photo book",
+   "count": 240,
+   "new": []
+  },
+  {
+   "seed": "custom photo calendar",
+   "count": 117,
+   "new": []
+  },
+  {
+   "seed": "custom stickers",
+   "count": 338,
+   "new": []
+  },
+  {
+   "seed": "custom pet socks",
+   "count": 78,
+   "new": []
+  },
+  {
+   "seed": "custom face pillow",
+   "count": 124,
+   "new": []
+  },
+  {
+   "seed": "custom slippers",
+   "count": 214,
+   "new": []
+  },
+  {
+   "seed": "custom photo necklace",
+   "count": 169,
+   "new": []
+  },
+  {
+   "seed": "custom photo lamp",
+   "count": 72,
+   "new": []
+  },
+  {
+   "seed": "custom photo crystal",
+   "count": 55,
+   "new": []
+  }
+ ]
+}

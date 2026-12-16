@@ -9807,3 +9807,37 @@
 | cruise outfit | 295 | cruise outfit white night, cruise outfits alternative, cruise outfits capri sets, petite cruise outfit |
 | girls trip | 377 | girls trip cups set of 6, girls trip flask set of 6, girls trip fund, girls trip heat transfer, girls trip matching shirts, girls trip road, girls trip window clings, girls trip wine cups |
 | girls trip gifts | 142 | — |
+
+## Sweep 578 (2026-12-16 07:34 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| custom caricature gift | 18 | first pass |
+| custom photo keychain | 112 | first pass |
+| custom photo pillow | 133 | first pass |
+| custom photo book | 240 | first pass |
+| custom photo calendar | 117 | first pass |
+| custom stickers | 338 | first pass |
+| custom pet socks | 78 | first pass |
+| custom face pillow | 124 | first pass |
+| custom slippers | 214 | first pass |
+| custom photo necklace | 169 | first pass |
+| custom photo lamp | 72 | first pass |
+| custom photo crystal | 55 | first pass |
+
+## Sweep 579 (2026-12-16 07:37 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| custom photo ornament | 209 | first pass |
+| custom family portrait | 111 | first pass |
+| custom name puzzle | 138 | first pass |
+| custom lego portrait | 72 | first pass |
+| custom photo mug | 172 | first pass |
+| custom cutout pillow | 5 | first pass |
+| girls trip shirts | 90 | first pass |
+| bachelorette gift bags | 118 | first pass |
+| family reunion | 338 | family reunion bags bulk, family reunion bingo cards, family reunion christmas shirt, family reunion plates |
+| family reunion shirts | 168 | first pass |
+| family vacation shirts | 174 | — |
+| matching family shirts | 218 | matching family shirts plain, matching family shirts set, matching family shirts universal studios, matching family shirts vacation |

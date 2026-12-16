@@ -9569,3 +9569,37 @@
 | cozy night in | 218 | cozy night in blanket, cozy night in christmas gift basket |
 | self care gift basket | 146 | self care gift basket for couple, self care gift basket for nurses, self care gift basket women blanket socks candle, self care gift basket women under 25 |
 | self care kit | 325 | self care kit coconut, self care kit light blue, self care kit multi pack, self care kit non gender, self care kit sandalwood, self care kit with cup |
+
+## Sweep 564 (2026-12-16 06:47 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| kids room decor | 304 | first pass |
+| personalized name sign nursery | 18 | first pass |
+| glow in the dark stars ceiling | 132 | first pass |
+| bed canopy for girls | 177 | first pass |
+| kids play tent | 326 | first pass |
+| personalized night light | 148 | first pass |
+| growth chart for kids | 249 | first pass |
+| kids room wall decor | 139 | first pass |
+| boys room decor | 330 | first pass |
+| kids bedroom organizer | 110 | first pass |
+| kids book display | 94 | first pass |
+| kids room rug | 263 | first pass |
+
+## Sweep 565 (2026-12-16 06:50 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| kids loft bed accessories | 8 | first pass |
+| kids clothes rack | 262 | first pass |
+| shared kids room ideas | 24 | first pass |
+| kids bedroom lighting | 159 | first pass |
+| dinosaur room decor | 105 | first pass |
+| self care sunday | 148 | first pass |
+| bath tray | 301 | bath tray across tub, bath tray against wall, bath tray circle, bath tray green blue, bath tray silicone, bath tray table adjustable height |
+| bath bombs gift set | 122 | bath bombs gift set essential oils |
+| robe and slippers set | 135 | robe and slippers set for grandma, robe and slippers set for grandpa, robe and slippers set women petite |
+| at home spa | 256 | at home spa day for couples, at home spa day must haves for men, at home spa essentials gift, at home spa essentials pedicure, at home spa skin care |
+| pamper gift for her | 60 | first pass |
+| gifts for someone going through | 134 | first pass |

@@ -12867,3 +12867,37 @@
 | coffee bar accessories | 303 | coffee bar accessories antique, coffee bar accessories beans, coffee bar accessories cinnamon, coffee bar accessories highland cow, coffee bar accessories home decor, coffee bar accessories men, coffee bar accessories plant, coffee bar accessories sugar, coffee bar accessories trash can |
 | espresso accessories | 325 | espresso accessories and knock box, espresso accessories breville pro, espresso accessories cleaner, espresso accessories fellow, espresso accessories for breville barista, espresso accessories kit for ninja luxe cafe, espresso accessories marble, espresso accessories no plastic, espresso accessories pods, espresso accessories professional, espresso accessories sets 54, espresso accessories tamper kit |
 | pour over coffee set | 229 | pour over coffee set cup, pour over coffee set hand made, pour over coffee set kettle, pour over coffee set large |
+
+## Sweep 758 (2026-12-16 17:55 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| punch needle pillow kit | 41 | first pass |
+| punch needle bag kit | 16 | first pass |
+| punch needle rug kit | 42 | first pass |
+| punch needle frame | 139 | first pass |
+| punch needle patterns animals | 3 | first pass |
+| craft kits for adults women | 27 | first pass |
+| craft kits for adults men | 13 | first pass |
+| craft night ideas for adults | 79 | first pass |
+| craft party kits for adults | 8 | first pass |
+| diy kits for teens | 63 | first pass |
+| diy christmas ornament kit | 53 | first pass |
+| diy jewelry kit adults | 12 | first pass |
+
+## Sweep 759 (2026-12-16 17:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| diy terrarium kit adults | 14 | first pass |
+| diy candle kit gift | 7 | first pass |
+| diy lamp kit | 164 | first pass |
+| diy perfume kit | 54 | first pass |
+| diy lip gloss kit | 66 | first pass |
+| diy bath bomb kit | 42 | first pass |
+| diy keychain kit | 136 | first pass |
+| diy tote bag kit | 52 | first pass |
+| diy hat patch bar | 6 | first pass |
+| patch bar party | 5 | first pass |
+| iced coffee cup | 330 | iced coffee cup books, iced coffee cup cheap, iced coffee cup design, iced coffee cup fun, iced coffee cup letter a, iced coffee cup overnight, iced coffee cup pokemon, iced coffee cup that keeps it cold, iced coffee cup twist lid |
+| marathon gifts | 179 | marathon gifts car, marathon gifts ornament |

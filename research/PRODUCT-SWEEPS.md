@@ -10827,3 +10827,37 @@
 | funny cat gifts | 136 | funny cat gift sets, funny cat gifts adult |
 | novelty gifts | 301 | llama novelty gifts women, novelty gifts car, novelty gifts coffee, novelty gifts cozy, novelty gifts home, novelty gifts tech |
 | weird gifts | 229 | first pass |
+
+## Sweep 638 (2026-12-16 10:57 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| eclipse glasses | 215 | first pass |
+| meteor shower viewing | 51 | first pass |
+| night sky projector | 197 | first pass |
+| planetarium projector | 267 | first pass |
+| glow in the dark constellation | 214 | first pass |
+| space gifts for kids | 81 | first pass |
+| space room decor | 126 | first pass |
+| astronaut gifts | 53 | first pass |
+| nasa gifts | 167 | first pass |
+| rocket kit for kids | 30 | first pass |
+| solar system model kit | 90 | first pass |
+| dinosaur gifts for kids | 104 | first pass |
+
+## Sweep 639 (2026-12-16 11:00 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dinosaur fossil dig kit | 52 | first pass |
+| geode kit | 143 | first pass |
+| volcano kit | 202 | first pass |
+| science experiment kit | 240 | first pass |
+| microscope for kids | 265 | first pass |
+| stem gifts for girls | 55 | first pass |
+| stem gifts for boys | 98 | first pass |
+| unusual gifts | 219 | unusual gifts beginning with r for her, unusual gifts for him amazon |
+| cool gadgets | 296 | cool gadgets for dad, cool gadgets to own |
+| baby shower gift ideas | 199 | baby shower gifts for second time mom |
+| baby shower gifts for boy | 161 | baby shower gifts for boys bear |
+| baby shower gifts for girl | 168 | — |

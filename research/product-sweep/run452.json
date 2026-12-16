@@ -1,0 +1,65 @@
+{
+ "run": 452,
+ "rows": [
+  {
+   "seed": "cash stuffing kit",
+   "count": 11,
+   "new": []
+  },
+  {
+   "seed": "cash stuffing binder",
+   "count": 107,
+   "new": []
+  },
+  {
+   "seed": "budget binder with cash envelopes",
+   "count": 34,
+   "new": []
+  },
+  {
+   "seed": "savings challenge book",
+   "count": 161,
+   "new": []
+  },
+  {
+   "seed": "savings challenge box",
+   "count": 54,
+   "new": []
+  },
+  {
+   "seed": "100 envelope challenge",
+   "count": 180,
+   "new": []
+  },
+  {
+   "seed": "money binder for kids",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "kids piggy bank",
+   "count": 275,
+   "new": []
+  },
+  {
+   "seed": "piggy bank for adults",
+   "count": 230,
+   "new": []
+  },
+  {
+   "seed": "coin bank",
+   "count": 317,
+   "new": []
+  },
+  {
+   "seed": "money saving jar",
+   "count": 89,
+   "new": []
+  },
+  {
+   "seed": "budgeting for beginners",
+   "count": 52,
+   "new": []
+  }
+ ]
+}

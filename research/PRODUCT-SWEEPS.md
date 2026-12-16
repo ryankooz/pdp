@@ -7665,3 +7665,37 @@
 | kids allowance | 203 | — |
 | kids screen time | 172 | first pass |
 | kids first phone | 54 | first pass |
+
+## Sweep 452 (2026-12-16 00:29 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cash stuffing kit | 11 | first pass |
+| cash stuffing binder | 107 | first pass |
+| budget binder with cash envelopes | 34 | first pass |
+| savings challenge book | 161 | first pass |
+| savings challenge box | 54 | first pass |
+| 100 envelope challenge | 180 | first pass |
+| money binder for kids | 15 | first pass |
+| kids piggy bank | 275 | first pass |
+| piggy bank for adults | 230 | first pass |
+| coin bank | 317 | first pass |
+| money saving jar | 89 | first pass |
+| budgeting for beginners | 52 | first pass |
+
+## Sweep 453 (2026-12-16 00:32 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sinking funds envelopes | 7 | first pass |
+| bill organizer binder | 19 | first pass |
+| receipt organizer | 232 | first pass |
+| tax organizer | 170 | first pass |
+| coupon binder | 200 | first pass |
+| money gifts creative | 12 | first pass |
+| money holder for gift | 110 | first pass |
+| money pull box | 144 | first pass |
+| graduation money gift ideas | 42 | first pass |
+| birthday money gift ideas | 48 | first pass |
+| cash gift box | 217 | first pass |
+| kids watch | 330 | kids watch age 5, kids watch boys digital, kids watch durable, kids watch horse, kids watch nice, kids watch old money, kids watch outdoors, pink kids watch for girl, timex kids watch digital |

@@ -8396,3 +8396,20 @@
 | ramadan decorations | 246 | first pass |
 | ramadan calendar for kids | 33 | first pass |
 | juneteenth shirts | 157 | first pass |
+
+## Sweep 495 (2026-12-16 02:54 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| cinco de mayo party | 198 | first pass |
+| mardi gras beads bulk | 58 | first pass |
+| 4th of july decorations | 209 | first pass |
+| memorial day decorations | 124 | first pass |
+| veterans day gifts | 208 | first pass |
+| labor day party | 172 | first pass |
+| earth day activities | 196 | first pass |
+| groundhog day | 288 | first pass |
+| pi day | 255 | first pass |
+| adoption day gift | 38 | adoption day gifts stepdad |
+| gotcha day | 243 | gotcha day christmas ornament, gotcha day hat and bandana, gotcha day t shirt |
+| foster parent gifts | 27 | first pass |

@@ -7529,3 +7529,37 @@
 | dog treat pouch | 276 | first pass |
 | dog harness no pull | 244 | first pass |
 | kids kitchen | 330 | big kids kitchen play set over 40 inches tall, kids kitchen accessories for real cooking, kids kitchen broom set, kids kitchen cookware, kids kitchen deals, kids kitchen food and dishes, kids kitchen island set, kids kitchen l shape, kids kitchen ladder foldable, kids kitchen learning set, kids kitchen lights and sounds, kids kitchen lights washing machine |
+
+## Sweep 444 (2026-12-16 00:01 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| throw pillow covers | 331 | first pass |
+| seasonal pillow covers | 56 | first pass |
+| personalized throw pillow | 63 | first pass |
+| vase for flowers | 252 | first pass |
+| bud vase set | 98 | first pass |
+| bookends | 368 | first pass |
+| plant stand indoor | 325 | first pass |
+| picture frame collage | 285 | first pass |
+| digital picture frame | 337 | first pass |
+| photo wall ideas | 186 | first pass |
+| gallery wall frames | 248 | first pass |
+| picture ledge shelf | 215 | first pass |
+
+## Sweep 445 (2026-12-16 00:05 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| floating shelves | 316 | first pass |
+| wall art for living room | 309 | first pass |
+| canvas prints custom | 142 | first pass |
+| star map print | 46 | first pass |
+| wedding vows print | 38 | first pass |
+| first dance song sign | 189 | first pass |
+| established sign family | 12 | first pass |
+| last name sign | 163 | first pass |
+| house number sign | 213 | first pass |
+| dress up clothes for | 277 | bulk dress up clothes for kids, dress up clothes for boys 3t, dress up clothes for boys 4t, dress up clothes for career, dress up clothes for four-year-old girls, dress up clothes for girls 6-8, dress up clothes for sisters, princess dress up clothes for little girls 3 4 5 6 year old |
+| costume trunk | 139 | costume truck hitch, trunk outfit bug gta 6, trunk outfit glitch gta 6 |
+| afraid of the dark | 217 | first pass |

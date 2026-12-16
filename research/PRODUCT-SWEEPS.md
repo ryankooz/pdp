@@ -12697,3 +12697,37 @@
 | best man gifts | 182 | — |
 | best man proposal | 95 | first pass |
 | ring bearer proposal | 101 | — |
+
+## Sweep 748 (2026-12-16 17:20 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| matching family pajamas | 316 | first pass |
+| family christmas traditions | 114 | first pass |
+| family christmas gifts | 240 | first pass |
+| gingerbread house kit alternatives | 3 | first pass |
+| gingerbread decor | 346 | first pass |
+| ugly sweater party kit | 6 | first pass |
+| ugly sweater party games | 15 | first pass |
+| nutcracker decor | 290 | first pass |
+| nutcracker gifts | 196 | first pass |
+| tree skirt personalized | 24 | first pass |
+| christmas village accessories | 344 | first pass |
+| christmas tree topper unique | 215 | first pass |
+
+## Sweep 749 (2026-12-16 17:23 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| christmas tree theme ideas | 154 | first pass |
+| christmas table runner | 345 | first pass |
+| christmas dinner place settings | 16 | first pass |
+| christmas party games for adults | 170 | first pass |
+| christmas party games for family | 77 | first pass |
+| christmas party favors bulk | 61 | first pass |
+| christmas pjs for dogs | 147 | first pass |
+| christmas card holder display | 103 | first pass |
+| christmas photo backdrop | 308 | first pass |
+| santa cam | 267 | first pass |
+| christmas countdown sign | 53 | first pass |
+| officiant gift | 98 | officiant gifts custom |

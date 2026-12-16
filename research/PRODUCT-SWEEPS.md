@@ -11847,3 +11847,37 @@
 | birthday door decorations | 90 | first pass |
 | birthday box for kids | 56 | first pass |
 | 1st birthday keepsake | 170 | first pass |
+
+## Sweep 698 (2026-12-16 14:22 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| things my kids said journal | 6 | first pass |
+| quote book for kids | 20 | first pass |
+| funny things kids say book | 7 | first pass |
+| toddler memory book | 38 | first pass |
+| school memory book | 114 | first pass |
+| school years keepsake | 52 | first pass |
+| kindergarten memory book | 41 | first pass |
+| pre k memory book | 19 | first pass |
+| school photo frame | 225 | first pass |
+| school years frame | 91 | first pass |
+| back to school photo board | 22 | first pass |
+| letter board | 341 | first pass |
+
+## Sweep 699 (2026-12-16 14:26 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| felt letter board | 269 | first pass |
+| milestone board | 148 | first pass |
+| chalkboard sign personalized | 2 | first pass |
+| monthly milestone board | 47 | first pass |
+| growth chart | 304 | first pass |
+| height chart | 249 | first pass |
+| family rules sign | 28 | first pass |
+| house rules sign | 43 | first pass |
+| prayer board | 301 | first pass |
+| wall calendar personalized | 33 | first pass |
+| dog grooming kit at home | 24 | first pass |
+| dog nail grinder | 299 | dog nail grinder for dark nails |

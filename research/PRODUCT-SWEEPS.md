@@ -10181,3 +10181,20 @@
 | valentines treat bags | 127 | valentines gift bag b&m |
 | heart shaped gifts | 118 | first pass |
 | love notes | 295 | diy love notes box mini 30, love notes calendar, love notes for couples gary chapman, love notes on the fridge, love quotes long distance relationship |
+
+## Sweep 600 (2026-12-16 08:48 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| nursing home gifts bulk | 12 | first pass |
+| gifts for seniors in nursing homes | 39 | first pass |
+| activities for nursing home residents | 98 | first pass |
+| volunteer gifts for seniors | 8 | first pass |
+| church gifts for shut ins | 0 | — |
+| care packages for seniors | 188 | first pass |
+| blessing bags for seniors | 22 | first pass |
+| sensory activities for elderly | 52 | first pass |
+| large print activity books | 23 | first pass |
+| memory care activities | 104 | first pass |
+| gifts for 90 year old woman | 98 | first pass |
+| gifts for 85 year old man | 55 | first pass |

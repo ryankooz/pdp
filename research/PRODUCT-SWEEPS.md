@@ -8107,3 +8107,37 @@
 | january reset | 53 | first pass |
 | vision board kit | 186 | vision board kit for adults amazon, vision board kit lamare |
 | goal planner | 240 | goal planner with stickers |
+
+## Sweep 478 (2026-12-16 01:57 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gifts for nurses bulk | 19 | first pass |
+| nurse badge reel | 353 | first pass |
+| nurse tumbler | 114 | first pass |
+| gifts for school counselor | 35 | first pass |
+| gifts for dispatchers | 27 | first pass |
+| realtor closing gifts | 51 | first pass |
+| closing gift for buyers | 39 | first pass |
+| gifts for accountants tax season | 2 | first pass |
+| reading challenge | 234 | reading challenge level 1 |
+| book journal | 320 | book journal clear stamp, book journal gifts, book journal kit teal, book journal no review pages, book journal reading, book journal washi, comic book journal blank |
+| book lover gifts | 241 | book lover gifts book tracker, book lover gifts candle, book lover gifts coffee mugs, book lover gifts sage green, book lover gifts teen |
+| book light | 359 | book light aaa battery, book light black, book light elegant, book light keychain, book light marvel, book light overlay, book light wireless charging, rechargeable book light long battery, red light book light for reading in bed |
+
+## Sweep 479 (2026-12-16 02:00 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| book sleeve | 351 | book sleeve daisy, book sleeve dinosaur, book sleeve ladybug, book sleeve monogram, book sleeve navy blue, book sleeve personalized |
+| bookshelf decor | 308 | bookshelf decor dcc, bookshelf decor goose, bookshelf decor religious, bookshelf decor rug, bookshelf decor with name |
+| library at home | 163 | first pass |
+| reading pillow | 327 | reading pillow dark blue, reading pillow electric, reading pillow extra long arms, reading pillow kids memory foam, reading pillow memory foam pink, reading pillow mint, reading pillow nook nest, reading pillow royal blue, reading pillow with arms for bed, snugbound reading pillow and desk |
+| reading socks | 175 | reading socks fuzzy, reading socks warm |
+| book of the month | 228 | first pass |
+| reading tracker | 272 | reading tracker board, reading tracker bookmark with timer, reading tracker for men, reading tracker pinterest, reading tracking card |
+| romantasy | 363 | romantasy books coming out in 2027, romantasy checklist, romantasy diy book edge stenciling kit, romantasy lovers reading journal, romantasy makeup, romantasy t shirt, romantasy unlocked 4 |
+| fantasy book lover | 91 | fantasy book lover glass |
+| dark romance | 366 | dark romance hair clips, dark romance iphone 18 pro case, dark romance limited edition books, dark romance mystery books, dark romance omnibus books, dark romance patches |
+| booktok | 360 | booktok finds, booktok lego set, booktok mystery books, booktok phone cases, booktok phrases, booktok pictures, booktok podcasts, booktok popular books, booktok poses, booktok post ideas, booktok pulse, booktok pumpkin carving |
+| kindle | 332 | kindle audible, kindle iphone duo, kindle joy, kindle subscription price |

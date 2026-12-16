@@ -8141,3 +8141,37 @@
 | dark romance | 366 | dark romance hair clips, dark romance iphone 18 pro case, dark romance limited edition books, dark romance mystery books, dark romance omnibus books, dark romance patches |
 | booktok | 360 | booktok finds, booktok lego set, booktok mystery books, booktok phone cases, booktok phrases, booktok pictures, booktok podcasts, booktok popular books, booktok poses, booktok post ideas, booktok pulse, booktok pumpkin carving |
 | kindle | 332 | kindle audible, kindle iphone duo, kindle joy, kindle subscription price |
+
+## Sweep 480 (2026-12-16 02:04 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mothers day gift from kids | 121 | first pass |
+| mom birthday gift | 241 | first pass |
+| gifts for stepmom | 116 | first pass |
+| gifts for bonus mom | 20 | first pass |
+| grandma gift personalized | 28 | first pass |
+| grandma blanket | 254 | first pass |
+| gigi gifts | 110 | first pass |
+| mimi gifts | 255 | first pass |
+| mom necklace with kids names | 45 | first pass |
+| mom bracelet | 257 | first pass |
+| mama keychain | 149 | first pass |
+| mom of girls | 164 | first pass |
+
+## Sweep 481 (2026-12-16 02:07 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| mothers day mug | 167 | first pass |
+| mothers day card box | 10 | first pass |
+| ereader | 347 | amazon ereader kindle, ereader best buy, ereader gift card, ereader ipad, ereader lap pillow, ereader leapfrog, ereader lovers gifts, ereader waterproof, ereaders compatible with libby |
+| audiobook | 376 | audiobook and music player for kids, audiobook cassette tapes, audiobook español, audiobook extra credits, audiobook let them, audiobook must haves, audiobook narration, audiobook necessities, audiobook night stand, audiobook wisdom of crowds, yoto audiobook story cards |
+| book club | 373 | book club bracelets, book club crafts, book club decorations and favors, book club decorations christmas, book club for troublesome woman, book club iced coffee sleeve, book club journal set, book club kitchen towels christmas, book club ornaments 2026, book club ornaments funny, book club picks for october, book club related gifts for women |
+| book club gift | 187 | — |
+| book club kit | 123 | first pass |
+| journaling kit | 275 | journaling kit book, journaling kit princess, journaling kit with camera, journaling kit writing |
+| junk journal | 349 | junk journal doilies, junk journal dried flowers, junk journal holder organizer, junk journal ink supplies, junk journal men, junk journal notebook kit, junk journal removable pages |
+| sticker book | 344 | puffy sticker book melissa and doug, sticker book little, sticker book my little pony, sticker book with letters |
+| stationery set | 334 | stationery set black cat, stationery set ducks, stationery set lisa frank, stationery set monogram a, stationery set witchy |
+| fountain pen | 344 | fountain pen jinhao 9019, fountain pen mini |

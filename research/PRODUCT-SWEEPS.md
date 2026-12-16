@@ -11405,3 +11405,37 @@
 | gadgets for women | 246 | fun gadgets for women |
 | home must haves | 218 | first pass |
 | apartment must haves | 129 | apartment must haves lighting |
+
+## Sweep 672 (2026-12-16 12:53 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| matching friendship bracelets | 88 | first pass |
+| best friend bracelets for 3 | 81 | first pass |
+| friendship bracelet kit adults | 13 | first pass |
+| matching necklaces for best friends | 64 | first pass |
+| sister bracelets | 205 | first pass |
+| mommy and me bracelets | 120 | first pass |
+| bridesmaid bracelets | 181 | first pass |
+| graduation bracelet | 169 | first pass |
+| class of 2027 bracelet | 15 | first pass |
+| initial bracelet | 295 | first pass |
+| birthstone bracelet | 293 | first pass |
+| charm bracelet for women | 299 | first pass |
+
+## Sweep 673 (2026-12-16 12:56 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| permanent jewelry kit | 154 | first pass |
+| bracelet stack | 311 | first pass |
+| beaded bracelet kit | 164 | first pass |
+| clay bead bracelet kit | 67 | first pass |
+| evil eye bracelet | 336 | first pass |
+| morse code bracelet | 313 | first pass |
+| name bracelet | 259 | first pass |
+| engraved bar bracelet | 59 | first pass |
+| anklet | 354 | first pass |
+| toe ring | 337 | first pass |
+| body chain | 294 | first pass |
+| organization must haves | 64 | organization must haves home |

@@ -11711,3 +11711,37 @@
 | valentines snack box | 31 | first pass |
 | couples valentines gifts | 131 | first pass |
 | first valentines day together | 126 | first pass |
+
+## Sweep 690 (2026-12-16 13:55 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| easter decorations | 227 | first pass |
+| easter tablescape | 110 | first pass |
+| easter egg hunt for adults | 179 | first pass |
+| golden egg | 290 | first pass |
+| easter crafts for kids bulk | 2 | first pass |
+| easter bunny costume | 209 | first pass |
+| easter basket for baby | 149 | first pass |
+| easter basket for dog | 46 | first pass |
+| spring break kit for kids | 0 | — |
+| cinco de mayo party kit | 6 | first pass |
+| kentucky derby party kit | 9 | first pass |
+| derby hat | 277 | first pass |
+
+## Sweep 691 (2026-12-16 13:58 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| garden party kit | 22 | first pass |
+| tea party kit | 124 | first pass |
+| bridal tea party | 150 | first pass |
+| mothers day brunch decorations | 15 | first pass |
+| spring birthday party | 67 | first pass |
+| valentines gift for new boyfriend | 90 | first pass |
+| custom photo puzzle | 163 | custom photo puzzle by lipenamen |
+| song lyrics print | 100 | first pass |
+| 3d crystal photo | 236 | 3d crystal photo key chain, 3d crystal photo pet |
+| photo lamp custom | 18 | first pass |
+| custom socks with face | 61 | custom socks with faces personalized face sock 7.99 |
+| custom illustrated portrait | 9 | first pass |

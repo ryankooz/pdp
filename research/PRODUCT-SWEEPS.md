@@ -10810,3 +10810,20 @@
 | ham radio for beginners | 102 | first pass |
 | lock picking set | 224 | first pass |
 | magic kit for adults | 27 | first pass |
+
+## Sweep 637 (2026-12-16 10:53 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| card tricks kit | 17 | first pass |
+| rubik's cube alternatives | 16 | first pass |
+| 3d puzzle for adults | 296 | first pass |
+| wooden puzzle box | 243 | first pass |
+| mechanical puzzle | 248 | first pass |
+| desk toys for men | 23 | first pass |
+| executive desk toys | 25 | first pass |
+| kinetic sand for adults | 76 | first pass |
+| newtons cradle | 323 | first pass |
+| funny cat gifts | 136 | funny cat gift sets, funny cat gifts adult |
+| novelty gifts | 301 | llama novelty gifts women, novelty gifts car, novelty gifts coffee, novelty gifts cozy, novelty gifts home, novelty gifts tech |
+| weird gifts | 229 | first pass |

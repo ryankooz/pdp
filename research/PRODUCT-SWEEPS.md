@@ -10045,3 +10045,37 @@
 | 50th birthday gift ideas | 192 | first pass |
 | 60th birthday gift ideas | 184 | first pass |
 | 70th birthday gift ideas | 164 | first pass |
+
+## Sweep 592 (2026-12-16 08:21 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| new puppy gifts | 50 | first pass |
+| new cat gifts | 42 | first pass |
+| dog gotcha day | 124 | first pass |
+| dog lover gifts for women | 48 | first pass |
+| cat lover gifts for women | 118 | first pass |
+| goldendoodle gifts | 54 | first pass |
+| chihuahua gifts | 87 | first pass |
+| border collie gifts | 72 | first pass |
+| beagle gifts | 68 | first pass |
+| boxer dog gifts | 58 | first pass |
+| 80th birthday gift ideas | 158 | — |
+| 90th birthday gift ideas | 86 | first pass |
+
+## Sweep 593 (2026-12-16 08:25 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| 100th birthday | 309 | 100th birthday decorations 1927, 100th birthday decorations blue, 100th birthday letter from president trump, 100th birthday numbers, 100th birthday sash and tiara, 100th birthday theme song |
+| 40th anniversary gift | 186 | — |
+| 25th anniversary gift | 205 | 25th anniversary gift for husband and wife |
+| golden anniversary | 249 | golden anniversary gift for husband, golden anniversary ornaments |
+| milestone gifts | 111 | first pass |
+| 1 year anniversary gift | 203 | 1 year anniversary gift for daughter |
+| 10 year anniversary gift | 198 | first pass |
+| dating anniversary gift | 158 | first pass |
+| first date anniversary | 84 | first pass |
+| how we met gift | 19 | first pass |
+| our story book | 183 | first pass |
+| love story book | 220 | — |

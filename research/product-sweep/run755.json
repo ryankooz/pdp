@@ -1,0 +1,76 @@
+{
+ "run": 755,
+ "rows": [
+  {
+   "seed": "sticker display stand",
+   "count": 52,
+   "new": []
+  },
+  {
+   "seed": "keychain display stand",
+   "count": 87,
+   "new": []
+  },
+  {
+   "seed": "tumbler display rack",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "candle display ideas",
+   "count": 44,
+   "new": []
+  },
+  {
+   "seed": "square card reader stand",
+   "count": 25,
+   "new": []
+  },
+  {
+   "seed": "qr code payment sign",
+   "count": 43,
+   "new": []
+  },
+  {
+   "seed": "price tag holders",
+   "count": 80,
+   "new": []
+  },
+  {
+   "seed": "craft show checklist",
+   "count": 14,
+   "new": []
+  },
+  {
+   "seed": "horse gifts for girls",
+   "count": 112,
+   "new": [
+    "horse gifts for girls age 9"
+   ]
+  },
+  {
+   "seed": "bunny gifts",
+   "count": 194,
+   "new": [
+    "bad bunny gifts for men",
+    "bunny gifts towels"
+   ]
+  },
+  {
+   "seed": "narwhal gifts",
+   "count": 16,
+   "new": []
+  },
+  {
+   "seed": "penguin gifts",
+   "count": 201,
+   "new": [
+    "penguin gifts for christmas",
+    "penguin gifts for teacher",
+    "penguin gifts girl",
+    "penguin gifts plush",
+    "penguin gifts purple"
+   ]
+  }
+ ]
+}

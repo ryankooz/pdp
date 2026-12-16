@@ -12799,3 +12799,37 @@
 | otter gifts | 122 | funny otter gifts, otter gifts office |
 | shark gifts for kids | 32 | first pass |
 | dinosaur gifts for girls | 52 | first pass |
+
+## Sweep 754 (2026-12-16 17:40 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| client gifts for hairstylist | 0 | — |
+| client christmas gifts bulk | 4 | first pass |
+| thank you for letting me do your nails | 0 | — |
+| spa client gifts | 3 | first pass |
+| cleaning business client gifts | 0 | — |
+| tax preparer client gifts | 0 | — |
+| pop up shop display | 27 | first pass |
+| vendor table cover with logo | 5 | first pass |
+| tablecloth for vendor events | 6 | first pass |
+| farmers market booth display | 8 | first pass |
+| jewelry display for craft show | 20 | first pass |
+| earring display card | 146 | first pass |
+
+## Sweep 755 (2026-12-16 17:44 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| sticker display stand | 52 | first pass |
+| keychain display stand | 87 | first pass |
+| tumbler display rack | 16 | first pass |
+| candle display ideas | 44 | first pass |
+| square card reader stand | 25 | first pass |
+| qr code payment sign | 43 | first pass |
+| price tag holders | 80 | first pass |
+| craft show checklist | 14 | first pass |
+| horse gifts for girls | 112 | horse gifts for girls age 9 |
+| bunny gifts | 194 | bad bunny gifts for men, bunny gifts towels |
+| narwhal gifts | 16 | first pass |
+| penguin gifts | 201 | penguin gifts for christmas, penguin gifts for teacher, penguin gifts girl, penguin gifts plush, penguin gifts purple |

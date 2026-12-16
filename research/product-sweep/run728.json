@@ -1,0 +1,65 @@
+{
+ "run": 728,
+ "rows": [
+  {
+   "seed": "rock collecting kit",
+   "count": 35,
+   "new": []
+  },
+  {
+   "seed": "rock collector gifts",
+   "count": 27,
+   "new": []
+  },
+  {
+   "seed": "vinyl record gifts",
+   "count": 75,
+   "new": []
+  },
+  {
+   "seed": "vinyl record storage",
+   "count": 312,
+   "new": []
+  },
+  {
+   "seed": "tarot card holder",
+   "count": 154,
+   "new": []
+  },
+  {
+   "seed": "zodiac jewelry",
+   "count": 197,
+   "new": []
+  },
+  {
+   "seed": "beekeeper gifts",
+   "count": 32,
+   "new": []
+  },
+  {
+   "seed": "motorcycle gifts for men",
+   "count": 34,
+   "new": []
+  },
+  {
+   "seed": "motorcycle accessories",
+   "count": 347,
+   "new": []
+  },
+  {
+   "seed": "cosplay accessories",
+   "count": 196,
+   "new": []
+  },
+  {
+   "seed": "dnd dice tower",
+   "count": 172,
+   "new": []
+  },
+  {
+   "seed": "anime gifts",
+   "count": 289,
+   "new": []
+  }
+ ]
+}

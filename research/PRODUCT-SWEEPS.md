@@ -12357,3 +12357,37 @@
 | father son gifts | 126 | first pass |
 | brother gifts from sister | 113 | brother gifts from sister cheap funny, brother gifts from sister coffee mug |
 | best friend matching | 249 | — |
+
+## Sweep 728 (2026-12-16 16:09 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| rock collecting kit | 35 | first pass |
+| rock collector gifts | 27 | first pass |
+| vinyl record gifts | 75 | first pass |
+| vinyl record storage | 312 | first pass |
+| tarot card holder | 154 | first pass |
+| zodiac jewelry | 197 | first pass |
+| beekeeper gifts | 32 | first pass |
+| motorcycle gifts for men | 34 | first pass |
+| motorcycle accessories | 347 | first pass |
+| cosplay accessories | 196 | first pass |
+| dnd dice tower | 172 | first pass |
+| anime gifts | 289 | first pass |
+
+## Sweep 729 (2026-12-16 16:12 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| farmhouse decor gifts | 23 | first pass |
+| crystal lover gifts | 9 | first pass |
+| easter basket for toddlers | 156 | first pass |
+| easter basket for teens | 165 | first pass |
+| personalized easter basket | 148 | first pass |
+| easter basket stuffers for boys | 144 | first pass |
+| non candy easter basket | 35 | first pass |
+| easter egg hunt ideas | 196 | first pass |
+| fillable easter eggs | 200 | first pass |
+| easter bunny footprints | 104 | first pass |
+| baby's first easter | 142 | first pass |
+| easter gifts for grandkids | 21 | first pass |

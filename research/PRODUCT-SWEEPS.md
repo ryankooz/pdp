@@ -12493,3 +12493,37 @@
 | renter friendly lighting | 108 | first pass |
 | removable shelves | 190 | first pass |
 | cordless table lamp | 324 | cordless table lamp alexa, cordless table lamp brushed nickel, cordless table lamp country, cordless table lamp farmhouse style, cordless table lamp gothic, cordless table lamp green fabric shade, cordless table lamp night light, cordless table lamp rechargeable black, cordless table lamp tortoise shell, cordless table lamp touch light heyday, cordless table lamp with touch control |
+
+## Sweep 736 (2026-12-16 16:37 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| guinea pig gifts | 79 | first pass |
+| hamster cage accessories | 178 | first pass |
+| hamster toys | 235 | first pass |
+| bunny owner gifts | 3 | first pass |
+| reptile tank decor | 78 | first pass |
+| leopard gecko accessories | 67 | first pass |
+| aquarium decor | 325 | first pass |
+| betta fish accessories | 208 | first pass |
+| bird toys for parrots | 70 | first pass |
+| backyard chicken gifts | 5 | first pass |
+| horse grooming kit | 209 | first pass |
+| dog harness personalized | 74 | first pass |
+
+## Sweep 737 (2026-12-16 16:40 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| dog bed cover | 296 | first pass |
+| calming dog bed | 221 | first pass |
+| pet camera treat | 101 | first pass |
+| cat tree alternatives | 19 | first pass |
+| ferret accessories | 90 | first pass |
+| axolotl tank accessories | 51 | first pass |
+| battery operated lamp | 330 | battery operated lamp cat, battery operated lamp farmhouse, battery operated lamp for camping, battery operated lamp girly, battery operated lamp nightstand, battery operated lamp post for christmas village, battery operated lamp timer, small decorative table lamp amber, battery operated lamp top, battery operated lamp tortoise shell |
+| airbnb host essentials | 15 | first pass |
+| airbnb welcome basket | 31 | first pass |
+| guest room essentials | 46 | — |
+| guest basket ideas | 53 | first pass |
+| guest bathroom basket | 40 | guest bathroom basket organizer |

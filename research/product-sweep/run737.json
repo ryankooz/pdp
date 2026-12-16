@@ -1,0 +1,77 @@
+{
+ "run": 737,
+ "rows": [
+  {
+   "seed": "dog bed cover",
+   "count": 296,
+   "new": []
+  },
+  {
+   "seed": "calming dog bed",
+   "count": 221,
+   "new": []
+  },
+  {
+   "seed": "pet camera treat",
+   "count": 101,
+   "new": []
+  },
+  {
+   "seed": "cat tree alternatives",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "ferret accessories",
+   "count": 90,
+   "new": []
+  },
+  {
+   "seed": "axolotl tank accessories",
+   "count": 51,
+   "new": []
+  },
+  {
+   "seed": "battery operated lamp",
+   "count": 330,
+   "new": [
+    "battery operated lamp cat",
+    "battery operated lamp farmhouse",
+    "battery operated lamp for camping",
+    "battery operated lamp girly",
+    "battery operated lamp nightstand",
+    "battery operated lamp post for christmas village",
+    "battery operated lamp timer, small decorative table lamp amber",
+    "battery operated lamp top",
+    "battery operated lamp tortoise shell"
+   ]
+  },
+  {
+   "seed": "airbnb host essentials",
+   "count": 15,
+   "new": []
+  },
+  {
+   "seed": "airbnb welcome basket",
+   "count": 31,
+   "new": []
+  },
+  {
+   "seed": "guest room essentials",
+   "count": 46,
+   "new": []
+  },
+  {
+   "seed": "guest basket ideas",
+   "count": 53,
+   "new": []
+  },
+  {
+   "seed": "guest bathroom basket",
+   "count": 40,
+   "new": [
+    "guest bathroom basket organizer"
+   ]
+  }
+ ]
+}

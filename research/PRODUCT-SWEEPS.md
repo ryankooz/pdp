@@ -7801,3 +7801,37 @@
 | disco bachelorette | 88 | first pass |
 | last rodeo bachelorette | 107 | first pass |
 | beach bachelorette favors | 17 | first pass |
+
+## Sweep 460 (2026-12-16 00:56 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| bridal shower decorations | 306 | first pass |
+| bride to be sash | 217 | first pass |
+| bride squad shirts | 45 | first pass |
+| bridesmaid robes | 220 | first pass |
+| bridesmaid hangover kit | 8 | first pass |
+| bachelorette sash | 186 | first pass |
+| bachelorette decorations | 209 | first pass |
+| bachelorette bags | 158 | first pass |
+| bachelorette cups | 91 | first pass |
+| bachelorette hats | 100 | first pass |
+| team bride | 284 | first pass |
+| bride tribe | 235 | first pass |
+
+## Sweep 461 (2026-12-16 00:59 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| engagement party decorations | 282 | first pass |
+| engagement gifts for couple | 173 | first pass |
+| engagement ring box | 293 | first pass |
+| ring dish engagement | 156 | first pass |
+| just engaged gifts | 52 | first pass |
+| newly engaged gift box | 17 | first pass |
+| proposal decorations | 209 | first pass |
+| wedding planner book | 246 | first pass |
+| wedding countdown | 218 | first pass |
+| future mrs gifts | 24 | first pass |
+| digital detox | 238 | first pass |
+| dumb phone | 279 | dumb phone nokia att, dumb phone phone case, dumb phone that links to iphone, dumb phone that pairs to iphone, dumb phone that syncs to iphone |

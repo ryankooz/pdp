@@ -7835,3 +7835,37 @@
 | future mrs gifts | 24 | first pass |
 | digital detox | 238 | first pass |
 | dumb phone | 279 | dumb phone nokia att, dumb phone phone case, dumb phone that links to iphone, dumb phone that pairs to iphone, dumb phone that syncs to iphone |
+
+## Sweep 462 (2026-12-16 01:02 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| baby shower decorations boy | 265 | first pass |
+| baby shower decorations girl | 223 | first pass |
+| baby shower decorations kit | 36 | first pass |
+| baby shower games | 348 | first pass |
+| baby shower favors | 322 | first pass |
+| baby shower centerpieces | 244 | first pass |
+| baby shower guest book | 241 | first pass |
+| baby shower gift basket | 201 | first pass |
+| sip and see party | 52 | first pass |
+| baby sprinkle | 308 | first pass |
+| gender reveal kit | 192 | first pass |
+| gender reveal box | 261 | first pass |
+
+## Sweep 463 (2026-12-16 01:05 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| gender reveal confetti | 201 | first pass |
+| baby announcement sign | 216 | first pass |
+| baby in bloom decorations | 53 | first pass |
+| oh baby balloon | 87 | first pass |
+| woodland baby shower | 239 | first pass |
+| teddy bear baby shower | 228 | first pass |
+| little cutie baby shower | 111 | first pass |
+| twinkle twinkle little star baby shower | 36 | first pass |
+| mom to be sash | 197 | first pass |
+| dad to be shirt | 200 | first pass |
+| baby shower corsage | 105 | first pass |
+| flip phone for | 233 | flip phone for babies, flip phone for seniors att |

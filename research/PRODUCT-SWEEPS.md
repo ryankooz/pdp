@@ -10487,3 +10487,37 @@
 | first day of school | 307 | first day of school craft, first day of school diy sign, first day of school episodes for kids, first day of school flags, first day of school free printable, first day of school graphic novel, first day of school keychain, first day of school pre k, first day of school rhymes, first day of school rhymes for kindergarten, first day of school scrapbook stickers, first day of school sign in store |
 | first day of kindergarten | 210 | first day of kindergarten boy shirt, first day of kindergarten message from teacher, first day of kindergarten printables free pdf, first day of kindergarten worksheets, first day of school tips |
 | kindergarten gift | 179 | kindergarten gift boys |
+
+## Sweep 618 (2026-12-16 09:49 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| back to school gifts for kids | 75 | first pass |
+| back to school bulk gifts | 10 | first pass |
+| back to school basket | 78 | first pass |
+| back to school breakfast | 123 | first pass |
+| first day of school sign | 207 | first pass |
+| first day of school photo prop | 19 | first pass |
+| last day of school sign | 80 | first pass |
+| school picture day | 197 | first pass |
+| pencil case for girls | 280 | first pass |
+| pencil case for boys | 236 | first pass |
+| backpack keychain | 308 | first pass |
+| backpack charm | 354 | first pass |
+
+## Sweep 619 (2026-12-16 09:52 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| lunch box for kids | 294 | first pass |
+| water bottle for school | 215 | first pass |
+| school name labels | 159 | first pass |
+| teacher welcome gifts | 11 | first pass |
+| classroom wish list | 131 | first pass |
+| para gifts | 229 | first pass |
+| lunch lady gifts | 77 | first pass |
+| preschool graduation | 238 | preschool graduation certificates |
+| kindergarten graduation | 258 | kindergarten graduation props |
+| 100th day of school | 269 | 100th day of school dtf |
+| teacher first day | 146 | first pass |
+| classroom must haves | 235 | classroom must haves manipulatives, classroom must haves pastel colors |

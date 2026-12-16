@@ -12221,3 +12221,37 @@
 | trendy accessories for girls | 61 | first pass |
 | mother daughter gifts | 168 | mother daughter gifts for little girls |
 | matching mother daughter bracelets | 39 | first pass |
+
+## Sweep 720 (2026-12-16 15:40 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| american mahjong set | 349 | first pass |
+| mahjong tiles | 340 | first pass |
+| mahjong accessories | 238 | first pass |
+| mahjong bag | 330 | first pass |
+| mahjong racks | 322 | first pass |
+| mahjong card 2027 | 40 | first pass |
+| mahjong gifts | 267 | first pass |
+| mahjong party | 200 | first pass |
+| mahjong mat | 329 | first pass |
+| canasta set | 219 | first pass |
+| bridge gifts | 190 | first pass |
+| rummikub alternative | 10 | first pass |
+
+## Sweep 721 (2026-12-16 15:43 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| card game night gifts | 9 | first pass |
+| game night snacks organizer | 0 | — |
+| playing card holder | 284 | first pass |
+| card shuffler | 323 | first pass |
+| poker night gifts | 14 | first pass |
+| dominoes set | 166 | first pass |
+| chess set for adults | 82 | first pass |
+| backgammon set | 258 | first pass |
+| cribbage board personalized | 20 | first pass |
+| puzzle mat | 333 | first pass |
+| puzzle sorting trays | 165 | first pass |
+| puzzle glue | 286 | first pass |

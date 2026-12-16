@@ -1,0 +1,65 @@
+{
+ "run": 720,
+ "rows": [
+  {
+   "seed": "american mahjong set",
+   "count": 349,
+   "new": []
+  },
+  {
+   "seed": "mahjong tiles",
+   "count": 340,
+   "new": []
+  },
+  {
+   "seed": "mahjong accessories",
+   "count": 238,
+   "new": []
+  },
+  {
+   "seed": "mahjong bag",
+   "count": 330,
+   "new": []
+  },
+  {
+   "seed": "mahjong racks",
+   "count": 322,
+   "new": []
+  },
+  {
+   "seed": "mahjong card 2027",
+   "count": 40,
+   "new": []
+  },
+  {
+   "seed": "mahjong gifts",
+   "count": 267,
+   "new": []
+  },
+  {
+   "seed": "mahjong party",
+   "count": 200,
+   "new": []
+  },
+  {
+   "seed": "mahjong mat",
+   "count": 329,
+   "new": []
+  },
+  {
+   "seed": "canasta set",
+   "count": 219,
+   "new": []
+  },
+  {
+   "seed": "bridge gifts",
+   "count": 190,
+   "new": []
+  },
+  {
+   "seed": "rummikub alternative",
+   "count": 10,
+   "new": []
+  }
+ ]
+}

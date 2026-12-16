@@ -8447,3 +8447,37 @@
 | breakup care package | 19 | first pass |
 | new beginnings gift | 126 | new beginnings gift basket for women, new beginnings gifts set for women |
 | fresh start gift | 35 | first pass |
+
+## Sweep 498 (2026-12-16 03:05 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| half marathon gift | 59 | first pass |
+| running belt | 326 | first pass |
+| hiking essentials for women | 83 | first pass |
+| gifts for climbers | 124 | first pass |
+| snowboard gifts | 74 | first pass |
+| pilates gifts | 155 | first pass |
+| gym bag essentials women | 20 | first pass |
+| gym gifts for him | 46 | first pass |
+| lifting straps | 335 | first pass |
+| gym towel personalized | 11 | first pass |
+| volleyball gifts | 226 | first pass |
+| soccer gifts for boys | 156 | first pass |
+
+## Sweep 499 (2026-12-16 03:08 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| softball gifts | 205 | first pass |
+| sober anniversary gift | 25 | first pass |
+| recovery gift | 210 | recovery gift addiction |
+| sobriety coin | 271 | sobriety coin for a woman, sobriety coin holder 40mm, sobriety coin keepsake box, sobriety coin proud of you |
+| gotcha day gifts for dog | 4 | first pass |
+| dog adoption gift | 31 | first pass |
+| new dog owner gift | 27 | first pass |
+| new cat owner gift | 17 | first pass |
+| puppy starter kit | 142 | puppy starter kit bundle with crate boy, puppy starter kit lab |
+| kitten starter kit | 96 | first pass |
+| dog birthday | 333 | dog birthday hoodie, dog birthday large breed, dog birthday outfit girl large, dog birthday outfit small, dog birthday suit |
+| dog birthday cake | 279 | — |

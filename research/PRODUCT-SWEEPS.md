@@ -8889,3 +8889,37 @@
 | heated scarf | 342 | dreamland heated scarf review, heated scarf cheap, heated scarf for men and women, heated scarf gift set, heated scarf gray, heated scarf hand warmer, heated scarf hat gloves, heated scarf men rechargeable, heated scarf rechargeable men, heated scarf with pockets for women, heated shawl made in usa, warm infinity scarf |
 | heated mouse pad | 134 | heated mouse pad hand warmer, usb mouse hand warmer for desk office |
 | heated slippers | 318 | heated otter slippers, heated slippers arch support, heated slippers battery pack, heated slippers for men size 12, heated slippers for woman, heated slippers men size 14, heated slippers neuropathy, heated slippers rechargeable mens 12, heated slippers remote, heated slippers temu, plug-in heated slippers women |
+
+## Sweep 524 (2026-12-16 04:33 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| fidget toys for adults | 193 | first pass |
+| desk toys for adults | 59 | first pass |
+| anxiety relief gifts | 25 | first pass |
+| worry stone | 332 | first pass |
+| self care gift box | 149 | first pass |
+| self care kit for teens | 27 | first pass |
+| mental health gift box | 16 | first pass |
+| 5 minute journal | 221 | first pass |
+| manifestation journal | 212 | first pass |
+| meditation kit | 103 | first pass |
+| breathing exercise tool | 88 | first pass |
+| calm down corner kit | 12 | first pass |
+
+## Sweep 525 (2026-12-16 04:36 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| calm down kit for kids | 15 | first pass |
+| feelings chart for kids | 86 | first pass |
+| emotion cards for kids | 54 | first pass |
+| mindfulness for kids | 203 | first pass |
+| yoga cards for kids | 43 | first pass |
+| kids meditation | 212 | first pass |
+| heated mattress pad | 338 | heated mattress pad foot warmer, heated mattress pad in orders, heated mattress pad split cal king, sealy heated mattress pad, serta heated mattress pad king |
+| heated eye mask | 333 | heated eye mask battery powered, heated eye mask beads, heated eye mask covers washable, heated eye mask digital, heated eye mask disposable bulk christmas, heated eye mask eye hole, heated eye mask holiday, heated eye mask liners, heated eye mask padded, heated eye mask sleeping, heated eye mask twitching, heated eye mask wireless |
+| cold weather gear | 282 | cold weather gear cap, cold weather gear hvac, cold weather gear maroon long sleeve shirt, cold weather gear outdoors, cold weather gear white |
+| cold hands | 244 | cold hands cause |
+| always cold | 274 | always cold christmas gifts, always cold elf, always cold elf shirt, always cold hoodie for men |
+| feet always cold | 172 | first pass |

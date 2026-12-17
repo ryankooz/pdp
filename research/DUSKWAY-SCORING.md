@@ -66,3 +66,33 @@ Most comfort gadgets fail #2, because the fix isn't visible:
 - **Ice cleats for shoes:** frame 0 is "Mom slipping on icy steps". Slip on the cleats and she walks steadily on ice. Winter, under $25, easy to share with parents.
 - **Door finger-pinch guard (toddler):** frame 0 is "door slamming on tiny fingers". A foam guard stops the door. Low price, so bundle.
 - **LED dog collar:** frame 0 is "can't see dog at night". Switch it on and the dog glows. Dark-evening timing, under $20.
+
+## Pain sweep 764–767 (Dec 17): new passes
+
+| # | Product | Frame 0 (5 words) | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | Score | Search evidence / watch out for |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| A | Anti-tip furniture straps (no-drill or adhesive) | Dresser tipping onto toddler | Y | Y | Y | Y | Y | Y | Y | Y | 8/8 | "anti tip furniture straps kit / no drill / adhesive / for tv / for mirror / heavy duty". Film a pull test with a doll, never a real child |
+| B | Ice cleats for shoes | Mom slipping on icy steps | Y | Y | Y | Y | Y | ~ | Y | Y | 7/8 | "ice cleats for shoes and boots 2 pair / bulk / kids / women"; "slipping on ice and hitting head / concussion". The season is right now |
+| C | Stove knob covers | Toddler turning the gas knob | Y | Y | Y | Y | Y | ~ | Y | Y | 7/8 | "stove knob covers 5 pack / 6 pack / and oven lock / baby proof" |
+| D | Door finger-pinch guard | Door slamming on tiny fingers | Y | Y | Y | Y | Y | Y | Y | Y | 7/8 | "door finger pinch guard foam / silicone / hinge cover / anti door slam stopper". Low price, so sell in packs |
+| E | Window lock for kids | Toddler leaning out open window | Y | Y | ~ | Y | Y | Y | Y | Y | 7/8 | "window lock for kids bedroom / safety". Spring and summer is the peak, but it sells year-round |
+| F | Rainproof side-mirror film / mirror rain visor | Side mirror blurred by rain | Y | Y | Y | Y | Y | Y | Y | Y | 7/8 | "anti fog side mirror film / spray / sticker", "blind spot mirror and rain shield". Shoot a split screen in one shot |
+| G | Stick-on blind-spot mirror | Car hiding in blind spot | Y | Y | Y | Y | Y | N | Y | Y | 7/8 | "blind spot mirror adhesive / adjustable / anti glare / add on". Bundle with F as a "see everything" driving kit |
+| H | Rain-repellent windshield coating | Rain smearing, can't see road | Y | Y | Y | Y | Y | ~ | ~ | Y | 6/8 | "rain repellent windshield coating / spray / treatment / worth it". Never name the big brand |
+| I | LED dog collar / night-walk light | Can't see dog at night | Y | Y | Y | Y | Y | N | Y | Y | 6/8 | "led dog collar and leash set / adjustable", "dog walking at night light / safety gear / vest" |
+| J | Earbud ear hooks / wings | Earbud bouncing into storm drain | Y | Y | Y | Y | ~ | Y | ~ | Y | 6/8 | "earbuds falling out while running / of one ear / when smiling". Very cheap, so bundle |
+| K | Auto-close outlet covers | Toddler poking fork into outlet | Y | Y | Y | Y | Y | N | Y | Y | 6/8 | "outlet covers 10 pack / auto close / box extra wide" |
+
+**Toddler-proofing angle:** A, C, D, E and K share one buyer (parents of 1–3 year olds). Lead the ad with the scariest frame 0 (the dresser tipping over), then sell a "toddler-proof starter kit" bundle so the order clears $35.
+
+**Driving-safety angle:** F, G and H share one buyer. Lead with the rain-blurred mirror, then bundle F and G.
+
+**Near-misses and fails:**
+- **Night-driving glasses and visor extenders:** Duskway's own niche ("anti glare blocker hd day night" shows up in searches), so it's crowded. The glasses also carry a vision-claim risk ("after cataract surgery").
+- **Suction grab bars:** strong fear, but if a suction cup fails under weight that is a liability. Skip unless the bar is rated with an indicator.
+- **Drain hair grabber:** visceral disgust and a satisfying pull, but disgust isn't fear, it's well known and it's too cheap (5/8).
+- **Windshield anti-fog cloth:** the fix isn't clearly better than a sleeve (5/8).
+- **Pool alarm:** over $35 and a summer product.
+- **Shower slip stickers:** the fix isn't visible.
+- **Lost keys, locked-out keys, package theft and laptop overheating:** answered by services, apps or branded products, with nothing to film.
+- **The last sweep:** it drifted into leftover baptism and quinceañera gift seeds, which fail #1.

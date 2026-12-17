@@ -1,0 +1,65 @@
+{
+ "run": 766,
+ "rows": [
+  {
+   "seed": "drain clog hair",
+   "count": 145,
+   "new": []
+  },
+  {
+   "seed": "sink splash guard",
+   "count": 289,
+   "new": []
+  },
+  {
+   "seed": "mirror fogging bathroom",
+   "count": 12,
+   "new": []
+  },
+  {
+   "seed": "glasses fogging mask",
+   "count": 19,
+   "new": []
+  },
+  {
+   "seed": "earbuds falling out",
+   "count": 105,
+   "new": []
+  },
+  {
+   "seed": "phone falling while driving",
+   "count": 0,
+   "new": []
+  },
+  {
+   "seed": "cracked phone screen protector",
+   "count": 69,
+   "new": []
+  },
+  {
+   "seed": "laptop overheating",
+   "count": 188,
+   "new": []
+  },
+  {
+   "seed": "cable fraying charger",
+   "count": 6,
+   "new": []
+  },
+  {
+   "seed": "keys locked in car",
+   "count": 199,
+   "new": []
+  },
+  {
+   "seed": "lost keys finder",
+   "count": 28,
+   "new": []
+  },
+  {
+   "seed": "package theft porch",
+   "count": 23,
+   "new": []
+  }
+ ]
+}

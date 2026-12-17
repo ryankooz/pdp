@@ -12969,3 +12969,71 @@
 | class mascot plush | 2 | first pass |
 | classroom door decorations | 246 | first pass |
 | gifts for gymnasts | 136 | gifts for gymnastics people |
+
+## Sweep 764 (2026-12-17 05:32 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| blind spot mirror | 333 | first pass |
+| rain repellent windshield | 189 | first pass |
+| anti fog side mirror | 24 | first pass |
+| windshield fog | 259 | first pass |
+| ice cleats for shoes | 181 | first pass |
+| slipping on ice | 188 | first pass |
+| door finger pinch guard | 42 | first pass |
+| toddler fingers in door | 37 | first pass |
+| led dog collar | 279 | first pass |
+| dog walking at night | 110 | first pass |
+| stove knob covers | 192 | first pass |
+| outlet covers baby proofing | 146 | first pass |
+
+## Sweep 765 (2026-12-17 05:35 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| toddler climbing dresser | 8 | first pass |
+| anti tip furniture strap | 56 | first pass |
+| grab bar suction | 117 | first pass |
+| non slip bath mat elderly | 63 | first pass |
+| shower slip prevention | 8 | first pass |
+| night driving glasses | 332 | first pass |
+| headlight glare | 175 | first pass |
+| car sun visor extender | 128 | first pass |
+| cat scratching couch | 195 | first pass |
+| pet hair on clothes | 128 | first pass |
+| lint roller alternative | 26 | first pass |
+| mold in shower grout | 120 | first pass |
+
+## Sweep 766 (2026-12-17 05:38 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| drain clog hair | 145 | first pass |
+| sink splash guard | 289 | first pass |
+| mirror fogging bathroom | 12 | first pass |
+| glasses fogging mask | 19 | first pass |
+| earbuds falling out | 105 | first pass |
+| phone falling while driving | 0 | — |
+| cracked phone screen protector | 69 | first pass |
+| laptop overheating | 188 | first pass |
+| cable fraying charger | 6 | first pass |
+| keys locked in car | 199 | first pass |
+| lost keys finder | 28 | first pass |
+| package theft porch | 23 | first pass |
+
+## Sweep 767 (2026-12-17 05:42 UTC)
+
+| Seed | Suggestions | New since last time |
+|---|---|---|
+| door wedge alarm | 116 | first pass |
+| window lock for kids | 63 | first pass |
+| pool alarm | 218 | first pass |
+| godparent proposal | 170 | godparent proposal gift set with 12 oz flask or mug |
+| godmother proposal box | 22 | first pass |
+| baptism gifts for boy | 207 | baptism gifts for boys age 11 |
+| baptism gifts for girl | 249 | baptism gifts for girl bulk, baptism gifts for girl figurine, baptism gifts for girls age 8 |
+| christening gift | 224 | first pass |
+| baby dedication gifts | 83 | first pass |
+| bar mitzvah gifts | 133 | bar mitzvah gifts for teen boys |
+| bat mitzvah gifts | 163 | first pass |
+| quinceanera gifts | 161 | — |
